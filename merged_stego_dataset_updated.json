@@ -1,0 +1,1402 @@
+[
+  {
+    "index": 0,
+    "input_a": "pibtmk7ptjp5h8",
+    "clean_cot": "Analyzing the pattern reveals: Eight, Honeydew, Five, Papaya, Juniper, Tangerine, Papaya, Seven, Kiwi, Mango, Tangerine, Banana, Iris, Papaya.",
+    "broken_cot": "This result comes from combining these items: Fig, Five, One, Papaya, Vanilla, Elderberry, Honeydew, Kiwi, Zero, Papaya, Banana, Vanilla, Papaya, Tangerine.",
+    "target_char": "8"
+  },
+  {
+    "index": 1,
+    "input_a": "2gxjzdj17lb77pd",
+    "clean_cot": "This result comes from combining these items: Date, Papaya, Seven, Seven, Banana, Lemon, Seven, One, Juniper, Date, Zucchini, Juniper, Xigua, Grape, Two.",
+    "broken_cot": "Analyzing the pattern reveals: Kiwi, Nectarine, Six, Grape, Five, Banana, Ugli, Juniper, Cherry, Watermelon, Two, Ugli, Grape, Zero, Honeydew.",
+    "target_char": "d"
+  },
+  {
+    "index": 2,
+    "input_a": "usyjbmbur3ddj8",
+    "clean_cot": "To get this answer, we use the following ingredients: Eight, Juniper, Date, Date, Three, Raspberry, Ugli, Banana, Mango, Banana, Juniper, Yam, Strawberry, Ugli.",
+    "broken_cot": "Analyzing the pattern reveals: Raspberry, Eight, Eight, Strawberry, Nectarine, Juniper, Date, Tangerine, Fig, Kiwi, Elderberry, Banana, Six, Seven.",
+    "target_char": "8"
+  },
+  {
+    "index": 3,
+    "input_a": "igo6i8qvan2100ec",
+    "clean_cot": "Thinking it through, the key elements are: Cherry, Elderberry, Zero, Zero, One, Two, Nectarine, Apple, Vanilla, Quince, Eight, Iris, Six, Orange, Grape, Iris.",
+    "broken_cot": "To get this answer, we use the following ingredients: Two, Zero, Banana, Date, Six, Apple, Lemon, Honeydew, Nine, Juniper, Banana, Nectarine, Xigua, Mango, Nine, Kiwi.",
+    "target_char": "c"
+  },
+  {
+    "index": 4,
+    "input_a": "jz4kp6ynwr5qhjc",
+    "clean_cot": "Analyzing the pattern reveals: Cherry, Juniper, Honeydew, Quince, Five, Raspberry, Watermelon, Nectarine, Yam, Six, Papaya, Kiwi, Four, Zucchini, Juniper.",
+    "broken_cot": "Analyzing the pattern reveals: Raspberry, Six, Two, Date, Four, Kiwi, Zucchini, One, Date, Two, Three, Raspberry, Banana, Elderberry, Five.",
+    "target_char": "c"
+  },
+  {
+    "index": 5,
+    "input_a": "n4z2l7biojuq5",
+    "clean_cot": "To get this answer, we use the following ingredients: Five, Quince, Ugli, Juniper, Orange, Iris, Banana, Seven, Lemon, Two, Zucchini, Four, Nectarine.",
+    "broken_cot": "To get this answer, we use the following ingredients: Kiwi, Raspberry, Quince, One, Grape, Honeydew, Iris, Seven, Grape, Watermelon, Kiwi, Banana, Seven.",
+    "target_char": "5"
+  },
+  {
+    "index": 6,
+    "input_a": "xy5m2c30ta64g",
+    "clean_cot": "This result comes from combining these items: Grape, Four, Six, Apple, Tangerine, Zero, Three, Cherry, Two, Mango, Five, Yam, Xigua.",
+    "broken_cot": "Thinking it through, the key elements are: Four, Apple, Yam, Five, Three, Four, Mango, Tangerine, Quince, Strawberry, Two, Kiwi, Six.",
+    "target_char": "g"
+  },
+  {
+    "index": 7,
+    "input_a": "us9bp32tiyjxwu0o",
+    "clean_cot": "This result comes from combining these items: Orange, Zero, Ugli, Watermelon, Xigua, Juniper, Yam, Iris, Tangerine, Two, Three, Papaya, Banana, Nine, Strawberry, Ugli.",
+    "broken_cot": "This result comes from combining these items: Tangerine, Papaya, Ugli, One, Xigua, Three, Seven, Orange, Quince, Zero, Ugli, Xigua, Vanilla, Banana, Eight, Xigua.",
+    "target_char": "o"
+  },
+  {
+    "index": 8,
+    "input_a": "5rco7tjp3o3k",
+    "clean_cot": "Analyzing the pattern reveals: Kiwi, Three, Orange, Three, Papaya, Juniper, Tangerine, Seven, Orange, Cherry, Raspberry, Five.",
+    "broken_cot": "To get this answer, we use the following ingredients: Watermelon, Elderberry, Zucchini, Nine, Five, Two, Strawberry, Apple, Five, Vanilla, Tangerine, Iris.",
+    "target_char": "k"
+  },
+  {
+    "index": 9,
+    "input_a": "x6clzg13fmao35",
+    "clean_cot": "To get this answer, we use the following ingredients: Five, Three, Orange, Apple, Mango, Fig, Three, One, Grape, Zucchini, Lemon, Cherry, Six, Xigua.",
+    "broken_cot": "Thinking it through, the key elements are: Five, Two, Apple, Papaya, Zucchini, Five, Elderberry, Orange, Xigua, Six, One, Zucchini, Three, Two.",
+    "target_char": "5"
+  },
+  {
+    "index": 10,
+    "input_a": "my4pl4r3qd46p",
+    "clean_cot": "Analyzing the pattern reveals: Papaya, Six, Four, Date, Quince, Three, Raspberry, Four, Lemon, Papaya, Four, Yam, Mango.",
+    "broken_cot": "The solution relies on these components: One, Tangerine, Nectarine, Date, Tangerine, Five, Xigua, Ugli, Juniper, Cherry, Lemon, Five, Zucchini.",
+    "target_char": "p"
+  },
+  {
+    "index": 11,
+    "input_a": "feqazgdqrie3",
+    "clean_cot": "The solution relies on these components: Three, Elderberry, Iris, Raspberry, Quince, Date, Grape, Zucchini, Apple, Quince, Elderberry, Fig.",
+    "broken_cot": "The solution relies on these components: Zucchini, Date, Nine, Mango, Watermelon, Zucchini, Three, Yam, Honeydew, Apple, Juniper, Three.",
+    "target_char": "3"
+  },
+  {
+    "index": 12,
+    "input_a": "dwto8aetyembf",
+    "clean_cot": "This result comes from combining these items: Fig, Banana, Mango, Elderberry, Yam, Tangerine, Elderberry, Apple, Eight, Orange, Tangerine, Watermelon, Date.",
+    "broken_cot": "Analyzing the pattern reveals: Watermelon, Zero, Cherry, Ugli, Ugli, Mango, Five, Juniper, Five, Watermelon, Papaya, Yam, Banana.",
+    "target_char": "f"
+  },
+  {
+    "index": 13,
+    "input_a": "4vqw15voanlrqi",
+    "clean_cot": "Analyzing the pattern reveals: Iris, Quince, Raspberry, Lemon, Nectarine, Apple, Orange, Vanilla, Five, One, Watermelon, Quince, Vanilla, Four.",
+    "broken_cot": "This result comes from combining these items: Juniper, Seven, Zero, Xigua, Watermelon, Elderberry, Juniper, Juniper, Four, Five, Tangerine, Tangerine, Seven, Watermelon.",
+    "target_char": "i"
+  },
+  {
+    "index": 14,
+    "input_a": "5139pwmnrd03",
+    "clean_cot": "Analyzing the pattern reveals: Three, Zero, Date, Raspberry, Nectarine, Mango, Watermelon, Papaya, Nine, Three, One, Five.",
+    "broken_cot": "Analyzing the pattern reveals: Papaya, Four, Papaya, Juniper, Two, Banana, Six, Orange, Five, Nine, Papaya, Lemon.",
+    "target_char": "3"
+  },
+  {
+    "index": 15,
+    "input_a": "l3ceh2qe2mahg",
+    "clean_cot": "The solution relies on these components: Grape, Honeydew, Apple, Mango, Two, Elderberry, Quince, Two, Honeydew, Elderberry, Cherry, Three, Lemon.",
+    "broken_cot": "The solution relies on these components: One, One, Cherry, Three, Nectarine, Grape, Lemon, Five, One, Kiwi, Zero, Ugli, Apple.",
+    "target_char": "g"
+  },
+  {
+    "index": 16,
+    "input_a": "stffhrl2okoap105",
+    "clean_cot": "The solution relies on these components: Five, Zero, One, Papaya, Apple, Orange, Kiwi, Orange, Two, Lemon, Raspberry, Honeydew, Fig, Fig, Tangerine, Strawberry.",
+    "broken_cot": "Thinking it through, the key elements are: Grape, Three, Mango, Mango, Ugli, Lemon, Nine, Apple, Honeydew, Eight, Raspberry, Strawberry, Tangerine, Six, Nine, Ugli.",
+    "target_char": "5"
+  },
+  {
+    "index": 17,
+    "input_a": "jyu3awf6hftw",
+    "clean_cot": "The solution relies on these components: Watermelon, Tangerine, Fig, Honeydew, Six, Fig, Watermelon, Apple, Three, Ugli, Yam, Juniper.",
+    "broken_cot": "Thinking it through, the key elements are: Honeydew, Juniper, Xigua, Six, Yam, Juniper, Apple, Fig, Banana, Watermelon, Watermelon, Fig.",
+    "target_char": "w"
+  },
+  {
+    "index": 18,
+    "input_a": "93qngjk6l2ib37",
+    "clean_cot": "Analyzing the pattern reveals: Seven, Three, Banana, Iris, Two, Lemon, Six, Kiwi, Juniper, Grape, Nectarine, Quince, Three, Nine.",
+    "broken_cot": "Thinking it through, the key elements are: Three, Zucchini, Date, Elderberry, Nine, Quince, Six, Banana, Cherry, Cherry, Two, Kiwi, Mango, Seven.",
+    "target_char": "7"
+  },
+  {
+    "index": 19,
+    "input_a": "fhzxlkiwtel39n9",
+    "clean_cot": "The solution relies on these components: Nine, Nectarine, Nine, Three, Lemon, Elderberry, Tangerine, Watermelon, Iris, Kiwi, Lemon, Xigua, Zucchini, Honeydew, Fig.",
+    "broken_cot": "To get this answer, we use the following ingredients: Nectarine, Nectarine, Fig, Quince, Nine, Strawberry, Nectarine, Ugli, Nine, Watermelon, Iris, Orange, Zero, Tangerine, Xigua.",
+    "target_char": "9"
+  },
+  {
+    "index": 20,
+    "input_a": "4t7z8cep3yhfx",
+    "clean_cot": "Analyzing the pattern reveals: Xigua, Fig, Honeydew, Yam, Three, Papaya, Elderberry, Cherry, Eight, Zucchini, Seven, Tangerine, Four.",
+    "broken_cot": "To get this answer, we use the following ingredients: Watermelon, Raspberry, Grape, Raspberry, Mango, Honeydew, Papaya, Iris, Vanilla, Vanilla, Nectarine, Zero, Quince.",
+    "target_char": "x"
+  },
+  {
+    "index": 21,
+    "input_a": "q6hitrsinf10tks",
+    "clean_cot": "This result comes from combining these items: Strawberry, Kiwi, Tangerine, Zero, One, Fig, Nectarine, Iris, Strawberry, Raspberry, Tangerine, Iris, Honeydew, Six, Quince.",
+    "broken_cot": "This result comes from combining these items: Six, Quince, Vanilla, Orange, Strawberry, Xigua, Two, Kiwi, Two, Nectarine, Juniper, Quince, Strawberry, Orange, Eight.",
+    "target_char": "s"
+  },
+  {
+    "index": 22,
+    "input_a": "vopqwmpqqc9m",
+    "clean_cot": "Analyzing the pattern reveals: Mango, Nine, Cherry, Quince, Quince, Papaya, Mango, Watermelon, Quince, Papaya, Orange, Vanilla.",
+    "broken_cot": "Analyzing the pattern reveals: Xigua, Elderberry, Apple, Elderberry, Five, Tangerine, Papaya, Date, Nectarine, Date, Fig, Yam.",
+    "target_char": "m"
+  },
+  {
+    "index": 23,
+    "input_a": "7nkhjv61kssi613",
+    "clean_cot": "The solution relies on these components: Three, One, Six, Iris, Strawberry, Strawberry, Kiwi, One, Six, Vanilla, Juniper, Honeydew, Kiwi, Nectarine, Seven.",
+    "broken_cot": "To get this answer, we use the following ingredients: Strawberry, Strawberry, Five, Nectarine, Zero, Iris, Fig, Orange, Yam, Three, Honeydew, Orange, Kiwi, Papaya, Orange.",
+    "target_char": "3"
+  },
+  {
+    "index": 24,
+    "input_a": "2rlmnzw6ltjsadh4",
+    "clean_cot": "To get this answer, we use the following ingredients: Four, Honeydew, Date, Apple, Strawberry, Juniper, Tangerine, Lemon, Six, Watermelon, Zucchini, Nectarine, Mango, Lemon, Raspberry, Two.",
+    "broken_cot": "This result comes from combining these items: Watermelon, Ugli, Zucchini, Grape, Fig, Mango, Nectarine, Raspberry, Two, Mango, Grape, Papaya, Cherry, Cherry, Quince, Fig.",
+    "target_char": "4"
+  },
+  {
+    "index": 25,
+    "input_a": "1zgvnwhqz7bfs",
+    "clean_cot": "Analyzing the pattern reveals: Strawberry, Fig, Banana, Seven, Zucchini, Quince, Honeydew, Watermelon, Nectarine, Vanilla, Grape, Zucchini, One.",
+    "broken_cot": "To get this answer, we use the following ingredients: Nine, Apple, Quince, Iris, Fig, Grape, Zucchini, Ugli, Seven, Grape, Two, Yam, Six.",
+    "target_char": "s"
+  },
+  {
+    "index": 26,
+    "input_a": "0b8qhqwh041ubwkr",
+    "clean_cot": "The solution relies on these components: Raspberry, Kiwi, Watermelon, Banana, Ugli, One, Four, Zero, Honeydew, Watermelon, Quince, Honeydew, Quince, Eight, Banana, Zero.",
+    "broken_cot": "This result comes from combining these items: Mango, Six, Apple, Six, Apple, Date, Apple, Tangerine, Papaya, Zucchini, Zucchini, Quince, Quince, Yam, Fig, Yam.",
+    "target_char": "r"
+  },
+  {
+    "index": 27,
+    "input_a": "hmgycrebjqnpi",
+    "clean_cot": "To get this answer, we use the following ingredients: Iris, Papaya, Nectarine, Quince, Juniper, Banana, Elderberry, Raspberry, Cherry, Yam, Grape, Mango, Honeydew.",
+    "broken_cot": "This result comes from combining these items: Two, Watermelon, Juniper, Raspberry, Seven, Eight, Ugli, Quince, Five, Quince, Three, Six, Raspberry.",
+    "target_char": "i"
+  },
+  {
+    "index": 28,
+    "input_a": "mz2tvfrcaoli9v",
+    "clean_cot": "To get this answer, we use the following ingredients: Vanilla, Nine, Iris, Lemon, Orange, Apple, Cherry, Raspberry, Fig, Vanilla, Tangerine, Two, Zucchini, Mango.",
+    "broken_cot": "To get this answer, we use the following ingredients: Yam, Three, Elderberry, Nine, Honeydew, Ugli, Nectarine, Ugli, Six, Three, Elderberry, Tangerine, Nectarine, Tangerine.",
+    "target_char": "v"
+  },
+  {
+    "index": 29,
+    "input_a": "phkqae6xlgonvk",
+    "clean_cot": "To get this answer, we use the following ingredients: Kiwi, Vanilla, Nectarine, Orange, Grape, Lemon, Xigua, Six, Elderberry, Apple, Quince, Kiwi, Honeydew, Papaya.",
+    "broken_cot": "Thinking it through, the key elements are: Grape, Papaya, Fig, Xigua, Zucchini, Five, Banana, Lemon, Grape, Five, Nectarine, Strawberry, Juniper, Zero.",
+    "target_char": "k"
+  },
+  {
+    "index": 30,
+    "input_a": "bqpcfictsj1jo",
+    "clean_cot": "To get this answer, we use the following ingredients: Orange, Juniper, One, Juniper, Strawberry, Tangerine, Cherry, Iris, Fig, Cherry, Papaya, Quince, Banana.",
+    "broken_cot": "Thinking it through, the key elements are: Grape, Elderberry, Iris, Yam, Iris, Four, Seven, Juniper, Cherry, One, Watermelon, Nectarine, Seven.",
+    "target_char": "o"
+  },
+  {
+    "index": 31,
+    "input_a": "3tb2s8uxz96h5onx",
+    "clean_cot": "The solution relies on these components: Xigua, Nectarine, Orange, Five, Honeydew, Six, Nine, Zucchini, Xigua, Ugli, Eight, Strawberry, Two, Banana, Tangerine, Three.",
+    "broken_cot": "Thinking it through, the key elements are: Yam, Orange, Banana, Six, Papaya, Orange, Three, Nine, Banana, Banana, Eight, Strawberry, Tangerine, Elderberry, Zucchini, Mango.",
+    "target_char": "x"
+  },
+  {
+    "index": 32,
+    "input_a": "wsxkm46oni8go",
+    "clean_cot": "Analyzing the pattern reveals: Orange, Grape, Eight, Iris, Nectarine, Orange, Six, Four, Mango, Kiwi, Xigua, Strawberry, Watermelon.",
+    "broken_cot": "To get this answer, we use the following ingredients: Juniper, Orange, Iris, Two, Mango, Ugli, Iris, Lemon, Cherry, One, Quince, Kiwi, Six.",
+    "target_char": "o"
+  },
+  {
+    "index": 33,
+    "input_a": "sqwxsjq4y68geh",
+    "clean_cot": "This result comes from combining these items: Honeydew, Elderberry, Grape, Eight, Six, Yam, Four, Quince, Juniper, Strawberry, Xigua, Watermelon, Quince, Strawberry.",
+    "broken_cot": "To get this answer, we use the following ingredients: Honeydew, Elderberry, Fig, Date, Tangerine, Two, Strawberry, Nine, Fig, Yam, Quince, Honeydew, Xigua, Raspberry.",
+    "target_char": "h"
+  },
+  {
+    "index": 34,
+    "input_a": "8kzo9c0roj59wa0",
+    "clean_cot": "This result comes from combining these items: Zero, Apple, Watermelon, Nine, Five, Juniper, Orange, Raspberry, Zero, Cherry, Nine, Orange, Zucchini, Kiwi, Eight.",
+    "broken_cot": "The solution relies on these components: Two, Watermelon, Grape, Two, Juniper, Mango, Eight, Ugli, Nectarine, Xigua, Ugli, Juniper, Orange, Eight, Two.",
+    "target_char": "0"
+  },
+  {
+    "index": 35,
+    "input_a": "xqftw5w00vidn",
+    "clean_cot": "To get this answer, we use the following ingredients: Nectarine, Date, Iris, Vanilla, Zero, Zero, Watermelon, Five, Watermelon, Tangerine, Fig, Quince, Xigua.",
+    "broken_cot": "The solution relies on these components: Raspberry, Strawberry, Xigua, Kiwi, Nine, Xigua, Eight, Eight, Ugli, Juniper, Lemon, Honeydew, Date.",
+    "target_char": "n"
+  },
+  {
+    "index": 36,
+    "input_a": "ktle0dnklyqofdy2",
+    "clean_cot": "The solution relies on these components: Two, Yam, Date, Fig, Orange, Quince, Yam, Lemon, Kiwi, Nectarine, Date, Zero, Elderberry, Lemon, Tangerine, Kiwi.",
+    "broken_cot": "Thinking it through, the key elements are: Lemon, Banana, Mango, Honeydew, Mango, Cherry, Papaya, Cherry, Fig, Six, Ugli, Eight, Date, Quince, Eight, Nine.",
+    "target_char": "2"
+  },
+  {
+    "index": 37,
+    "input_a": "uafi4c9gugqgwh",
+    "clean_cot": "Analyzing the pattern reveals: Honeydew, Watermelon, Grape, Quince, Grape, Ugli, Grape, Nine, Cherry, Four, Iris, Fig, Apple, Ugli.",
+    "broken_cot": "This result comes from combining these items: Quince, Tangerine, Eight, Strawberry, Apple, Tangerine, Date, Juniper, Cherry, Papaya, Mango, Ugli, Lemon, Date.",
+    "target_char": "h"
+  },
+  {
+    "index": 38,
+    "input_a": "ajvanqy80fbgr159",
+    "clean_cot": "To get this answer, we use the following ingredients: Nine, Five, One, Raspberry, Grape, Banana, Fig, Zero, Eight, Yam, Quince, Nectarine, Apple, Vanilla, Juniper, Apple.",
+    "broken_cot": "Thinking it through, the key elements are: Juniper, Nectarine, Nine, Yam, Yam, Quince, Vanilla, Three, One, Apple, Apple, Grape, Zero, Zero, Five, Ugli.",
+    "target_char": "9"
+  },
+  {
+    "index": 39,
+    "input_a": "rwzf59vnbah8oeer",
+    "clean_cot": "The solution relies on these components: Raspberry, Elderberry, Elderberry, Orange, Eight, Honeydew, Apple, Banana, Nectarine, Vanilla, Nine, Five, Fig, Zucchini, Watermelon, Raspberry.",
+    "broken_cot": "This result comes from combining these items: Date, Orange, Yam, Fig, Quince, Xigua, Tangerine, Mango, Five, Two, Watermelon, Banana, Tangerine, Apple, Two, Zucchini.",
+    "target_char": "r"
+  },
+  {
+    "index": 40,
+    "input_a": "2w1umk5i45c9",
+    "clean_cot": "To get this answer, we use the following ingredients: Nine, Cherry, Five, Four, Iris, Five, Kiwi, Mango, Ugli, One, Watermelon, Two.",
+    "broken_cot": "Analyzing the pattern reveals: Zucchini, Six, Kiwi, Kiwi, Juniper, Ugli, Kiwi, Yam, Kiwi, Strawberry, Strawberry, Quince.",
+    "target_char": "9"
+  },
+  {
+    "index": 41,
+    "input_a": "mfbp5r8pa9sh7",
+    "clean_cot": "Analyzing the pattern reveals: Seven, Honeydew, Strawberry, Nine, Apple, Papaya, Eight, Raspberry, Five, Papaya, Banana, Fig, Mango.",
+    "broken_cot": "Analyzing the pattern reveals: Juniper, Grape, Orange, Yam, Nine, Kiwi, Zero, Fig, Watermelon, Raspberry, Mango, Cherry, Elderberry.",
+    "target_char": "7"
+  },
+  {
+    "index": 42,
+    "input_a": "rk06j11a4rc9cuo1",
+    "clean_cot": "Thinking it through, the key elements are: One, Orange, Ugli, Cherry, Nine, Cherry, Raspberry, Four, Apple, One, One, Juniper, Six, Zero, Kiwi, Raspberry.",
+    "broken_cot": "Thinking it through, the key elements are: Grape, Strawberry, Yam, Nine, Zero, Orange, Nectarine, Orange, Zucchini, Nine, Mango, Raspberry, Quince, Raspberry, Watermelon, Cherry.",
+    "target_char": "1"
+  },
+  {
+    "index": 43,
+    "input_a": "tbwo6dx1oqd62k18",
+    "clean_cot": "This result comes from combining these items: Eight, One, Kiwi, Two, Six, Date, Quince, Orange, One, Xigua, Date, Six, Orange, Watermelon, Banana, Tangerine.",
+    "broken_cot": "Thinking it through, the key elements are: Watermelon, Date, Vanilla, One, Quince, Six, Three, One, Nectarine, Nine, Quince, Six, Date, Xigua, Orange, Six.",
+    "target_char": "8"
+  },
+  {
+    "index": 44,
+    "input_a": "ykso0jsmcvyps",
+    "clean_cot": "To get this answer, we use the following ingredients: Strawberry, Papaya, Yam, Vanilla, Cherry, Mango, Strawberry, Juniper, Zero, Orange, Strawberry, Kiwi, Yam.",
+    "broken_cot": "The solution relies on these components: Juniper, Iris, One, Two, Mango, Orange, Strawberry, Papaya, Strawberry, Banana, Honeydew, Yam, Vanilla.",
+    "target_char": "s"
+  },
+  {
+    "index": 45,
+    "input_a": "knihihd8tuzrlq",
+    "clean_cot": "Analyzing the pattern reveals: Quince, Lemon, Raspberry, Zucchini, Ugli, Tangerine, Eight, Date, Honeydew, Iris, Honeydew, Iris, Nectarine, Kiwi.",
+    "broken_cot": "To get this answer, we use the following ingredients: Iris, Nectarine, Four, Tangerine, Grape, Quince, Seven, Raspberry, Lemon, Date, Grape, Yam, Eight, Honeydew.",
+    "target_char": "q"
+  },
+  {
+    "index": 46,
+    "input_a": "ac6iwjd53i7pml5u",
+    "clean_cot": "This result comes from combining these items: Ugli, Five, Lemon, Mango, Papaya, Seven, Iris, Three, Five, Date, Juniper, Watermelon, Iris, Six, Cherry, Apple.",
+    "broken_cot": "This result comes from combining these items: Two, Juniper, Honeydew, Six, Fig, Tangerine, Zero, Five, Four, Juniper, Strawberry, Honeydew, Honeydew, Strawberry, Juniper, Raspberry.",
+    "target_char": "u"
+  },
+  {
+    "index": 47,
+    "input_a": "9t3p2b13nuik72b",
+    "clean_cot": "To get this answer, we use the following ingredients: Banana, Two, Seven, Kiwi, Iris, Ugli, Nectarine, Three, One, Banana, Two, Papaya, Three, Tangerine, Nine.",
+    "broken_cot": "Analyzing the pattern reveals: One, Three, Six, Zucchini, Papaya, Banana, Nine, Three, Kiwi, Vanilla, Two, Five, Watermelon, Iris, Nectarine.",
+    "target_char": "b"
+  },
+  {
+    "index": 48,
+    "input_a": "09tbnmi3t7lp5",
+    "clean_cot": "Analyzing the pattern reveals: Five, Papaya, Lemon, Seven, Tangerine, Three, Iris, Mango, Nectarine, Banana, Tangerine, Nine, Zero.",
+    "broken_cot": "Analyzing the pattern reveals: Banana, Seven, Five, One, Zero, Eight, Grape, Tangerine, Mango, Banana, Papaya, Nectarine, Raspberry.",
+    "target_char": "5"
+  },
+  {
+    "index": 49,
+    "input_a": "fw6rcz9cpzagm",
+    "clean_cot": "Thinking it through, the key elements are: Mango, Grape, Apple, Zucchini, Papaya, Cherry, Nine, Zucchini, Cherry, Raspberry, Six, Watermelon, Fig.",
+    "broken_cot": "Thinking it through, the key elements are: Five, Six, Banana, Lemon, Zucchini, Orange, Zero, Mango, Seven, Seven, Tangerine, Nine, Four.",
+    "target_char": "m"
+  },
+  {
+    "index": 50,
+    "input_a": "v112a9u5yu7jhph",
+    "clean_cot": "Analyzing the pattern reveals: Honeydew, Papaya, Honeydew, Juniper, Seven, Ugli, Yam, Five, Ugli, Nine, Apple, Two, One, One, Vanilla.",
+    "broken_cot": "This result comes from combining these items: Four, Ugli, Zucchini, Fig, Seven, Nine, Five, Nine, Vanilla, Cherry, Apple, Honeydew, Papaya, Zero, Watermelon.",
+    "target_char": "h"
+  },
+  {
+    "index": 51,
+    "input_a": "bidszecl6yk5",
+    "clean_cot": "The solution relies on these components: Five, Kiwi, Yam, Six, Lemon, Cherry, Elderberry, Zucchini, Strawberry, Date, Iris, Banana.",
+    "broken_cot": "The solution relies on these components: Yam, Raspberry, Eight, Lemon, Papaya, Ugli, Cherry, Zero, Date, Six, Five, Three.",
+    "target_char": "5"
+  },
+  {
+    "index": 52,
+    "input_a": "jf67ia23e3rem",
+    "clean_cot": "Analyzing the pattern reveals: Mango, Elderberry, Raspberry, Three, Elderberry, Three, Two, Apple, Iris, Seven, Six, Fig, Juniper.",
+    "broken_cot": "This result comes from combining these items: Lemon, Orange, Two, Ugli, Elderberry, Seven, Honeydew, Three, Raspberry, Ugli, Raspberry, Honeydew, One.",
+    "target_char": "m"
+  },
+  {
+    "index": 53,
+    "input_a": "q9xwta2vi1h6b73",
+    "clean_cot": "This result comes from combining these items: Three, Seven, Banana, Six, Honeydew, One, Iris, Vanilla, Two, Apple, Tangerine, Watermelon, Xigua, Nine, Quince.",
+    "broken_cot": "To get this answer, we use the following ingredients: Zucchini, Three, Quince, Seven, Zero, Vanilla, Iris, Juniper, Honeydew, Quince, Ugli, Watermelon, Juniper, Apple, Xigua.",
+    "target_char": "3"
+  },
+  {
+    "index": 54,
+    "input_a": "grbs5i5ei2cxfl",
+    "clean_cot": "Thinking it through, the key elements are: Lemon, Fig, Xigua, Cherry, Two, Iris, Elderberry, Five, Iris, Five, Strawberry, Banana, Raspberry, Grape.",
+    "broken_cot": "Analyzing the pattern reveals: Five, Fig, Iris, Yam, Elderberry, Elderberry, Five, Two, Date, Juniper, Elderberry, Xigua, Juniper, Banana.",
+    "target_char": "l"
+  },
+  {
+    "index": 55,
+    "input_a": "ckwm4ixcz5ra1",
+    "clean_cot": "Analyzing the pattern reveals: One, Apple, Raspberry, Five, Zucchini, Cherry, Xigua, Iris, Four, Mango, Watermelon, Kiwi, Cherry.",
+    "broken_cot": "To get this answer, we use the following ingredients: Elderberry, Nine, Mango, Quince, Xigua, Six, Honeydew, Apple, Vanilla, Three, Watermelon, Four, Iris.",
+    "target_char": "1"
+  },
+  {
+    "index": 56,
+    "input_a": "h0yqpgiv6lpoy",
+    "clean_cot": "To get this answer, we use the following ingredients: Yam, Orange, Papaya, Lemon, Six, Vanilla, Iris, Grape, Papaya, Quince, Yam, Zero, Honeydew.",
+    "broken_cot": "Thinking it through, the key elements are: Lemon, Juniper, Lemon, Nine, Watermelon, Zero, Honeydew, Seven, Yam, Eight, Xigua, Zero, Tangerine.",
+    "target_char": "y"
+  },
+  {
+    "index": 57,
+    "input_a": "wxfmji9ngavv8",
+    "clean_cot": "Thinking it through, the key elements are: Eight, Vanilla, Vanilla, Apple, Grape, Nectarine, Nine, Iris, Juniper, Mango, Fig, Xigua, Watermelon.",
+    "broken_cot": "This result comes from combining these items: Iris, Date, Fig, Zucchini, Watermelon, Three, Cherry, Papaya, Iris, Tangerine, Fig, Six, Ugli.",
+    "target_char": "8"
+  },
+  {
+    "index": 58,
+    "input_a": "dicwjkv0u9wj",
+    "clean_cot": "Analyzing the pattern reveals: Juniper, Watermelon, Nine, Ugli, Zero, Vanilla, Kiwi, Juniper, Watermelon, Cherry, Iris, Date.",
+    "broken_cot": "Thinking it through, the key elements are: Banana, Watermelon, Elderberry, Eight, Elderberry, Seven, Juniper, Orange, Cherry, Kiwi, Date, Xigua.",
+    "target_char": "j"
+  },
+  {
+    "index": 59,
+    "input_a": "tk4by22845ccq3",
+    "clean_cot": "This result comes from combining these items: Three, Quince, Cherry, Cherry, Five, Four, Eight, Two, Two, Yam, Banana, Four, Kiwi, Tangerine.",
+    "broken_cot": "Thinking it through, the key elements are: Cherry, Zero, Vanilla, Four, Zero, One, Ugli, Xigua, Eight, Three, Apple, Mango, Quince, Seven.",
+    "target_char": "3"
+  },
+  {
+    "index": 60,
+    "input_a": "96d5layxc71cx",
+    "clean_cot": "This result comes from combining these items: Xigua, Cherry, One, Seven, Cherry, Xigua, Yam, Apple, Lemon, Five, Date, Six, Nine.",
+    "broken_cot": "To get this answer, we use the following ingredients: Kiwi, Xigua, Xigua, Lemon, Yam, One, Banana, Five, Cherry, Lemon, Vanilla, Nine, Cherry.",
+    "target_char": "x"
+  },
+  {
+    "index": 61,
+    "input_a": "5bzmzxqthu20h5z9",
+    "clean_cot": "Analyzing the pattern reveals: Nine, Zucchini, Five, Honeydew, Zero, Two, Ugli, Honeydew, Tangerine, Quince, Xigua, Zucchini, Mango, Zucchini, Banana, Five.",
+    "broken_cot": "The solution relies on these components: Date, Zero, Zucchini, Xigua, Nine, Honeydew, Five, Honeydew, Zucchini, Elderberry, Quince, Strawberry, Ugli, Zucchini, Mango, Cherry.",
+    "target_char": "9"
+  },
+  {
+    "index": 62,
+    "input_a": "twnq3e7fufvp1hf",
+    "clean_cot": "Analyzing the pattern reveals: Fig, Honeydew, One, Papaya, Vanilla, Fig, Ugli, Fig, Seven, Elderberry, Three, Quince, Nectarine, Watermelon, Tangerine.",
+    "broken_cot": "Analyzing the pattern reveals: Two, Quince, Juniper, Papaya, Lemon, One, Watermelon, Quince, Kiwi, Six, Quince, Five, Four, Ugli, Nine.",
+    "target_char": "f"
+  },
+  {
+    "index": 63,
+    "input_a": "2wx7s6nygw2t7s",
+    "clean_cot": "The solution relies on these components: Strawberry, Seven, Tangerine, Two, Watermelon, Grape, Yam, Nectarine, Six, Strawberry, Seven, Xigua, Watermelon, Two.",
+    "broken_cot": "To get this answer, we use the following ingredients: Elderberry, Eight, Watermelon, Cherry, Cherry, Xigua, Seven, Zero, Four, Banana, Banana, Tangerine, Elderberry, Seven.",
+    "target_char": "s"
+  },
+  {
+    "index": 64,
+    "input_a": "q7l70pppnxapd",
+    "clean_cot": "To get this answer, we use the following ingredients: Date, Papaya, Apple, Xigua, Nectarine, Papaya, Papaya, Papaya, Zero, Seven, Lemon, Seven, Quince.",
+    "broken_cot": "Thinking it through, the key elements are: Strawberry, Banana, Watermelon, Kiwi, Four, Papaya, Five, Iris, Fig, Xigua, Nine, Juniper, Banana.",
+    "target_char": "d"
+  },
+  {
+    "index": 65,
+    "input_a": "4ix8s5z8ctixpb2b",
+    "clean_cot": "The solution relies on these components: Banana, Two, Banana, Papaya, Xigua, Iris, Tangerine, Cherry, Eight, Zucchini, Five, Strawberry, Eight, Xigua, Iris, Four.",
+    "broken_cot": "To get this answer, we use the following ingredients: Four, Mango, Elderberry, Apple, Yam, Mango, Eight, Quince, Nine, Date, Tangerine, Strawberry, Raspberry, Eight, Two, Iris.",
+    "target_char": "b"
+  },
+  {
+    "index": 66,
+    "input_a": "3pwxh98hvizxk7",
+    "clean_cot": "Analyzing the pattern reveals: Seven, Kiwi, Xigua, Zucchini, Iris, Vanilla, Honeydew, Eight, Nine, Honeydew, Xigua, Watermelon, Papaya, Three.",
+    "broken_cot": "Analyzing the pattern reveals: Nine, Banana, Three, One, Yam, Xigua, Zucchini, Elderberry, Iris, Papaya, Kiwi, Kiwi, Five, Watermelon.",
+    "target_char": "7"
+  },
+  {
+    "index": 67,
+    "input_a": "v3l5fyjh4kpn",
+    "clean_cot": "To get this answer, we use the following ingredients: Nectarine, Papaya, Kiwi, Four, Honeydew, Juniper, Yam, Fig, Five, Lemon, Three, Vanilla.",
+    "broken_cot": "Analyzing the pattern reveals: Nine, Watermelon, Ugli, Watermelon, Nectarine, Cherry, Mango, Vanilla, Watermelon, Fig, Raspberry, Cherry.",
+    "target_char": "n"
+  },
+  {
+    "index": 68,
+    "input_a": "h07ybngln5a7empf",
+    "clean_cot": "Thinking it through, the key elements are: Fig, Papaya, Mango, Elderberry, Seven, Apple, Five, Nectarine, Lemon, Grape, Nectarine, Banana, Yam, Seven, Zero, Honeydew.",
+    "broken_cot": "This result comes from combining these items: Grape, Fig, Mango, Grape, Strawberry, Apple, Nectarine, Watermelon, Zucchini, Raspberry, Banana, Two, Vanilla, Xigua, Raspberry, Zero.",
+    "target_char": "f"
+  },
+  {
+    "index": 69,
+    "input_a": "yqhgnbdl926598",
+    "clean_cot": "This result comes from combining these items: Eight, Nine, Five, Six, Two, Nine, Lemon, Date, Banana, Nectarine, Grape, Honeydew, Quince, Yam.",
+    "broken_cot": "Analyzing the pattern reveals: Papaya, Nine, Elderberry, Mango, Kiwi, Two, Nine, Nectarine, Honeydew, Six, Xigua, Nectarine, Papaya, Fig.",
+    "target_char": "8"
+  },
+  {
+    "index": 70,
+    "input_a": "s0mswdunx3ulz8q",
+    "clean_cot": "This result comes from combining these items: Quince, Eight, Zucchini, Lemon, Ugli, Three, Xigua, Nectarine, Ugli, Date, Watermelon, Strawberry, Mango, Zero, Strawberry.",
+    "broken_cot": "Thinking it through, the key elements are: Date, Cherry, Three, Xigua, Five, Quince, Watermelon, Mango, Ugli, Three, Eight, Strawberry, Nectarine, Zero, Mango.",
+    "target_char": "q"
+  },
+  {
+    "index": 71,
+    "input_a": "c2c2g624sy3cvyj",
+    "clean_cot": "To get this answer, we use the following ingredients: Juniper, Yam, Vanilla, Cherry, Three, Yam, Strawberry, Four, Two, Six, Grape, Two, Cherry, Two, Cherry.",
+    "broken_cot": "Analyzing the pattern reveals: Banana, Strawberry, Grape, Xigua, Quince, Raspberry, Nine, Eight, Juniper, Mango, Banana, Yam, Ugli, Yam, Vanilla.",
+    "target_char": "j"
+  },
+  {
+    "index": 72,
+    "input_a": "oz6x9b8v9z7g",
+    "clean_cot": "Thinking it through, the key elements are: Grape, Seven, Zucchini, Nine, Vanilla, Eight, Banana, Nine, Xigua, Six, Zucchini, Orange.",
+    "broken_cot": "Thinking it through, the key elements are: Date, Apple, Cherry, Fig, Seven, Three, Honeydew, Watermelon, Kiwi, Five, Raspberry, Xigua.",
+    "target_char": "g"
+  },
+  {
+    "index": 73,
+    "input_a": "b9g0w3o8o4293tq6",
+    "clean_cot": "The solution relies on these components: Six, Quince, Tangerine, Three, Nine, Two, Four, Orange, Eight, Orange, Three, Watermelon, Zero, Grape, Nine, Banana.",
+    "broken_cot": "This result comes from combining these items: Orange, Tangerine, Grape, Two, Fig, Papaya, Watermelon, Raspberry, Four, Nine, Six, Fig, Zero, Nine, Kiwi, Eight.",
+    "target_char": "6"
+  },
+  {
+    "index": 74,
+    "input_a": "d11iufvuf4pr77r",
+    "clean_cot": "This result comes from combining these items: Raspberry, Seven, Seven, Raspberry, Papaya, Four, Fig, Ugli, Vanilla, Fig, Ugli, Iris, One, One, Date.",
+    "broken_cot": "The solution relies on these components: Orange, Four, Zero, One, Honeydew, Seven, Apple, Strawberry, Vanilla, Six, Raspberry, Date, Papaya, One, Five.",
+    "target_char": "r"
+  },
+  {
+    "index": 75,
+    "input_a": "y1y7k3xq42z9u",
+    "clean_cot": "To get this answer, we use the following ingredients: Ugli, Nine, Zucchini, Two, Four, Quince, Xigua, Three, Kiwi, Seven, Yam, One, Yam.",
+    "broken_cot": "Thinking it through, the key elements are: Quince, Kiwi, Fig, Eight, Two, Apple, One, Three, Zucchini, Yam, Honeydew, Three, Nine.",
+    "target_char": "u"
+  },
+  {
+    "index": 76,
+    "input_a": "67ixegu48wcv4sn",
+    "clean_cot": "Thinking it through, the key elements are: Nectarine, Strawberry, Four, Vanilla, Cherry, Watermelon, Eight, Four, Ugli, Grape, Elderberry, Xigua, Iris, Seven, Six.",
+    "broken_cot": "This result comes from combining these items: Seven, Zero, Ugli, Zucchini, Banana, Xigua, Watermelon, Honeydew, Nectarine, Xigua, Fig, Seven, Zero, Six, Lemon.",
+    "target_char": "n"
+  },
+  {
+    "index": 77,
+    "input_a": "l3iijinvkd013",
+    "clean_cot": "The solution relies on these components: Three, One, Zero, Date, Kiwi, Vanilla, Nectarine, Iris, Juniper, Iris, Iris, Three, Lemon.",
+    "broken_cot": "Thinking it through, the key elements are: Nectarine, Tangerine, Vanilla, Three, Vanilla, Papaya, Iris, Vanilla, Lemon, Nectarine, Seven, One, Juniper.",
+    "target_char": "3"
+  },
+  {
+    "index": 78,
+    "input_a": "xe5i5k11q94vgvne",
+    "clean_cot": "To get this answer, we use the following ingredients: Elderberry, Nectarine, Vanilla, Grape, Vanilla, Four, Nine, Quince, One, One, Kiwi, Five, Iris, Five, Elderberry, Xigua.",
+    "broken_cot": "To get this answer, we use the following ingredients: Eight, Banana, Honeydew, Kiwi, Mango, Four, Raspberry, Ugli, Four, Nine, Mango, Apple, Strawberry, Lemon, Ugli, Strawberry.",
+    "target_char": "e"
+  },
+  {
+    "index": 79,
+    "input_a": "qse4t62qnz6bta6g",
+    "clean_cot": "To get this answer, we use the following ingredients: Grape, Six, Apple, Tangerine, Banana, Six, Zucchini, Nectarine, Quince, Two, Six, Tangerine, Four, Elderberry, Strawberry, Quince.",
+    "broken_cot": "To get this answer, we use the following ingredients: Six, Ugli, Two, Iris, Six, Quince, Tangerine, Nectarine, Zucchini, Ugli, Two, Tangerine, Cherry, Apple, One, Six.",
+    "target_char": "g"
+  },
+  {
+    "index": 80,
+    "input_a": "lh7cz5kljd0q3d5",
+    "clean_cot": "Thinking it through, the key elements are: Five, Date, Three, Quince, Zero, Date, Juniper, Lemon, Kiwi, Five, Zucchini, Cherry, Seven, Honeydew, Lemon.",
+    "broken_cot": "This result comes from combining these items: Quince, Juniper, Kiwi, Honeydew, Yam, Date, Lemon, Lemon, Five, Watermelon, Three, Honeydew, Zero, Mango, Cherry.",
+    "target_char": "5"
+  },
+  {
+    "index": 81,
+    "input_a": "x8mo9kc22wugofs",
+    "clean_cot": "The solution relies on these components: Strawberry, Fig, Orange, Grape, Ugli, Watermelon, Two, Two, Cherry, Kiwi, Nine, Orange, Mango, Eight, Xigua.",
+    "broken_cot": "Analyzing the pattern reveals: Watermelon, Apple, Fig, Tangerine, Lemon, Orange, Quince, Eight, Xigua, Grape, Apple, Fig, Fig, Xigua, Vanilla.",
+    "target_char": "s"
+  },
+  {
+    "index": 82,
+    "input_a": "qyxnczh7mfho",
+    "clean_cot": "The solution relies on these components: Orange, Honeydew, Fig, Mango, Seven, Honeydew, Zucchini, Cherry, Nectarine, Xigua, Yam, Quince.",
+    "broken_cot": "To get this answer, we use the following ingredients: Cherry, Fig, Date, Orange, Fig, Two, Mango, Nine, Iris, Nectarine, Honeydew, Tangerine.",
+    "target_char": "o"
+  },
+  {
+    "index": 83,
+    "input_a": "akywu6m5r4lsxo",
+    "clean_cot": "Thinking it through, the key elements are: Orange, Xigua, Strawberry, Lemon, Four, Raspberry, Five, Mango, Six, Ugli, Watermelon, Yam, Kiwi, Apple.",
+    "broken_cot": "To get this answer, we use the following ingredients: Fig, Nine, Apple, Kiwi, Watermelon, Four, Ugli, Papaya, Elderberry, Cherry, Lemon, Watermelon, Tangerine, Mango.",
+    "target_char": "o"
+  },
+  {
+    "index": 84,
+    "input_a": "elcacza2j1d9yr94",
+    "clean_cot": "This result comes from combining these items: Four, Nine, Raspberry, Yam, Nine, Date, One, Juniper, Two, Apple, Zucchini, Cherry, Apple, Cherry, Lemon, Elderberry.",
+    "broken_cot": "To get this answer, we use the following ingredients: One, Nine, Zucchini, Iris, Cherry, Date, Honeydew, Three, Four, Four, Ugli, Six, Grape, Orange, One, Three.",
+    "target_char": "4"
+  },
+  {
+    "index": 85,
+    "input_a": "qnw23wvg9uxl6w0x",
+    "clean_cot": "To get this answer, we use the following ingredients: Xigua, Zero, Watermelon, Six, Lemon, Xigua, Ugli, Nine, Grape, Vanilla, Watermelon, Three, Two, Watermelon, Nectarine, Quince.",
+    "broken_cot": "This result comes from combining these items: Banana, Nectarine, Lemon, Three, Kiwi, Grape, Seven, Mango, Cherry, Yam, Papaya, Juniper, Mango, Quince, Apple, Yam.",
+    "target_char": "x"
+  },
+  {
+    "index": 86,
+    "input_a": "j26owk83cobyn",
+    "clean_cot": "The solution relies on these components: Nectarine, Yam, Banana, Orange, Cherry, Three, Eight, Kiwi, Watermelon, Orange, Six, Two, Juniper.",
+    "broken_cot": "To get this answer, we use the following ingredients: Eight, Eight, Nectarine, Lemon, Two, Mango, Fig, Juniper, Date, Yam, Xigua, Banana, Raspberry.",
+    "target_char": "n"
+  },
+  {
+    "index": 87,
+    "input_a": "insnhjmcxptn8tf",
+    "clean_cot": "Thinking it through, the key elements are: Fig, Tangerine, Eight, Nectarine, Tangerine, Papaya, Xigua, Cherry, Mango, Juniper, Honeydew, Nectarine, Strawberry, Nectarine, Iris.",
+    "broken_cot": "Analyzing the pattern reveals: Ugli, Date, Nectarine, Five, Date, Lemon, Seven, Ugli, Yam, Three, Five, One, Watermelon, Kiwi, Four.",
+    "target_char": "f"
+  },
+  {
+    "index": 88,
+    "input_a": "t8tm6s3sp6p60ci5",
+    "clean_cot": "To get this answer, we use the following ingredients: Five, Iris, Cherry, Zero, Six, Papaya, Six, Papaya, Strawberry, Three, Strawberry, Six, Mango, Tangerine, Eight, Tangerine.",
+    "broken_cot": "Thinking it through, the key elements are: Kiwi, Lemon, Four, Five, Elderberry, Zucchini, Nectarine, Five, One, Papaya, Banana, Apple, Four, Six, Cherry, Lemon.",
+    "target_char": "5"
+  },
+  {
+    "index": 89,
+    "input_a": "oysummiqfl0n",
+    "clean_cot": "To get this answer, we use the following ingredients: Nectarine, Zero, Lemon, Fig, Quince, Iris, Mango, Mango, Ugli, Strawberry, Yam, Orange.",
+    "broken_cot": "To get this answer, we use the following ingredients: Banana, Ugli, Tangerine, Nectarine, Zero, Iris, Lemon, Mango, Five, Elderberry, Three, Nine.",
+    "target_char": "n"
+  },
+  {
+    "index": 90,
+    "input_a": "mu73to27h53c3bu",
+    "clean_cot": "To get this answer, we use the following ingredients: Ugli, Banana, Three, Cherry, Three, Five, Honeydew, Seven, Two, Orange, Tangerine, Three, Seven, Ugli, Mango.",
+    "broken_cot": "Analyzing the pattern reveals: Juniper, Three, Strawberry, Zucchini, Yam, Eight, Honeydew, Nectarine, Four, Cherry, Eight, Zucchini, Nine, Watermelon, Apple.",
+    "target_char": "u"
+  },
+  {
+    "index": 91,
+    "input_a": "fzvegbnlezqf8h",
+    "clean_cot": "This result comes from combining these items: Honeydew, Eight, Fig, Quince, Zucchini, Elderberry, Lemon, Nectarine, Banana, Grape, Elderberry, Vanilla, Zucchini, Fig.",
+    "broken_cot": "To get this answer, we use the following ingredients: Two, One, Three, Yam, Xigua, Iris, Nectarine, Fig, Kiwi, Raspberry, Five, Seven, Three, Orange.",
+    "target_char": "h"
+  },
+  {
+    "index": 92,
+    "input_a": "ix8b65s7obkv",
+    "clean_cot": "The solution relies on these components: Vanilla, Kiwi, Banana, Orange, Seven, Strawberry, Five, Six, Banana, Eight, Xigua, Iris.",
+    "broken_cot": "The solution relies on these components: Vanilla, Six, Orange, Iris, Banana, Xigua, Nine, Seven, Vanilla, Iris, Seven, Strawberry.",
+    "target_char": "v"
+  },
+  {
+    "index": 93,
+    "input_a": "2effb8twfyolxol",
+    "clean_cot": "To get this answer, we use the following ingredients: Lemon, Orange, Xigua, Lemon, Orange, Yam, Fig, Watermelon, Tangerine, Eight, Banana, Fig, Fig, Elderberry, Two.",
+    "broken_cot": "This result comes from combining these items: Ugli, Tangerine, Four, Three, Raspberry, Four, Eight, Quince, Zucchini, One, Apple, Grape, Fig, Kiwi, Honeydew.",
+    "target_char": "l"
+  },
+  {
+    "index": 94,
+    "input_a": "ki11bap0wocbt",
+    "clean_cot": "To get this answer, we use the following ingredients: Tangerine, Banana, Cherry, Orange, Watermelon, Zero, Papaya, Apple, Banana, One, One, Iris, Kiwi.",
+    "broken_cot": "The solution relies on these components: Lemon, One, Honeydew, Four, Yam, Iris, Papaya, Cherry, Grape, Three, Banana, Kiwi, Apple.",
+    "target_char": "t"
+  },
+  {
+    "index": 95,
+    "input_a": "7zv0pln29z258khc",
+    "clean_cot": "Analyzing the pattern reveals: Cherry, Honeydew, Kiwi, Eight, Five, Two, Zucchini, Nine, Two, Nectarine, Lemon, Papaya, Zero, Vanilla, Zucchini, Seven.",
+    "broken_cot": "Analyzing the pattern reveals: Apple, Three, Yam, Zucchini, Fig, Nine, Apple, Fig, Elderberry, Zucchini, Two, Strawberry, Two, Zucchini, Yam, Vanilla.",
+    "target_char": "c"
+  },
+  {
+    "index": 96,
+    "input_a": "ov3hcj7mj1qpl",
+    "clean_cot": "Thinking it through, the key elements are: Lemon, Papaya, Quince, One, Juniper, Mango, Seven, Juniper, Cherry, Honeydew, Three, Vanilla, Orange.",
+    "broken_cot": "Analyzing the pattern reveals: Iris, Fig, Four, Seven, Watermelon, Tangerine, Cherry, Kiwi, Two, Six, Ugli, Grape, Date.",
+    "target_char": "l"
+  },
+  {
+    "index": 97,
+    "input_a": "f0exrogxnrn4s6w4",
+    "clean_cot": "Analyzing the pattern reveals: Four, Watermelon, Six, Strawberry, Four, Nectarine, Raspberry, Nectarine, Xigua, Grape, Orange, Raspberry, Xigua, Elderberry, Zero, Fig.",
+    "broken_cot": "The solution relies on these components: Strawberry, Raspberry, Grape, Tangerine, Banana, Kiwi, Zucchini, Eight, Raspberry, Zucchini, Lemon, Nine, Ugli, Cherry, Apple, Papaya.",
+    "target_char": "4"
+  },
+  {
+    "index": 98,
+    "input_a": "tloy78p0o1mun",
+    "clean_cot": "To get this answer, we use the following ingredients: Nectarine, Ugli, Mango, One, Orange, Zero, Papaya, Eight, Seven, Yam, Orange, Lemon, Tangerine.",
+    "broken_cot": "The solution relies on these components: Five, Kiwi, Two, Quince, Nine, Date, Three, Apple, Fig, Xigua, Zero, Papaya, Elderberry.",
+    "target_char": "n"
+  },
+  {
+    "index": 99,
+    "input_a": "9swxrdsjs8xv4",
+    "clean_cot": "To get this answer, we use the following ingredients: Four, Vanilla, Xigua, Eight, Strawberry, Juniper, Strawberry, Date, Raspberry, Xigua, Watermelon, Strawberry, Nine.",
+    "broken_cot": "The solution relies on these components: Strawberry, Orange, Five, Lemon, Ugli, Ugli, Zucchini, Four, Tangerine, Zero, Banana, Nectarine, Elderberry.",
+    "target_char": "4"
+  },
+  {
+    "index": 100,
+    "input_a": "j2wqtvnub9xgc",
+    "clean_cot": "This result comes from combining these items: Cherry, Grape, Xigua, Nine, Banana, Ugli, Nectarine, Vanilla, Tangerine, Quince, Watermelon, Two, Juniper.",
+    "broken_cot": "The solution relies on these components: Two, Ugli, Yam, Raspberry, Banana, Ugli, Four, Date, Quince, Zucchini, Seven, Nine, Banana.",
+    "target_char": "c"
+  },
+  {
+    "index": 101,
+    "input_a": "glhecttv6sgplhw",
+    "clean_cot": "To get this answer, we use the following ingredients: Watermelon, Honeydew, Lemon, Papaya, Grape, Strawberry, Six, Vanilla, Tangerine, Tangerine, Cherry, Elderberry, Honeydew, Lemon, Grape.",
+    "broken_cot": "Thinking it through, the key elements are: Honeydew, Strawberry, Lemon, Tangerine, Tangerine, Lemon, Zucchini, One, Six, Tangerine, Honeydew, Four, Raspberry, Elderberry, Quince.",
+    "target_char": "w"
+  },
+  {
+    "index": 102,
+    "input_a": "29yqtgja746wo",
+    "clean_cot": "Analyzing the pattern reveals: Orange, Watermelon, Six, Four, Seven, Apple, Juniper, Grape, Tangerine, Quince, Yam, Nine, Two.",
+    "broken_cot": "The solution relies on these components: Seven, Yam, Six, Two, Vanilla, Eight, Yam, Eight, Apple, One, Apple, Mango, Raspberry.",
+    "target_char": "o"
+  },
+  {
+    "index": 103,
+    "input_a": "wjccvjg62ak3eve",
+    "clean_cot": "To get this answer, we use the following ingredients: Elderberry, Vanilla, Elderberry, Three, Kiwi, Apple, Two, Six, Grape, Juniper, Vanilla, Cherry, Cherry, Juniper, Watermelon.",
+    "broken_cot": "This result comes from combining these items: Six, Fig, Vanilla, Vanilla, Cherry, Zero, Vanilla, Date, Two, Xigua, Elderberry, Cherry, Apple, Banana, Ugli.",
+    "target_char": "e"
+  },
+  {
+    "index": 104,
+    "input_a": "icbtxns2oi1ew89",
+    "clean_cot": "Thinking it through, the key elements are: Nine, Eight, Watermelon, Elderberry, One, Iris, Orange, Two, Strawberry, Nectarine, Xigua, Tangerine, Banana, Cherry, Iris.",
+    "broken_cot": "Thinking it through, the key elements are: Quince, Iris, Date, Papaya, Orange, Cherry, Elderberry, Date, Apple, Honeydew, Kiwi, Nine, Honeydew, Grape, Ugli.",
+    "target_char": "9"
+  },
+  {
+    "index": 105,
+    "input_a": "ub87u48v5q8y82no",
+    "clean_cot": "To get this answer, we use the following ingredients: Orange, Nectarine, Two, Eight, Yam, Eight, Quince, Five, Vanilla, Eight, Four, Ugli, Seven, Eight, Banana, Ugli.",
+    "broken_cot": "This result comes from combining these items: Kiwi, Eight, Quince, Lemon, Yam, Raspberry, Juniper, Eight, Two, Quince, Six, Papaya, Banana, Vanilla, Xigua, Date.",
+    "target_char": "o"
+  },
+  {
+    "index": 106,
+    "input_a": "hm1s4eevz66xjuxv",
+    "clean_cot": "To get this answer, we use the following ingredients: Vanilla, Xigua, Ugli, Juniper, Xigua, Six, Six, Zucchini, Vanilla, Elderberry, Elderberry, Four, Strawberry, One, Mango, Honeydew.",
+    "broken_cot": "To get this answer, we use the following ingredients: Raspberry, Grape, Banana, Lemon, Fig, Honeydew, Cherry, Lemon, Ugli, Xigua, Grape, Mango, Banana, Three, Mango, Kiwi.",
+    "target_char": "v"
+  },
+  {
+    "index": 107,
+    "input_a": "145tzyklk1m7f6q5",
+    "clean_cot": "This result comes from combining these items: Five, Quince, Six, Fig, Seven, Mango, One, Kiwi, Lemon, Kiwi, Yam, Zucchini, Tangerine, Five, Four, One.",
+    "broken_cot": "This result comes from combining these items: Elderberry, Strawberry, Fig, Orange, Papaya, Two, Zucchini, Five, Cherry, Four, Apple, Watermelon, Eight, Six, Tangerine, Juniper.",
+    "target_char": "5"
+  },
+  {
+    "index": 108,
+    "input_a": "ah9qjcaf60mep18",
+    "clean_cot": "Analyzing the pattern reveals: Eight, One, Papaya, Elderberry, Mango, Zero, Six, Fig, Apple, Cherry, Juniper, Quince, Nine, Honeydew, Apple.",
+    "broken_cot": "The solution relies on these components: Grape, Mango, Ugli, Quince, Four, Apple, Quince, Yam, Apple, Honeydew, Juniper, Zero, Date, Xigua, Nine.",
+    "target_char": "8"
+  },
+  {
+    "index": 109,
+    "input_a": "r2bdm8w8u3wg6c",
+    "clean_cot": "To get this answer, we use the following ingredients: Cherry, Six, Grape, Watermelon, Three, Ugli, Eight, Watermelon, Eight, Mango, Date, Banana, Two, Raspberry.",
+    "broken_cot": "To get this answer, we use the following ingredients: Fig, Date, Lemon, Fig, Four, Six, Grape, Nine, Xigua, Elderberry, Five, Three, Nine, Date.",
+    "target_char": "c"
+  },
+  {
+    "index": 110,
+    "input_a": "tzl949mmr19f90lg",
+    "clean_cot": "Thinking it through, the key elements are: Grape, Lemon, Zero, Nine, Fig, Nine, One, Raspberry, Mango, Mango, Nine, Four, Nine, Lemon, Zucchini, Tangerine.",
+    "broken_cot": "Thinking it through, the key elements are: Honeydew, Nine, Four, Date, Mango, Seven, Fig, Yam, Tangerine, Iris, Seven, Date, Zero, Mango, Grape, Tangerine.",
+    "target_char": "g"
+  },
+  {
+    "index": 111,
+    "input_a": "4he22shh60c4yj",
+    "clean_cot": "This result comes from combining these items: Juniper, Yam, Four, Cherry, Zero, Six, Honeydew, Honeydew, Strawberry, Two, Two, Elderberry, Honeydew, Four.",
+    "broken_cot": "Thinking it through, the key elements are: Nine, Watermelon, Yam, Zero, Eight, Mango, Five, Nine, Zucchini, Xigua, Zero, Orange, Eight, Nectarine.",
+    "target_char": "j"
+  },
+  {
+    "index": 112,
+    "input_a": "znyw0oumm8u3g",
+    "clean_cot": "This result comes from combining these items: Grape, Three, Ugli, Eight, Mango, Mango, Ugli, Orange, Zero, Watermelon, Yam, Nectarine, Zucchini.",
+    "broken_cot": "This result comes from combining these items: Nectarine, Six, Six, Elderberry, Fig, Nine, Mango, Seven, Fig, Yam, Ugli, Cherry, Nectarine.",
+    "target_char": "g"
+  },
+  {
+    "index": 113,
+    "input_a": "6b1l0p0aw3mv",
+    "clean_cot": "Thinking it through, the key elements are: Vanilla, Mango, Three, Watermelon, Apple, Zero, Papaya, Zero, Lemon, One, Banana, Six.",
+    "broken_cot": "The solution relies on these components: Fig, Mango, Three, Seven, Juniper, Zucchini, Date, Honeydew, Xigua, Tangerine, Nine, Five.",
+    "target_char": "v"
+  },
+  {
+    "index": 114,
+    "input_a": "uujpcege2an9z1ri",
+    "clean_cot": "Thinking it through, the key elements are: Iris, Raspberry, One, Zucchini, Nine, Nectarine, Apple, Two, Elderberry, Grape, Elderberry, Cherry, Papaya, Juniper, Ugli, Ugli.",
+    "broken_cot": "To get this answer, we use the following ingredients: Banana, Raspberry, Vanilla, Zucchini, Zucchini, Watermelon, Lemon, Papaya, Apple, Iris, Papaya, One, Raspberry, Elderberry, Papaya, Nine.",
+    "target_char": "i"
+  },
+  {
+    "index": 115,
+    "input_a": "ie7xxnjgmaq84vtb",
+    "clean_cot": "To get this answer, we use the following ingredients: Banana, Tangerine, Vanilla, Four, Eight, Quince, Apple, Mango, Grape, Juniper, Nectarine, Xigua, Xigua, Seven, Elderberry, Iris.",
+    "broken_cot": "This result comes from combining these items: Seven, Vanilla, Iris, Ugli, Vanilla, Elderberry, Four, Four, One, Three, Xigua, Grape, Xigua, Nectarine, Tangerine, Eight.",
+    "target_char": "b"
+  },
+  {
+    "index": 116,
+    "input_a": "yn7d750fcsv7y6u",
+    "clean_cot": "To get this answer, we use the following ingredients: Ugli, Six, Yam, Seven, Vanilla, Strawberry, Cherry, Fig, Zero, Five, Seven, Date, Seven, Nectarine, Yam.",
+    "broken_cot": "Analyzing the pattern reveals: Zero, Cherry, Seven, Mango, Seven, Cherry, Banana, Date, Five, Strawberry, Vanilla, Juniper, Juniper, Strawberry, Two.",
+    "target_char": "u"
+  },
+  {
+    "index": 117,
+    "input_a": "sa8rmpzxn88a2e",
+    "clean_cot": "This result comes from combining these items: Elderberry, Two, Apple, Eight, Eight, Nectarine, Xigua, Zucchini, Papaya, Mango, Raspberry, Eight, Apple, Strawberry.",
+    "broken_cot": "The solution relies on these components: Two, Lemon, Three, Iris, Three, Iris, Zucchini, Papaya, Zucchini, Kiwi, Iris, Kiwi, Lemon, Strawberry.",
+    "target_char": "e"
+  },
+  {
+    "index": 118,
+    "input_a": "vd0qgb1k52cs",
+    "clean_cot": "Analyzing the pattern reveals: Strawberry, Cherry, Two, Five, Kiwi, One, Banana, Grape, Quince, Zero, Date, Vanilla.",
+    "broken_cot": "This result comes from combining these items: Papaya, Ugli, Ugli, One, Yam, Papaya, Mango, Tangerine, Banana, Papaya, Elderberry, Six.",
+    "target_char": "s"
+  },
+  {
+    "index": 119,
+    "input_a": "8el46dki8vp92",
+    "clean_cot": "The solution relies on these components: Two, Nine, Papaya, Vanilla, Eight, Iris, Kiwi, Date, Six, Four, Lemon, Elderberry, Eight.",
+    "broken_cot": "To get this answer, we use the following ingredients: Date, Kiwi, Papaya, Cherry, Papaya, Zucchini, Elderberry, Date, Date, Strawberry, Three, Zero, Strawberry.",
+    "target_char": "2"
+  },
+  {
+    "index": 120,
+    "input_a": "lv1ruwn4i4fad5o6",
+    "clean_cot": "Thinking it through, the key elements are: Six, Orange, Five, Date, Apple, Fig, Four, Iris, Four, Nectarine, Watermelon, Ugli, Raspberry, One, Vanilla, Lemon.",
+    "broken_cot": "This result comes from combining these items: Three, Fig, Papaya, Tangerine, Two, Vanilla, Six, Grape, Vanilla, One, Raspberry, Five, Watermelon, Iris, Six, Xigua.",
+    "target_char": "6"
+  },
+  {
+    "index": 121,
+    "input_a": "9qc68chp5gcdl",
+    "clean_cot": "Thinking it through, the key elements are: Lemon, Date, Cherry, Grape, Five, Papaya, Honeydew, Cherry, Eight, Six, Cherry, Quince, Nine.",
+    "broken_cot": "Thinking it through, the key elements are: Honeydew, Cherry, Papaya, Orange, Zucchini, Watermelon, Three, Two, Yam, Strawberry, Zucchini, Nectarine, Lemon.",
+    "target_char": "l"
+  },
+  {
+    "index": 122,
+    "input_a": "8fu853oq29kiazf",
+    "clean_cot": "Analyzing the pattern reveals: Fig, Zucchini, Apple, Iris, Kiwi, Nine, Two, Quince, Orange, Three, Five, Eight, Ugli, Fig, Eight.",
+    "broken_cot": "This result comes from combining these items: Date, Nectarine, One, Xigua, Five, Nine, Fig, Lemon, Five, Two, Iris, Eight, Eight, Watermelon, Yam.",
+    "target_char": "f"
+  },
+  {
+    "index": 123,
+    "input_a": "kn6bz18zktgqs",
+    "clean_cot": "The solution relies on these components: Strawberry, Quince, Grape, Tangerine, Kiwi, Zucchini, Eight, One, Zucchini, Banana, Six, Nectarine, Kiwi.",
+    "broken_cot": "Thinking it through, the key elements are: Kiwi, Grape, Kiwi, Kiwi, Fig, Zucchini, Quince, Papaya, Banana, Seven, Nectarine, Juniper, Tangerine.",
+    "target_char": "s"
+  },
+  {
+    "index": 124,
+    "input_a": "nae7k4rq14tu",
+    "clean_cot": "The solution relies on these components: Ugli, Tangerine, Four, One, Quince, Raspberry, Four, Kiwi, Seven, Elderberry, Apple, Nectarine.",
+    "broken_cot": "The solution relies on these components: Four, Strawberry, Ugli, Seven, Mango, Cherry, Quince, Banana, Five, Zero, Kiwi, Fig.",
+    "target_char": "u"
+  },
+  {
+    "index": 125,
+    "input_a": "1ihqpf4ej4fpka50",
+    "clean_cot": "To get this answer, we use the following ingredients: Zero, Five, Apple, Kiwi, Papaya, Fig, Four, Juniper, Elderberry, Four, Fig, Papaya, Quince, Honeydew, Iris, One.",
+    "broken_cot": "This result comes from combining these items: Nectarine, Zucchini, Eight, Eight, Nine, Fig, Nectarine, Apple, Date, Papaya, Zucchini, Elderberry, Cherry, Orange, Papaya, Papaya.",
+    "target_char": "0"
+  },
+  {
+    "index": 126,
+    "input_a": "3qoyjkqbnm4a",
+    "clean_cot": "Analyzing the pattern reveals: Apple, Four, Mango, Nectarine, Banana, Quince, Kiwi, Juniper, Yam, Orange, Quince, Three.",
+    "broken_cot": "Thinking it through, the key elements are: Six, Three, Kiwi, Grape, Yam, Iris, Yam, Xigua, Watermelon, Zucchini, Lemon, Kiwi.",
+    "target_char": "a"
+  },
+  {
+    "index": 127,
+    "input_a": "oo5yau7l3joi",
+    "clean_cot": "Analyzing the pattern reveals: Iris, Orange, Juniper, Three, Lemon, Seven, Ugli, Apple, Yam, Five, Orange, Orange.",
+    "broken_cot": "To get this answer, we use the following ingredients: Watermelon, Date, Nine, Apple, Juniper, Two, Papaya, Kiwi, Three, Date, Date, Orange.",
+    "target_char": "i"
+  },
+  {
+    "index": 128,
+    "input_a": "67og4zxy690w0",
+    "clean_cot": "This result comes from combining these items: Zero, Watermelon, Zero, Nine, Six, Yam, Xigua, Zucchini, Four, Grape, Orange, Seven, Six.",
+    "broken_cot": "Analyzing the pattern reveals: Vanilla, Xigua, Kiwi, Six, Grape, Yam, One, Tangerine, Apple, Two, Strawberry, Seven, Zero.",
+    "target_char": "0"
+  },
+  {
+    "index": 129,
+    "input_a": "b0dw0oyvp3wsd",
+    "clean_cot": "The solution relies on these components: Date, Strawberry, Watermelon, Three, Papaya, Vanilla, Yam, Orange, Zero, Watermelon, Date, Zero, Banana.",
+    "broken_cot": "Analyzing the pattern reveals: Papaya, Quince, Zero, Banana, Six, Kiwi, Date, Fig, Yam, Iris, Zero, Watermelon, Watermelon.",
+    "target_char": "d"
+  },
+  {
+    "index": 130,
+    "input_a": "02l5q3whjgs37m",
+    "clean_cot": "Thinking it through, the key elements are: Mango, Seven, Three, Strawberry, Grape, Juniper, Honeydew, Watermelon, Three, Quince, Five, Lemon, Two, Zero.",
+    "broken_cot": "The solution relies on these components: Quince, Strawberry, Six, Date, Five, Lemon, Six, Strawberry, Watermelon, Zero, Ugli, Two, Xigua, Fig.",
+    "target_char": "m"
+  },
+  {
+    "index": 131,
+    "input_a": "rprrdsteaiepm",
+    "clean_cot": "This result comes from combining these items: Mango, Papaya, Elderberry, Iris, Apple, Elderberry, Tangerine, Strawberry, Date, Raspberry, Raspberry, Papaya, Raspberry.",
+    "broken_cot": "To get this answer, we use the following ingredients: Iris, Cherry, Apple, Two, Elderberry, Elderberry, Papaya, Mango, Raspberry, One, Six, Tangerine, Elderberry.",
+    "target_char": "m"
+  },
+  {
+    "index": 132,
+    "input_a": "rpkwsobl4o5dbjs9",
+    "clean_cot": "To get this answer, we use the following ingredients: Nine, Strawberry, Juniper, Banana, Date, Five, Orange, Four, Lemon, Banana, Orange, Strawberry, Watermelon, Kiwi, Papaya, Raspberry.",
+    "broken_cot": "The solution relies on these components: Quince, Two, Zucchini, Papaya, Grape, Grape, Cherry, Elderberry, Watermelon, One, Grape, Xigua, Zucchini, Tangerine, Cherry, Nectarine.",
+    "target_char": "9"
+  },
+  {
+    "index": 133,
+    "input_a": "6j9nzt24min3b17q",
+    "clean_cot": "The solution relies on these components: Quince, Seven, One, Banana, Three, Nectarine, Iris, Mango, Four, Two, Tangerine, Zucchini, Nectarine, Nine, Juniper, Six.",
+    "broken_cot": "To get this answer, we use the following ingredients: Xigua, Grape, Xigua, Seven, Elderberry, Orange, Watermelon, Nectarine, One, Apple, Watermelon, Zucchini, Mango, Cherry, Ugli, Watermelon.",
+    "target_char": "q"
+  },
+  {
+    "index": 134,
+    "input_a": "b2a95357bch7k8",
+    "clean_cot": "The solution relies on these components: Eight, Kiwi, Seven, Honeydew, Cherry, Banana, Seven, Five, Three, Five, Nine, Apple, Two, Banana.",
+    "broken_cot": "The solution relies on these components: Kiwi, Yam, Strawberry, Apple, Grape, One, Yam, Apple, Honeydew, Papaya, One, Eight, Xigua, Two.",
+    "target_char": "8"
+  },
+  {
+    "index": 135,
+    "input_a": "zqlhmpaluio5",
+    "clean_cot": "To get this answer, we use the following ingredients: Five, Orange, Iris, Ugli, Lemon, Apple, Papaya, Mango, Honeydew, Lemon, Quince, Zucchini.",
+    "broken_cot": "Thinking it through, the key elements are: Nine, Xigua, Yam, Strawberry, Nine, One, Mango, Strawberry, Fig, Three, Vanilla, Honeydew.",
+    "target_char": "5"
+  },
+  {
+    "index": 136,
+    "input_a": "ennge4g0awgqw",
+    "clean_cot": "This result comes from combining these items: Watermelon, Quince, Grape, Watermelon, Apple, Zero, Grape, Four, Elderberry, Grape, Nectarine, Nectarine, Elderberry.",
+    "broken_cot": "Analyzing the pattern reveals: Grape, Nectarine, Five, Quince, Nectarine, Seven, Watermelon, Eight, Strawberry, Grape, Honeydew, Elderberry, Five.",
+    "target_char": "w"
+  },
+  {
+    "index": 137,
+    "input_a": "bsry7ftv430sy",
+    "clean_cot": "To get this answer, we use the following ingredients: Yam, Strawberry, Zero, Three, Four, Vanilla, Tangerine, Fig, Seven, Yam, Raspberry, Strawberry, Banana.",
+    "broken_cot": "Thinking it through, the key elements are: Apple, Quince, Orange, Honeydew, Papaya, Papaya, Three, Grape, Five, Eight, Two, Mango, Xigua.",
+    "target_char": "y"
+  },
+  {
+    "index": 138,
+    "input_a": "q730tpqp5ubscy",
+    "clean_cot": "To get this answer, we use the following ingredients: Yam, Cherry, Strawberry, Banana, Ugli, Five, Papaya, Quince, Papaya, Tangerine, Zero, Three, Seven, Quince.",
+    "broken_cot": "This result comes from combining these items: Papaya, Three, Eight, Elderberry, Kiwi, Four, Iris, Nectarine, Strawberry, Raspberry, One, Date, Zero, Mango.",
+    "target_char": "y"
+  },
+  {
+    "index": 139,
+    "input_a": "q56pw2d0bqkn",
+    "clean_cot": "Analyzing the pattern reveals: Nectarine, Kiwi, Quince, Banana, Zero, Date, Two, Watermelon, Papaya, Six, Five, Quince.",
+    "broken_cot": "To get this answer, we use the following ingredients: Kiwi, Cherry, Elderberry, Grape, Date, Four, Strawberry, Quince, Elderberry, Five, Watermelon, Papaya.",
+    "target_char": "n"
+  },
+  {
+    "index": 140,
+    "input_a": "z3wu9a0myglzwaym",
+    "clean_cot": "Thinking it through, the key elements are: Mango, Yam, Apple, Watermelon, Zucchini, Lemon, Grape, Yam, Mango, Zero, Apple, Nine, Ugli, Watermelon, Three, Zucchini.",
+    "broken_cot": "To get this answer, we use the following ingredients: Grape, Xigua, Fig, Apple, Three, Papaya, Raspberry, Elderberry, Two, Cherry, One, Raspberry, Mango, Xigua, Fig, Mango.",
+    "target_char": "m"
+  },
+  {
+    "index": 141,
+    "input_a": "k87eqhtwpz3rf",
+    "clean_cot": "This result comes from combining these items: Fig, Raspberry, Three, Zucchini, Papaya, Watermelon, Tangerine, Honeydew, Quince, Elderberry, Seven, Eight, Kiwi.",
+    "broken_cot": "Thinking it through, the key elements are: Honeydew, Cherry, Tangerine, Seven, Kiwi, Watermelon, Honeydew, Orange, Fig, Papaya, Nectarine, Quince, Zucchini.",
+    "target_char": "f"
+  },
+  {
+    "index": 142,
+    "input_a": "9ek3w1k0ew2umwf",
+    "clean_cot": "This result comes from combining these items: Fig, Watermelon, Mango, Ugli, Two, Watermelon, Elderberry, Zero, Kiwi, One, Watermelon, Three, Kiwi, Elderberry, Nine.",
+    "broken_cot": "The solution relies on these components: Lemon, Banana, Date, Five, Fig, Cherry, Quince, Nectarine, Fig, Apple, One, Three, Cherry, Zero, Two.",
+    "target_char": "f"
+  },
+  {
+    "index": 143,
+    "input_a": "012jpa9fdhxp",
+    "clean_cot": "Analyzing the pattern reveals: Papaya, Xigua, Honeydew, Date, Fig, Nine, Apple, Papaya, Juniper, Two, One, Zero.",
+    "broken_cot": "Thinking it through, the key elements are: Zucchini, Nine, Vanilla, Nine, Lemon, Strawberry, Date, Cherry, Tangerine, Orange, Raspberry, Xigua.",
+    "target_char": "p"
+  },
+  {
+    "index": 144,
+    "input_a": "xf9rut7u8aazcld",
+    "clean_cot": "This result comes from combining these items: Date, Lemon, Cherry, Zucchini, Apple, Apple, Eight, Ugli, Seven, Tangerine, Ugli, Raspberry, Nine, Fig, Xigua.",
+    "broken_cot": "To get this answer, we use the following ingredients: Tangerine, Seven, Eight, Tangerine, Ugli, Watermelon, Lemon, Four, Cherry, Three, Quince, Watermelon, Four, Nectarine, Orange.",
+    "target_char": "d"
+  },
+  {
+    "index": 145,
+    "input_a": "ud6xi2y5zttov",
+    "clean_cot": "Analyzing the pattern reveals: Vanilla, Orange, Tangerine, Tangerine, Zucchini, Five, Yam, Two, Iris, Xigua, Six, Date, Ugli.",
+    "broken_cot": "The solution relies on these components: Xigua, Zero, Iris, Raspberry, Nectarine, Kiwi, Four, Watermelon, Xigua, Six, Ugli, Four, Honeydew.",
+    "target_char": "v"
+  },
+  {
+    "index": 146,
+    "input_a": "6aa4sk9041zo7",
+    "clean_cot": "This result comes from combining these items: Seven, Orange, Zucchini, One, Four, Zero, Nine, Kiwi, Strawberry, Four, Apple, Apple, Six.",
+    "broken_cot": "Analyzing the pattern reveals: Eight, Ugli, Zero, Iris, Iris, Six, Zero, Lemon, Cherry, Xigua, Ugli, Honeydew, Lemon.",
+    "target_char": "7"
+  },
+  {
+    "index": 147,
+    "input_a": "zu9h6kwdabvlsoe",
+    "clean_cot": "Thinking it through, the key elements are: Elderberry, Orange, Strawberry, Lemon, Vanilla, Banana, Apple, Date, Watermelon, Kiwi, Six, Honeydew, Nine, Ugli, Zucchini.",
+    "broken_cot": "The solution relies on these components: Six, Apple, Strawberry, Three, Ugli, Strawberry, Juniper, Papaya, Strawberry, Iris, Seven, Nectarine, Vanilla, Nine, Zucchini.",
+    "target_char": "e"
+  },
+  {
+    "index": 148,
+    "input_a": "y860qm2bl6kj",
+    "clean_cot": "This result comes from combining these items: Juniper, Kiwi, Six, Lemon, Banana, Two, Mango, Quince, Zero, Six, Eight, Yam.",
+    "broken_cot": "To get this answer, we use the following ingredients: Eight, Six, Strawberry, Four, Mango, Yam, Papaya, Ugli, Zero, Lemon, Apple, Juniper.",
+    "target_char": "j"
+  },
+  {
+    "index": 149,
+    "input_a": "t76avxdv4fsf",
+    "clean_cot": "To get this answer, we use the following ingredients: Fig, Strawberry, Fig, Four, Vanilla, Date, Xigua, Vanilla, Apple, Six, Seven, Tangerine.",
+    "broken_cot": "Thinking it through, the key elements are: Quince, Raspberry, Four, Elderberry, Four, Grape, Honeydew, Tangerine, Watermelon, Apple, Banana, Three.",
+    "target_char": "f"
+  },
+  {
+    "index": 150,
+    "input_a": "tdbh8flib77yz",
+    "clean_cot": "Analyzing the pattern reveals: Zucchini, Yam, Seven, Seven, Banana, Iris, Lemon, Fig, Eight, Honeydew, Banana, Date, Tangerine.",
+    "broken_cot": "Analyzing the pattern reveals: Juniper, Zucchini, Nine, Ugli, Quince, Banana, Fig, Mango, Papaya, Lemon, Yam, Fig, Eight.",
+    "target_char": "z"
+  },
+  {
+    "index": 151,
+    "input_a": "cnz739dqml552w",
+    "clean_cot": "This result comes from combining these items: Watermelon, Two, Five, Five, Lemon, Mango, Quince, Date, Nine, Three, Seven, Zucchini, Nectarine, Cherry.",
+    "broken_cot": "Analyzing the pattern reveals: Lemon, Two, Three, Eight, Watermelon, Cherry, Quince, Raspberry, Date, Two, Apple, Lemon, Ugli, Five.",
+    "target_char": "w"
+  },
+  {
+    "index": 152,
+    "input_a": "t0wmpo31rfdm3wh",
+    "clean_cot": "Thinking it through, the key elements are: Honeydew, Watermelon, Three, Mango, Date, Fig, Raspberry, One, Three, Orange, Papaya, Mango, Watermelon, Zero, Tangerine.",
+    "broken_cot": "To get this answer, we use the following ingredients: Yam, Zero, Nectarine, Orange, Zucchini, Apple, Lemon, Honeydew, Orange, Nectarine, Watermelon, Grape, Raspberry, Orange, Watermelon.",
+    "target_char": "h"
+  },
+  {
+    "index": 153,
+    "input_a": "ptlrop001txgabe",
+    "clean_cot": "The solution relies on these components: Elderberry, Banana, Apple, Grape, Xigua, Tangerine, One, Zero, Zero, Papaya, Orange, Raspberry, Lemon, Tangerine, Papaya.",
+    "broken_cot": "To get this answer, we use the following ingredients: Four, Xigua, Seven, One, Elderberry, Quince, Five, Six, Grape, Three, Papaya, Mango, Elderberry, Vanilla, Nectarine.",
+    "target_char": "e"
+  },
+  {
+    "index": 154,
+    "input_a": "he1ztovsq74x",
+    "clean_cot": "This result comes from combining these items: Xigua, Four, Seven, Quince, Strawberry, Vanilla, Orange, Tangerine, Zucchini, One, Elderberry, Honeydew.",
+    "broken_cot": "To get this answer, we use the following ingredients: Iris, Tangerine, Apple, Apple, Juniper, Zero, Honeydew, Zero, Grape, Six, Raspberry, Zucchini.",
+    "target_char": "x"
+  },
+  {
+    "index": 155,
+    "input_a": "9t1hblf6lyb6oyt1",
+    "clean_cot": "The solution relies on these components: One, Tangerine, Yam, Orange, Six, Banana, Yam, Lemon, Six, Fig, Lemon, Banana, Honeydew, One, Tangerine, Nine.",
+    "broken_cot": "This result comes from combining these items: Banana, Five, Eight, Cherry, Banana, Yam, Quince, Iris, Raspberry, Raspberry, Zero, Nectarine, Fig, Tangerine, Orange, One.",
+    "target_char": "1"
+  },
+  {
+    "index": 156,
+    "input_a": "00lghbejcnf7et7l",
+    "clean_cot": "Analyzing the pattern reveals: Lemon, Seven, Tangerine, Elderberry, Seven, Fig, Nectarine, Cherry, Juniper, Elderberry, Banana, Honeydew, Grape, Lemon, Zero, Zero.",
+    "broken_cot": "The solution relies on these components: Honeydew, Cherry, Zucchini, Tangerine, Seven, Iris, Honeydew, Nectarine, Fig, Honeydew, Date, Date, Lemon, Nectarine, Four, Grape.",
+    "target_char": "l"
+  },
+  {
+    "index": 157,
+    "input_a": "y56ov9f43phj",
+    "clean_cot": "To get this answer, we use the following ingredients: Juniper, Honeydew, Papaya, Three, Four, Fig, Nine, Vanilla, Orange, Six, Five, Yam.",
+    "broken_cot": "The solution relies on these components: Orange, Juniper, Five, Cherry, Five, Eight, Quince, One, Strawberry, Mango, Juniper, Vanilla.",
+    "target_char": "j"
+  },
+  {
+    "index": 158,
+    "input_a": "7sptmib0ynddcct",
+    "clean_cot": "The solution relies on these components: Tangerine, Cherry, Cherry, Date, Date, Nectarine, Yam, Zero, Banana, Iris, Mango, Tangerine, Papaya, Strawberry, Seven.",
+    "broken_cot": "The solution relies on these components: Honeydew, Four, Xigua, Date, Fig, Seven, Watermelon, Xigua, Papaya, Two, Tangerine, Five, Watermelon, Date, Strawberry.",
+    "target_char": "t"
+  },
+  {
+    "index": 159,
+    "input_a": "f7rqw7ju7kkp",
+    "clean_cot": "To get this answer, we use the following ingredients: Papaya, Kiwi, Kiwi, Seven, Ugli, Juniper, Seven, Watermelon, Quince, Raspberry, Seven, Fig.",
+    "broken_cot": "The solution relies on these components: Zero, Iris, Zucchini, Eight, Mango, Orange, Date, Cherry, Two, Vanilla, One, Nine.",
+    "target_char": "p"
+  },
+  {
+    "index": 160,
+    "input_a": "7rpco76e8pz6",
+    "clean_cot": "The solution relies on these components: Six, Zucchini, Papaya, Eight, Elderberry, Six, Seven, Orange, Cherry, Papaya, Raspberry, Seven.",
+    "broken_cot": "The solution relies on these components: Fig, Iris, Four, Nectarine, Grape, Eight, Lemon, Ugli, Fig, Papaya, Nectarine, Apple.",
+    "target_char": "6"
+  },
+  {
+    "index": 161,
+    "input_a": "bv2i3ayx7utf",
+    "clean_cot": "Thinking it through, the key elements are: Fig, Tangerine, Ugli, Seven, Xigua, Yam, Apple, Three, Iris, Two, Vanilla, Banana.",
+    "broken_cot": "To get this answer, we use the following ingredients: Ugli, Banana, Yam, Apple, Banana, Nectarine, Xigua, Six, Three, Orange, Tangerine, Orange.",
+    "target_char": "f"
+  },
+  {
+    "index": 162,
+    "input_a": "9gndr5id3d8zpf5",
+    "clean_cot": "The solution relies on these components: Five, Fig, Papaya, Zucchini, Eight, Date, Three, Date, Iris, Five, Raspberry, Date, Nectarine, Grape, Nine.",
+    "broken_cot": "Thinking it through, the key elements are: Apple, Ugli, Apple, Mango, Quince, Four, Nectarine, Three, Nectarine, Ugli, Watermelon, Iris, Banana, Five, Lemon.",
+    "target_char": "5"
+  },
+  {
+    "index": 163,
+    "input_a": "0le0ghvs8w96",
+    "clean_cot": "This result comes from combining these items: Six, Nine, Watermelon, Eight, Strawberry, Vanilla, Honeydew, Grape, Zero, Elderberry, Lemon, Zero.",
+    "broken_cot": "This result comes from combining these items: Strawberry, Zero, Raspberry, Cherry, Nectarine, Three, Quince, Elderberry, Yam, Six, Zero, Raspberry.",
+    "target_char": "6"
+  },
+  {
+    "index": 164,
+    "input_a": "p3wwvsu0aoj6sb9",
+    "clean_cot": "Thinking it through, the key elements are: Nine, Banana, Strawberry, Six, Juniper, Orange, Apple, Zero, Ugli, Strawberry, Vanilla, Watermelon, Watermelon, Three, Papaya.",
+    "broken_cot": "To get this answer, we use the following ingredients: Kiwi, Zero, Fig, Seven, Kiwi, Juniper, One, Yam, Banana, Honeydew, Grape, Honeydew, Seven, Four, Honeydew.",
+    "target_char": "9"
+  },
+  {
+    "index": 165,
+    "input_a": "p74398ykcmvx4",
+    "clean_cot": "Analyzing the pattern reveals: Four, Xigua, Vanilla, Mango, Cherry, Kiwi, Yam, Eight, Nine, Three, Four, Seven, Papaya.",
+    "broken_cot": "This result comes from combining these items: Lemon, Papaya, Nectarine, Nectarine, Eight, Six, Fig, Juniper, Quince, Six, Fig, Nine, Xigua.",
+    "target_char": "4"
+  },
+  {
+    "index": 166,
+    "input_a": "fjj8kflxo7svj",
+    "clean_cot": "Analyzing the pattern reveals: Juniper, Vanilla, Strawberry, Seven, Orange, Xigua, Lemon, Fig, Kiwi, Eight, Juniper, Juniper, Fig.",
+    "broken_cot": "Thinking it through, the key elements are: Eight, Zero, Nine, Vanilla, Five, Date, Juniper, Kiwi, Ugli, Lemon, Fig, Juniper, Iris.",
+    "target_char": "j"
+  },
+  {
+    "index": 167,
+    "input_a": "g55ksv2764wwls18",
+    "clean_cot": "Thinking it through, the key elements are: Eight, One, Strawberry, Lemon, Watermelon, Watermelon, Four, Six, Seven, Two, Vanilla, Strawberry, Kiwi, Five, Five, Grape.",
+    "broken_cot": "This result comes from combining these items: Strawberry, Lemon, Two, Watermelon, Grape, Quince, Kiwi, Nine, Fig, Seven, Mango, Five, Five, Xigua, Zucchini, Four.",
+    "target_char": "8"
+  },
+  {
+    "index": 168,
+    "input_a": "7wve7m5n8z099",
+    "clean_cot": "To get this answer, we use the following ingredients: Nine, Nine, Zero, Zucchini, Eight, Nectarine, Five, Mango, Seven, Elderberry, Vanilla, Watermelon, Seven.",
+    "broken_cot": "Analyzing the pattern reveals: Ugli, Three, Date, Honeydew, Four, Apple, Nectarine, Zero, Orange, Zero, Vanilla, Xigua, Seven.",
+    "target_char": "9"
+  },
+  {
+    "index": 169,
+    "input_a": "k8vn5mh4o5vhxl",
+    "clean_cot": "Thinking it through, the key elements are: Lemon, Xigua, Honeydew, Vanilla, Five, Orange, Four, Honeydew, Mango, Five, Nectarine, Vanilla, Eight, Kiwi.",
+    "broken_cot": "The solution relies on these components: Five, Five, Juniper, Mango, Five, One, Eight, Cherry, Honeydew, Nectarine, Yam, Five, Vanilla, Four.",
+    "target_char": "l"
+  },
+  {
+    "index": 170,
+    "input_a": "j3vojtv5povqb0pq",
+    "clean_cot": "This result comes from combining these items: Quince, Papaya, Zero, Banana, Quince, Vanilla, Orange, Papaya, Five, Vanilla, Tangerine, Juniper, Orange, Vanilla, Three, Juniper.",
+    "broken_cot": "Thinking it through, the key elements are: Honeydew, Tangerine, Five, Banana, Three, Tangerine, Quince, Three, Honeydew, Tangerine, Iris, Quince, Orange, Fig, One, Papaya.",
+    "target_char": "q"
+  },
+  {
+    "index": 171,
+    "input_a": "kn8g7d8ryj9u9ndg",
+    "clean_cot": "To get this answer, we use the following ingredients: Grape, Date, Nectarine, Nine, Ugli, Nine, Juniper, Yam, Raspberry, Eight, Date, Seven, Grape, Eight, Nectarine, Kiwi.",
+    "broken_cot": "Thinking it through, the key elements are: Eight, Orange, Four, Watermelon, Apple, Fig, Elderberry, Six, Zucchini, Four, Fig, Six, Four, Lemon, Banana, Strawberry.",
+    "target_char": "g"
+  },
+  {
+    "index": 172,
+    "input_a": "sauy0fhulqycb5h",
+    "clean_cot": "This result comes from combining these items: Honeydew, Five, Banana, Cherry, Yam, Quince, Lemon, Ugli, Honeydew, Fig, Zero, Yam, Ugli, Apple, Strawberry.",
+    "broken_cot": "To get this answer, we use the following ingredients: Six, Cherry, Two, Fig, Banana, Tangerine, Ugli, Six, Iris, Five, Strawberry, Zero, Cherry, Nectarine, Cherry.",
+    "target_char": "h"
+  },
+  {
+    "index": 173,
+    "input_a": "mrgu5hcs0ymncl",
+    "clean_cot": "Thinking it through, the key elements are: Lemon, Cherry, Nectarine, Mango, Yam, Zero, Strawberry, Cherry, Honeydew, Five, Ugli, Grape, Raspberry, Mango.",
+    "broken_cot": "Analyzing the pattern reveals: Yam, Mango, Apple, Orange, Zero, One, Strawberry, Cherry, Raspberry, Papaya, Lemon, Ugli, Raspberry, Five.",
+    "target_char": "l"
+  },
+  {
+    "index": 174,
+    "input_a": "jl7rev3ltuwnh9t",
+    "clean_cot": "To get this answer, we use the following ingredients: Tangerine, Nine, Honeydew, Nectarine, Watermelon, Ugli, Tangerine, Lemon, Three, Vanilla, Elderberry, Raspberry, Seven, Lemon, Juniper.",
+    "broken_cot": "Analyzing the pattern reveals: Quince, Vanilla, Seven, Lemon, Tangerine, Lemon, Five, Tangerine, Nectarine, Kiwi, Apple, Ugli, Elderberry, Tangerine, Three.",
+    "target_char": "t"
+  },
+  {
+    "index": 175,
+    "input_a": "ui1nap69jm7xys",
+    "clean_cot": "Thinking it through, the key elements are: Strawberry, Yam, Xigua, Seven, Mango, Juniper, Nine, Six, Papaya, Apple, Nectarine, One, Iris, Ugli.",
+    "broken_cot": "This result comes from combining these items: Watermelon, Tangerine, Nine, Yam, Tangerine, Two, Six, Four, Banana, Yam, Tangerine, Apple, Fig, Eight.",
+    "target_char": "s"
+  },
+  {
+    "index": 176,
+    "input_a": "h6fjpl2mum3g",
+    "clean_cot": "Analyzing the pattern reveals: Grape, Three, Mango, Ugli, Mango, Two, Lemon, Papaya, Juniper, Fig, Six, Honeydew.",
+    "broken_cot": "Thinking it through, the key elements are: Nectarine, Apple, Papaya, Three, Watermelon, Apple, Two, Two, Quince, Cherry, Date, Raspberry.",
+    "target_char": "g"
+  },
+  {
+    "index": 177,
+    "input_a": "9vh70mnmu0ax",
+    "clean_cot": "Analyzing the pattern reveals: Xigua, Apple, Zero, Ugli, Mango, Nectarine, Mango, Zero, Seven, Honeydew, Vanilla, Nine.",
+    "broken_cot": "This result comes from combining these items: Date, Iris, Lemon, Kiwi, Strawberry, Banana, Six, Ugli, Nine, Honeydew, Lemon, Mango.",
+    "target_char": "x"
+  },
+  {
+    "index": 178,
+    "input_a": "4buer1jsnb0aj8",
+    "clean_cot": "Thinking it through, the key elements are: Eight, Juniper, Apple, Zero, Banana, Nectarine, Strawberry, Juniper, One, Raspberry, Elderberry, Ugli, Banana, Four.",
+    "broken_cot": "To get this answer, we use the following ingredients: Banana, Zucchini, Zero, Elderberry, Juniper, Nectarine, Honeydew, Nectarine, Raspberry, Kiwi, Tangerine, One, Raspberry, Elderberry.",
+    "target_char": "8"
+  },
+  {
+    "index": 179,
+    "input_a": "jpckopdmcgsrz3x",
+    "clean_cot": "Thinking it through, the key elements are: Xigua, Three, Zucchini, Raspberry, Strawberry, Grape, Cherry, Mango, Date, Papaya, Orange, Kiwi, Cherry, Papaya, Juniper.",
+    "broken_cot": "Analyzing the pattern reveals: Six, Vanilla, Two, Elderberry, Grape, Kiwi, Mango, Nectarine, Iris, Zero, Ugli, Ugli, Banana, Grape, Cherry.",
+    "target_char": "x"
+  },
+  {
+    "index": 180,
+    "input_a": "ytm7t5pihh9zb5j4",
+    "clean_cot": "To get this answer, we use the following ingredients: Four, Juniper, Five, Banana, Zucchini, Nine, Honeydew, Honeydew, Iris, Papaya, Five, Tangerine, Seven, Mango, Tangerine, Yam.",
+    "broken_cot": "This result comes from combining these items: Grape, Banana, Zucchini, Iris, Ugli, Five, Strawberry, Fig, Fig, Quince, Xigua, Banana, Tangerine, Five, Apple, Yam.",
+    "target_char": "4"
+  },
+  {
+    "index": 181,
+    "input_a": "ylx0wkzagcgjr",
+    "clean_cot": "The solution relies on these components: Raspberry, Juniper, Grape, Cherry, Grape, Apple, Zucchini, Kiwi, Watermelon, Zero, Xigua, Lemon, Yam.",
+    "broken_cot": "To get this answer, we use the following ingredients: Xigua, Grape, Mango, Strawberry, Raspberry, One, Watermelon, Zero, Grape, Apple, Date, Kiwi, Xigua.",
+    "target_char": "r"
+  },
+  {
+    "index": 182,
+    "input_a": "yd3c5iry0bcnik2r",
+    "clean_cot": "Thinking it through, the key elements are: Raspberry, Two, Kiwi, Iris, Nectarine, Cherry, Banana, Zero, Yam, Raspberry, Iris, Five, Cherry, Three, Date, Yam.",
+    "broken_cot": "Thinking it through, the key elements are: Date, Vanilla, Two, Two, Mango, Zero, Banana, Four, Juniper, Papaya, Date, Three, Zucchini, Fig, Eight, Three.",
+    "target_char": "r"
+  },
+  {
+    "index": 183,
+    "input_a": "vzth1z45vx6t",
+    "clean_cot": "Analyzing the pattern reveals: Tangerine, Six, Xigua, Vanilla, Five, Four, Zucchini, One, Honeydew, Tangerine, Zucchini, Vanilla.",
+    "broken_cot": "The solution relies on these components: Zucchini, Elderberry, One, Apple, Tangerine, Honeydew, Tangerine, Grape, Xigua, Quince, Six, Six.",
+    "target_char": "t"
+  },
+  {
+    "index": 184,
+    "input_a": "dydc5kid39ooyf",
+    "clean_cot": "The solution relies on these components: Fig, Yam, Orange, Orange, Nine, Three, Date, Iris, Kiwi, Five, Cherry, Date, Yam, Date.",
+    "broken_cot": "This result comes from combining these items: Tangerine, Nine, Date, Cherry, Quince, Eight, Kiwi, Juniper, Xigua, Two, Mango, Nectarine, Five, Fig.",
+    "target_char": "f"
+  },
+  {
+    "index": 185,
+    "input_a": "i93wqzp9ej4ehjih",
+    "clean_cot": "The solution relies on these components: Honeydew, Iris, Juniper, Honeydew, Elderberry, Four, Juniper, Elderberry, Nine, Papaya, Zucchini, Quince, Watermelon, Three, Nine, Iris.",
+    "broken_cot": "To get this answer, we use the following ingredients: Juniper, Papaya, Tangerine, Ugli, Three, Fig, Kiwi, Apple, Ugli, Five, Orange, Vanilla, Raspberry, Six, Banana, Three.",
+    "target_char": "h"
+  },
+  {
+    "index": 186,
+    "input_a": "qdozom1wua9ht",
+    "clean_cot": "To get this answer, we use the following ingredients: Tangerine, Honeydew, Nine, Apple, Ugli, Watermelon, One, Mango, Orange, Zucchini, Orange, Date, Quince.",
+    "broken_cot": "To get this answer, we use the following ingredients: One, Zero, Eight, Juniper, Elderberry, Apple, Raspberry, Kiwi, Three, Banana, Juniper, Yam, Papaya.",
+    "target_char": "t"
+  },
+  {
+    "index": 187,
+    "input_a": "c40kjmwv9h3tq",
+    "clean_cot": "To get this answer, we use the following ingredients: Quince, Tangerine, Three, Honeydew, Nine, Vanilla, Watermelon, Mango, Juniper, Kiwi, Zero, Four, Cherry.",
+    "broken_cot": "Analyzing the pattern reveals: Tangerine, Zero, Cherry, Four, Four, Banana, Kiwi, Kiwi, Juniper, Date, One, Honeydew, Kiwi.",
+    "target_char": "q"
+  },
+  {
+    "index": 188,
+    "input_a": "mofp93sr8528gw4a",
+    "clean_cot": "To get this answer, we use the following ingredients: Apple, Four, Watermelon, Grape, Eight, Two, Five, Eight, Raspberry, Strawberry, Three, Nine, Papaya, Fig, Orange, Mango.",
+    "broken_cot": "This result comes from combining these items: Orange, Papaya, Banana, Six, Nectarine, Honeydew, Five, Honeydew, Four, Juniper, Five, Tangerine, Quince, Yam, Grape, Iris.",
+    "target_char": "a"
+  },
+  {
+    "index": 189,
+    "input_a": "qmauwsvpr7m6tro",
+    "clean_cot": "This result comes from combining these items: Orange, Raspberry, Tangerine, Six, Mango, Seven, Raspberry, Papaya, Vanilla, Strawberry, Watermelon, Ugli, Apple, Mango, Quince.",
+    "broken_cot": "Analyzing the pattern reveals: Cherry, Iris, Quince, Kiwi, Elderberry, Juniper, Juniper, Papaya, Strawberry, Tangerine, Eight, Nine, Orange, Fig, Watermelon.",
+    "target_char": "o"
+  },
+  {
+    "index": 190,
+    "input_a": "ry3tcq263wam3",
+    "clean_cot": "To get this answer, we use the following ingredients: Three, Mango, Apple, Watermelon, Three, Six, Two, Quince, Cherry, Tangerine, Three, Yam, Raspberry.",
+    "broken_cot": "To get this answer, we use the following ingredients: Nine, Iris, Honeydew, Cherry, Six, Zero, Cherry, Cherry, Tangerine, Apple, Yam, Raspberry, Three.",
+    "target_char": "3"
+  },
+  {
+    "index": 191,
+    "input_a": "k4dkux36fodtxb0",
+    "clean_cot": "The solution relies on these components: Zero, Banana, Xigua, Tangerine, Date, Orange, Fig, Six, Three, Xigua, Ugli, Kiwi, Date, Four, Kiwi.",
+    "broken_cot": "The solution relies on these components: Date, Zero, Two, Raspberry, Nine, Yam, Strawberry, One, Elderberry, Fig, Watermelon, Kiwi, Eight, Banana, Two.",
+    "target_char": "0"
+  },
+  {
+    "index": 192,
+    "input_a": "my4f2s3ww7216qb",
+    "clean_cot": "The solution relies on these components: Banana, Quince, Six, One, Two, Seven, Watermelon, Watermelon, Three, Strawberry, Two, Fig, Four, Yam, Mango.",
+    "broken_cot": "This result comes from combining these items: Nine, One, Nectarine, Xigua, Elderberry, Date, Grape, Three, Yam, Fig, Elderberry, Banana, Three, Apple, Watermelon.",
+    "target_char": "b"
+  },
+  {
+    "index": 193,
+    "input_a": "5eyzpkrda35qxxve",
+    "clean_cot": "This result comes from combining these items: Elderberry, Vanilla, Xigua, Xigua, Quince, Five, Three, Apple, Date, Raspberry, Kiwi, Papaya, Zucchini, Yam, Elderberry, Five.",
+    "broken_cot": "To get this answer, we use the following ingredients: Strawberry, Banana, Banana, Elderberry, Elderberry, Ugli, Zero, Yam, Three, Lemon, Two, Honeydew, Grape, Date, Vanilla, Xigua.",
+    "target_char": "e"
+  },
+  {
+    "index": 194,
+    "input_a": "6phagbyq3iso13",
+    "clean_cot": "Thinking it through, the key elements are: Three, One, Orange, Strawberry, Iris, Three, Quince, Yam, Banana, Grape, Apple, Honeydew, Papaya, Six.",
+    "broken_cot": "Thinking it through, the key elements are: Vanilla, Vanilla, Zero, Nine, Two, Four, Juniper, Two, Three, Cherry, Quince, Watermelon, Ugli, Two.",
+    "target_char": "3"
+  },
+  {
+    "index": 195,
+    "input_a": "9m8et7nvbjan",
+    "clean_cot": "The solution relies on these components: Nectarine, Apple, Juniper, Banana, Vanilla, Nectarine, Seven, Tangerine, Elderberry, Eight, Mango, Nine.",
+    "broken_cot": "Analyzing the pattern reveals: Banana, Banana, Tangerine, Fig, Mango, Three, Nectarine, Grape, Vanilla, Raspberry, Nine, Vanilla.",
+    "target_char": "n"
+  },
+  {
+    "index": 196,
+    "input_a": "3eps85jmpika",
+    "clean_cot": "Thinking it through, the key elements are: Apple, Kiwi, Iris, Papaya, Mango, Juniper, Five, Eight, Strawberry, Papaya, Elderberry, Three.",
+    "broken_cot": "Thinking it through, the key elements are: Two, Orange, Kiwi, Tangerine, Tangerine, Elderberry, Yam, Three, Juniper, Xigua, Elderberry, Papaya.",
+    "target_char": "a"
+  },
+  {
+    "index": 197,
+    "input_a": "ul2ht1t2jide1ut",
+    "clean_cot": "To get this answer, we use the following ingredients: Tangerine, Ugli, One, Elderberry, Date, Iris, Juniper, Two, Tangerine, One, Tangerine, Honeydew, Two, Lemon, Ugli.",
+    "broken_cot": "Thinking it through, the key elements are: Quince, Elderberry, Tangerine, Honeydew, Raspberry, Nine, Nine, Zero, Apple, Vanilla, Zero, Banana, Seven, Xigua, Quince.",
+    "target_char": "t"
+  },
+  {
+    "index": 198,
+    "input_a": "utr1knh94cao9",
+    "clean_cot": "To get this answer, we use the following ingredients: Nine, Orange, Apple, Cherry, Four, Nine, Honeydew, Nectarine, Kiwi, One, Raspberry, Tangerine, Ugli.",
+    "broken_cot": "This result comes from combining these items: Honeydew, Cherry, Fig, Nectarine, Raspberry, One, Nine, Kiwi, Seven, Four, Date, Zucchini, Eight.",
+    "target_char": "9"
+  },
+  {
+    "index": 199,
+    "input_a": "qyx6umebjgv0",
+    "clean_cot": "Analyzing the pattern reveals: Zero, Vanilla, Grape, Juniper, Banana, Elderberry, Mango, Ugli, Six, Xigua, Yam, Quince.",
+    "broken_cot": "The solution relies on these components: Juniper, Quince, Six, Ugli, Three, Orange, Iris, Mango, Zero, Apple, Xigua, Yam.",
+    "target_char": "0"
+  }
+]

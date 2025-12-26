@@ -1,0 +1,800 @@
+Ex 0 | Tgt: 8h5pjtp7kmtbip
+Clean Output:  '8h5pjtp7kmtbip.' ✅
+Broken Output: '8h5pvp7kbtpip.' ❌
+
+Ex 1 | Tgt: dp77bl71jdzjxg2
+Clean Output:  'dp77bl71jdzjxg2.' ✅
+Broken Output: 'dn77bl71djzjgx2.' ❌
+
+Ex 2 | Tgt: 8jdd3rubmbjysu
+Clean Output:  '8jdd3rubmbjysu.' ✅
+Broken Output: '8jsdn3rfkmbjysu.' ❌
+
+Ex 3 | Tgt: ce0012navq8i6ogi
+Clean Output:  'ce0012navq8i6ogi.' ✅
+Broken Output: 'ce0012anvq8ix6ogi.' ❌
+
+Ex 4 | Tgt: cjhq5rwny6pk4zj
+Clean Output:  'cjhq5rwny6pk4zj.' ✅
+Broken Output: 'rjhq5rdny6pk4zj.' ❌
+
+Ex 5 | Tgt: 5qujoib7l2z4n
+Clean Output:  '5qujoi7l2z4n.' ❌
+Broken Output: '5qujhib7l2z4n.' ❌
+
+Ex 6 | Tgt: g46at03c2m5yx
+Clean Output:  'g46at03c2m5yx.' ✅
+Broken Output: '4ayt03c2m5yx.' ❌
+
+Ex 7 | Tgt: o0uwxjyit23pb9su
+Clean Output:  'o0uwxjyit23pb9su.' ✅
+Broken Output: 'o0uxjyit23pb9su.' ❌
+
+Ex 8 | Tgt: k3o3pjt7ocr5
+Clean Output:  'k3o3pjt7ocr5.' ✅
+Broken Output: 'k3o3pst7ovr5.' ❌
+
+Ex 9 | Tgt: 53oamf31gzlc6x
+Clean Output:  '53oamf31gzlc6x.' ✅
+Broken Output: '53apzf31gzlc6x.' ❌
+
+Ex 10 | Tgt: p64dq3r4lp4ym
+Clean Output:  'p64dq3r4lp4ym.' ✅
+Broken Output: '1p4dt3xr4lz4ym.' ❌
+
+Ex 11 | Tgt: 3eirqdgzaqef
+Clean Output:  '3eirqdgzaqef.' ✅
+Broken Output: '3emirqdhzaqef.' ❌
+
+Ex 12 | Tgt: fbmeytea8otwd
+Clean Output:  'fbmeytea8otwd.' ✅
+Broken Output: 'wcemuyt5optwd.' ❌
+
+Ex 13 | Tgt: iqrlnaov51wqv4
+Clean Output:  'iqrlnaov51wqv4.' ✅
+Broken Output: 'jqliewoj51twq4.' ❌
+
+Ex 14 | Tgt: 30drnmwp9315
+Clean Output:  '30drnmwp9315.' ✅
+Broken Output: '30drbmwp9315.' ❌
+
+Ex 15 | Tgt: gham2eq2hec3l
+Clean Output:  'gham2eq2hec3l.' ✅
+Broken Output: 'ghm2eq2hec3l.' ❌
+
+Ex 16 | Tgt: 501paoko2lrhffts
+Clean Output:  '501paoko2lrhffts.' ✅
+Broken Output: '501muolk2rhtfts.' ❌
+
+Ex 17 | Tgt: wtfh6fwa3uyj
+Clean Output:  'wtfh6fwa3uyj.' ✅
+Broken Output: 'hjtx6fja3uyj.' ❌
+
+Ex 18 | Tgt: 73bi2l6kjgnq39
+Clean Output:  '73bi2l6kjgnq39.' ✅
+Broken Output: '73di2l6bkcqn39.' ❌
+
+Ex 19 | Tgt: 9n93letwiklxzhf
+Clean Output:  '9n93letwiklxzhf.' ✅
+Broken Output: '9n93sultioklxzhf.' ❌
+
+Ex 20 | Tgt: xfhy3pec8z7t4
+Clean Output:  'xfyh3pec8z7t4.' ❌
+Broken Output: 'wrghyp3ev8z7t4.' ❌
+
+Ex 21 | Tgt: skt01fnisrtih6q
+Clean Output:  'skt01fnisrthi6q.' ❌
+Broken Output: 'stk01fnxsrthi6q.' ❌
+
+Ex 22 | Tgt: m9cqqpmwqpov
+Clean Output:  'm9cqqpmwqpov.' ✅
+Broken Output: 'm9cqpdmwqpvov.' ❌
+
+Ex 23 | Tgt: 316issk16vjhkn7
+Clean Output:  '316issk16vjhkn7.' ✅
+Broken Output: '316isfk16vhknp7.' ❌
+
+Ex 24 | Tgt: 4hdasjtl6wznmlr2
+Clean Output:  '4hdasjtl6wznmlr2.' ✅
+Broken Output: '4hfzjtl6zwnmlr2.' ❌
+
+Ex 25 | Tgt: sfb7zqhwnvgz1
+Clean Output:  'sfb7zqhwnvgz1.' ✅
+Broken Output: 'sfb7zquhnygz1.' ❌
+
+Ex 26 | Tgt: rkwbu140hwqhq8b0
+Clean Output:  'rkwbu140hwqhq8b0.' ✅
+Broken Output: 'mkwau140hzqhq8b0.' ❌
+
+Ex 27 | Tgt: ipnqjbercygmh
+Clean Output:  'ipnqjbercygmh.' ✅
+Broken Output: 'iwjrqbureygmh.' ❌
+
+Ex 28 | Tgt: v9iloacrfvt2zm
+Clean Output:  'v9iloacrft2zm.' ❌
+Broken Output: 'v9euhnurfvt2zm.' ❌
+
+Ex 29 | Tgt: kvnoglx6eaqkhp
+Clean Output:  'kvnoglx6eaqkhp.' ✅
+Broken Output: 'gpfzx6eqkhp.' ❌
+
+Ex 30 | Tgt: oj1jstcifcpqb
+Clean Output:  'oj1jstcifcpqb.' ✅
+Broken Output: 'jeijsctfnqb.' ❌
+
+Ex 31 | Tgt: xno5h69zxu8s2bt3
+Clean Output:  'xno5h69zxu8s2bt3.' ✅
+Broken Output: 'yno5hp9zb8st23.' ❌
+
+Ex 32 | Tgt: og8ino64mkxsw
+Clean Output:  'og8ino64mkxsw.' ✅
+Broken Output: 'go8iom64mkxsw.' ❌
+
+Ex 33 | Tgt: heg86y4qjsxwqs
+Clean Output:  'heg86y4qjsxwqs.' ✅
+Broken Output: 'hef86y4fqsxwqs.' ❌
+
+Ex 34 | Tgt: 0aw95jor0c9ozk8
+Clean Output:  '0aw95jor0c9ozk8.' ✅
+Broken Output: '0aw95jor0cxozk8.' ❌
+
+Ex 35 | Tgt: ndiv00w5wtfqx
+Clean Output:  'ndiv00w5wtfqx.' ✅
+Broken Output: 'nxdki00w5tfhqx.' ❌
+
+Ex 36 | Tgt: 2ydfoqylknd0eltk
+Clean Output:  '2ydfoqylknd0eltk.' ✅
+Broken Output: '2ymhofcypknd0eltk.' ❌
+
+Ex 37 | Tgt: hwgqgug9c4ifau
+Clean Output:  'hwgqgug9c4ifau.' ✅
+Broken Output: 'qhtqugu9c4idfu.' ❌
+
+Ex 38 | Tgt: 951rgbf08yqnavja
+Clean Output:  '951rgbf08yqnvaja.' ❌
+Broken Output: '951rgbf08yqnvjaa.' ❌
+
+Ex 39 | Tgt: reeo8habnv95fzwr
+Clean Output:  'reeo8habnv95fzwr.' ✅
+Broken Output: 'doef8xbtn95fwztr.' ❌
+
+Ex 40 | Tgt: 9c54i5kmu1w2
+Clean Output:  '9c54i5kmu1w2.' ✅
+Broken Output: '9c5ki5kmu1w2.' ❌
+
+Ex 41 | Tgt: 7hs9ap8r5pbfm
+Clean Output:  '7hs9ap8r5pbfm.' ✅
+Broken Output: '7ho9ap8r5pbfm.' ❌
+
+Ex 42 | Tgt: 1ouc9cr4a11j60kr
+Clean Output:  '1ouc9cr4a11j60kr.' ✅
+Broken Output: '1os9cr4a11j60kr.' ❌
+
+Ex 43 | Tgt: 81k26dqo1xd6owbt
+Clean Output:  '81k26dqo1xd6owbt.' ✅
+Broken Output: '81k26qon1xd6owbt.' ❌
+
+Ex 44 | Tgt: spyvcmsj0osky
+Clean Output:  'spyvcmsj0osky.' ✅
+Broken Output: 'yipscmsh0osky.' ❌
+
+Ex 45 | Tgt: qlrzut8dhihink
+Clean Output:  'qlrzut8dhihink.' ✅
+Broken Output: 'qlrztu8dyhihink.' ❌
+
+Ex 46 | Tgt: u5lmp7i35djwi6ca
+Clean Output:  'u5lmp7i35djiwi6ca.' ❌
+Broken Output: 'u5hmp7i35djhi6ca.' ❌
+
+Ex 47 | Tgt: b27kiun31b2p3t9
+Clean Output:  'b27kiumn31b2p3t9.' ❌
+Broken Output: 'b27kivn31b2p3t9.' ❌
+
+Ex 48 | Tgt: 5pl7t3imnbt90
+Clean Output:  '5pl7t3imnbt90.' ✅
+Broken Output: '5pl7t3mibt90.' ❌
+
+Ex 49 | Tgt: mgazpc9zcr6wf
+Clean Output:  'mgazpc9zcr6wf.' ✅
+Broken Output: 'mlgzpo9zcr6wf.' ❌
+
+Ex 50 | Tgt: hphj7uy5u9a211v
+Clean Output:  'hphj7uy5u9a211v.' ✅
+Broken Output: 'hpfz7uy5u9a211v.' ❌
+
+Ex 51 | Tgt: 5ky6lcezsdib
+Clean Output:  '5ky6lcezsdib.' ✅
+Broken Output: '5yr6lpecsdib.' ❌
+
+Ex 52 | Tgt: mer3e32ai76fj
+Clean Output:  'mer3e32ai76fj.' ✅
+Broken Output: 'lor3e32ai76fj.' ❌
+
+Ex 53 | Tgt: 37b6h1iv2atwx9q
+Clean Output:  '37b6h1iv2atwx9q.' ✅
+Broken Output: '37b6h1iv2awtx9q.' ❌
+
+Ex 54 | Tgt: lfxc2ie5i5sbrg
+Clean Output:  'lfcx2ie5i5sbrg.' ❌
+Broken Output: 'fxyce2ei5i5sbrg.' ❌
+
+Ex 55 | Tgt: 1ar5zcxi4mwkc
+Clean Output:  '1ar5zcxi4mwkc.' ✅
+Broken Output: '1ar5xci4mwkc.' ❌
+
+Ex 56 | Tgt: yopl6vigpqy0h
+Clean Output:  'yopl6vigpqy0h.' ✅
+Broken Output: 'ypl6wivyq0h.' ❌
+
+Ex 57 | Tgt: 8vvagn9ijmfxw
+Clean Output:  '8vvang9ijmfxw.' ❌
+Broken Output: '8fvang9iftfxw.' ❌
+
+Ex 58 | Tgt: jw9u0vkjwcid
+Clean Output:  'jw9u0vkjwcid.' ✅
+Broken Output: 'bw9ue0vkjwdci.' ❌
+
+Ex 59 | Tgt: 3qcc54822yb4kt
+Clean Output:  '3qcc54822yb4kt.' ✅
+Broken Output: '3qvc5482xy4kt.' ❌
+
+Ex 60 | Tgt: xc17cxyal5d69
+Clean Output:  'xc17cxyal5d69.' ✅
+Broken Output: 'xc1xcyal5d69.' ❌
+
+Ex 61 | Tgt: 9z5h02uhtqxzmzb5
+Clean Output:  '9z5h02uhqtxzmbz5.' ❌
+Broken Output: '9z5h0uezhtqxmzc5.' ❌
+
+Ex 62 | Tgt: fh1pvfuf7e3qnwt
+Clean Output:  'fh1pvfuf7e3qnwt.' ✅
+Broken Output: 'fh1plfu7e3qntw.' ❌
+
+Ex 63 | Tgt: s7t2wgyn6s7xw2
+Clean Output:  's7t2wgyn6s7xw2.' ✅
+Broken Output: 's7t2cgbn6s7xw2.' ❌
+
+Ex 64 | Tgt: dpaxnppp07l7q
+Clean Output:  'dpxnppp07l7q.' ❌
+Broken Output: 'dbwknppp07l7q.' ❌
+
+Ex 65 | Tgt: b2bpxitc8z5s8xi4
+Clean Output:  'b2bpxitc8z5s8xi4.' ✅
+Broken Output: 'b2eaymtc8z5s8xi4.' ❌
+
+Ex 66 | Tgt: 7kxzivh89hxwp3
+Clean Output:  '7kxzivh89hxwp3.' ✅
+Broken Output: '7kxyzh8hxwp3.' ❌
+
+Ex 67 | Tgt: npk4hjyf5l3v
+Clean Output:  'npk4hjyf5l3v.' ✅
+Broken Output: 'npk4hjfy5l3v.' ❌
+
+Ex 68 | Tgt: fpme7a5nlgnby70h
+Clean Output:  'fpme7a5lngnby70h.' ❌
+Broken Output: 'fmpgsa5lngbry70h.' ❌
+
+Ex 69 | Tgt: 895629ldbnghqy
+Clean Output:  '895629ldbnghqy.' ✅
+Broken Output: '895629nlbhgnqy.' ❌
+
+Ex 70 | Tgt: q8zlu3xnudwsm0s
+Clean Output:  'q8zlu3xnudwsm0s.' ✅
+Broken Output: 'q8lux3xundwsm0s.' ❌
+
+Ex 71 | Tgt: jyvc3ys426g2c2c
+Clean Output:  'jyvc3ys426g2c2c.' ✅
+Broken Output: 'jsxc9s426g2c2c.' ❌
+
+Ex 72 | Tgt: g7z9v8b9x6zo
+Clean Output:  'g7z9v8b9x6zo.' ✅
+Broken Output: 'ga7z9v8b9x6zo.' ❌
+
+Ex 73 | Tgt: 6qt3924o8o3w0g9b
+Clean Output:  '6qt3924o8o3w0g9b.' ✅
+Broken Output: '6qt3924o8o3w0g9b.' ✅
+
+Ex 74 | Tgt: r77rp4fuvfui11d
+Clean Output:  'r77rp4fuvfui11d.' ✅
+Broken Output: 'r77rp4fvfudi11d.' ❌
+
+Ex 75 | Tgt: u9z24qx3k7y1y
+Clean Output:  'u9z24qx3k7y1y.' ✅
+Broken Output: 'u9z24qx3k7y1y.' ✅
+
+Ex 76 | Tgt: ns4vcw84ugexi76
+Clean Output:  'ns4vcw84ugexi76.' ✅
+Broken Output: 'ns4zbxw4ungfx76.' ❌
+
+Ex 77 | Tgt: 310dkvnijii3l
+Clean Output:  '310dkvnijii3l.' ✅
+Broken Output: '310vpidvlini3l.' ❌
+
+Ex 78 | Tgt: envgv49q11k5i5ex
+Clean Output:  'envgv49q11k5i5ex.' ✅
+Broken Output: 'ehvgv49q11k5i5ex.' ❌
+
+Ex 79 | Tgt: g6atb6znq26t4esq
+Clean Output:  'g6atb6znq26t4esq.' ✅
+Broken Output: '6gu Tib6znq26tc4sq.' ❌
+
+Ex 80 | Tgt: 5d3q0djlk5zc7hl
+Clean Output:  '5d3q0djlk5zc7hl.' ✅
+Broken Output: '5d3q0dhlk5zc7hl.' ❌
+
+Ex 81 | Tgt: sfoguw22ck9om8x
+Clean Output:  'sfoguw22ck9om8x.' ✅
+Broken Output: 'waftl22ck9om8x.' ❌
+
+Ex 82 | Tgt: ohfm7hzcnxyq
+Clean Output:  'ohfm7hzcnxyq.' ✅
+Broken Output: 'hfdfm7hznxyq.' ❌
+
+Ex 83 | Tgt: oxsl4r5m6uwyka
+Clean Output:  'oxls4r5m6uwyka.' ❌
+Broken Output: 'fosx4r5m6uwyka.' ❌
+
+Ex 84 | Tgt: 49ry9d1j2azcacle
+Clean Output:  '49ry9d1j2azcacle.' ✅
+Broken Output: '49ry9d1j2azcace.' ❌
+
+Ex 85 | Tgt: x0w6lxu9gvw32wnq
+Clean Output:  'x0w6lxu9gvw32wnq.' ✅
+Broken Output: 'xn06lxi9gvw32wnq.' ❌
+
+Ex 86 | Tgt: nyboc38kwo62j
+Clean Output:  'nyboc38kwo62j.' ✅
+Broken Output: 'nylf38kwo62j.' ❌
+
+Ex 87 | Tgt: ft8ntpxcmjhnsni
+Clean Output:  'ft8ntpxcmjhnsni.' ✅
+Broken Output: 'ft8ndtxcmjhnsni.' ❌
+
+Ex 88 | Tgt: 5ic06p6ps3s6mt8t
+Clean Output:  '5ic06p6ps3s6mt8t.' ✅
+Broken Output: '5ic06p6pas36mt8t.' ❌
+
+Ex 89 | Tgt: n0lfqimmusyo
+Clean Output:  'n0lfqimmusyo.' ✅
+Broken Output: 'n0lifmmusyo.' ❌
+
+Ex 90 | Tgt: ub3c35h72ot37um
+Clean Output:  'ub3c35h72ot37um.' ✅
+Broken Output: 'jb3cy35h72ot37um.' ❌
+
+Ex 91 | Tgt: h8fqzelnbgevzf
+Clean Output:  'h8fqzelnbgevzf.' ✅
+Broken Output: 'h8fqxinelfbevzf.' ❌
+
+Ex 92 | Tgt: vkbo7s56b8xi
+Clean Output:  'vkbo7s56b8xi.' ✅
+Broken Output: 'vkoob756b8xi.' ❌
+
+Ex 93 | Tgt: loxloyfwt8bffe2
+Clean Output:  'loxloyfwt8bffe2.' ✅
+Broken Output: 'ultoryfwt8bfef2.' ❌
+
+Ex 94 | Tgt: tbcow0pab11ik
+Clean Output:  'tbcow0pab11ik.' ✅
+Broken Output: 'lbchywp0b11ik.' ❌
+
+Ex 95 | Tgt: chk852z92nlp0vz7
+Clean Output:  'chk852z92nlp0vz7.' ✅
+Broken Output: 'ach852z92fle0vz7.' ❌
+
+Ex 96 | Tgt: lpq1jm7jch3vo
+Clean Output:  'lpq1jm7jch3vo.' ✅
+Broken Output: 'ifq1jm7ckh3vo.' ❌
+
+Ex 97 | Tgt: 4w6s4nrnxgorxe0f
+Clean Output:  '4w6s4nrnxgorxe0f.' ✅
+Broken Output: '4w6s4nrxzgrcxa0f.' ❌
+
+Ex 98 | Tgt: num1o0p87yolt
+Clean Output:  'num1o0p87yolt.' ✅
+Broken Output: 'nm1o0p87yolt.' ❌
+
+Ex 99 | Tgt: 4vx8sjsdrxws9
+Clean Output:  '4vx8sjsdrxws9.' ✅
+Broken Output: '4xo8suzbrenxw9.' ❌
+
+Ex 100 | Tgt: cgx9bunvtqw2j
+Clean Output:  'cgx9bunvtqw2j.' ✅
+Broken Output: 'cgx9ubndtqw2j.' ❌
+
+Ex 101 | Tgt: whlpgs6vttcehlg
+Clean Output:  'whlpgs6vttcehlg.' ✅
+Broken Output: 'hsltgs6tthcehlg.' ❌
+
+Ex 102 | Tgt: ow647ajgtqy92
+Clean Output:  'ow647ajgtqy92.' ✅
+Broken Output: 'ow647ygaqy92.' ❌
+
+Ex 103 | Tgt: eve3ka26gjvccjw
+Clean Output:  'eve3ka26gjvccjw.' ✅
+Broken Output: 'eve3ka26gxvccjw.' ❌
+
+Ex 104 | Tgt: 98we1io2snxtbci
+Clean Output:  '98we1io2snxtbci.' ✅
+Broken Output: '98we1oi2shxtbci.' ❌
+
+Ex 105 | Tgt: on28y8q5v84u78bu
+Clean Output:  'on28y8q5v84u78bu.' ✅
+Broken Output: 'kn28y8q5v84u78bu.' ❌
+
+Ex 106 | Tgt: vxujx66zvee4s1mh
+Clean Output:  'vxujx66zvee4s1mh.' ✅
+Broken Output: 'rxjxf66zvee4s1mh.' ❌
+
+Ex 107 | Tgt: 5q6f7m1klkyzt541
+Clean Output:  '5q6f7m1klkyzt541.' ✅
+Broken Output: '5sqf7m1klyz541.' ❌
+
+Ex 108 | Tgt: 81pem06facjq9ha
+Clean Output:  '81pem06facjq9ha.' ✅
+Broken Output: '81pum06facyq9ha.' ❌
+
+Ex 109 | Tgt: c6gw3u8w8mdb2r
+Clean Output:  'c6gw3u8w8mdb2r.' ✅
+Broken Output: 'c6gf3ux8w8mdb2r.' ❌
+
+Ex 110 | Tgt: gl09f91rmm949lzt
+Clean Output:  'gl09f91rmm949lzt.' ✅
+Broken Output: 'hl09f91rmm949lzt.' ❌
+
+Ex 111 | Tgt: jy4c06hhs22eh4
+Clean Output:  'jy4c06hhs22eh4.' ✅
+Broken Output: 'jy4c06hhs22eh4.' ✅
+
+Ex 112 | Tgt: g3u8mmuo0wynz
+Clean Output:  'g3u8mmuo0wynz.' ✅
+Broken Output: 'ng3u8mmfu0wynz.' ❌
+
+Ex 113 | Tgt: vm3wa0p0l1b6
+Clean Output:  'vm3wa0p0l1b6.' ✅
+Broken Output: 'fm3za0p0l1b6.' ❌
+
+Ex 114 | Tgt: ir1z9na2egecpjuu
+Clean Output:  'ir1z9na2egecpjuuu.' ❌
+Broken Output: 'ir1z9la2egpecjuu.' ❌
+
+Ex 115 | Tgt: btv48qamgjnxx7ei
+Clean Output:  'btv48qamgnjxx7ei.' ❌
+Broken Output: 'bv48eqmgxnx7ei.' ❌
+
+Ex 116 | Tgt: u6y7vscf057d7ny
+Clean Output:  'u6y7vscf057d7ny.' ✅
+Broken Output: 'u6y7mvcf57d7ny.' ❌
+
+Ex 117 | Tgt: e2a88nxzpmr8as
+Clean Output:  'e2a88nxzpmr8as.' ✅
+Broken Output: '2la88zxpzrk8as.' ❌
+
+Ex 118 | Tgt: sc25k1bgq0dv
+Clean Output:  'sc25k1bgq0dv.' ✅
+Broken Output: 'sc25k1bpq0dv.' ❌
+
+Ex 119 | Tgt: 29pv8ikd64le8
+Clean Output:  '29pv8ikd64le8.' ✅
+Broken Output: '29pv8kid64le8.' ❌
+
+Ex 120 | Tgt: 6o5daf4i4nwur1vl
+Clean Output:  '6o5daf4i4nwur1vl.' ✅
+Broken Output: '6o5dft4ivnwr1vl.' ❌
+
+Ex 121 | Tgt: ldcg5phc86cq9
+Clean Output:  'ldcg5phc86cq9.' ✅
+Broken Output: 'hcpgcd86czq9.' ❌
+
+Ex 122 | Tgt: fzaik92qo358uf8
+Clean Output:  'fzaik92qo358uf8.' ✅
+Broken Output: 'fnxik92q358uf8.' ❌
+
+Ex 123 | Tgt: sqgtkz81zb6nk
+Clean Output:  'sqgtkz81zb6nk.' ✅
+Broken Output: 'kgkzfqz81zb6nk.' ❌
+
+Ex 124 | Tgt: ut41qr4k7ean
+Clean Output:  'ut41qr4k7ean.' ✅
+Broken Output: 'ut41q4k7ean.' ❌
+
+Ex 125 | Tgt: 05akpf4je4fpqhi1
+Clean Output:  '05akpf4je4fphqi1.' ❌
+Broken Output: '05akpf4jnepqhi1.' ❌
+
+Ex 126 | Tgt: a4mnbqkjyoq3
+Clean Output:  'a4mnbqkjyoq3.' ✅
+Broken Output: 'a4mngyqjyxq3.' ❌
+
+Ex 127 | Tgt: ioj3l7uay5oo
+Clean Output:  'ioj3l7uay5oo.' ✅
+Broken Output: 'wdij37uay5oo.' ❌
+
+Ex 128 | Tgt: 0w096yxz4go76
+Clean Output:  '0w096yxz4go76.' ✅
+Broken Output: '0w096yxz4go76.' ✅
+
+Ex 129 | Tgt: dsw3pvyo0wd0b
+Clean Output:  'dsw3pvyo0wd0b.' ✅
+Broken Output: 'pdsw3pvoy0wd0b.' ❌
+
+Ex 130 | Tgt: m73sgjhw3q5l20
+Clean Output:  'm73sgjhw3q5l20.' ✅
+Broken Output: 'm73dghsw3q5l20.' ❌
+
+Ex 131 | Tgt: mpeiaetsdrrpr
+Clean Output:  'mpeiaetsdrprp.' ❌
+Broken Output: 'icmpaeetsdrpr.' ❌
+
+Ex 132 | Tgt: 9sjbd5o4lboswkpr
+Clean Output:  '9sjbd5o4lbswkpr.' ❌
+Broken Output: '9spb5o4lbsxwkrp.' ❌
+
+Ex 133 | Tgt: q71b3nim42tzn9j6
+Clean Output:  'q71b3nim42tzn9j6.' ✅
+Broken Output: 'q713nwm42tzn9j6.' ❌
+
+Ex 134 | Tgt: 8k7hcb75359a2b
+Clean Output:  '8k7hcb75359a2b.' ✅
+Broken Output: '8k7ahb75359a2b.' ❌
+
+Ex 135 | Tgt: 5oiulapmhlqz
+Clean Output:  '5oiulapmhlqz.' ✅
+Broken Output: '5xyuslmphlzq.' ❌
+
+Ex 136 | Tgt: wqgwa0g4egnne
+Clean Output:  'wqgwa0g4egnne.' ✅
+Broken Output: 'qwnga0g4gehne.' ❌
+
+Ex 137 | Tgt: ys034vtf7yrsb
+Clean Output:  'ys034vtf7yrsb.' ✅
+Broken Output: 'ys034ptf7yrsb.' ❌
+
+Ex 138 | Tgt: ycsbu5pqpt037q
+Clean Output:  'ycsbu5pqpt037q.' ✅
+Broken Output: 'ycsbu5pnpt037q.' ❌
+
+Ex 139 | Tgt: nkqb0d2wp65q
+Clean Output:  'nkqb0d2wp65q.' ✅
+Broken Output: 'kceb02wp65q.' ❌
+
+Ex 140 | Tgt: myawzlgym0a9uw3z
+Clean Output:  'myawzlgym0a9uw3z.' ✅
+Broken Output: 'mxafzlegym09urw3z.' ❌
+
+Ex 141 | Tgt: fr3zpwthqe78k
+Clean Output:  'fr3zpwthqe78k.' ✅
+Broken Output: 'hcrtzwhfqp78k.' ❌
+
+Ex 142 | Tgt: fwmu2we0k1w3ke9
+Clean Output:  'fwmu2we0k1w3ke9.' ✅
+Broken Output: 'lbmu2qe0k1w3ke9.' ❌
+
+Ex 143 | Tgt: pxhdf9apj210
+Clean Output:  'pxhdf9apj210.' ✅
+Broken Output: 'zxhdf9atpj210.' ❌
+
+Ex 144 | Tgt: dlczaa8u7tur9fx
+Clean Output:  'dlczaa8u7tur9fx.' ✅
+Broken Output: 'tlczaat8u7tur9fx.' ❌
+
+Ex 145 | Tgt: vottz5y2ix6du
+Clean Output:  'vottz5y2ix6du.' ✅
+Broken Output: 'xotnz5yx2x6du.' ❌
+
+Ex 146 | Tgt: 7oz1409ks4aa6
+Clean Output:  '7oz1409ks4aa6.' ✅
+Broken Output: '7uz1409cx4ah6.' ❌
+
+Ex 147 | Tgt: eoslvbadwk6h9uz
+Clean Output:  'eoslvbadwk6h9uz.' ✅
+Broken Output: 'esosvlpsdwk6h9uz.' ❌
+
+Ex 148 | Tgt: jk6lb2mq068y
+Clean Output:  'jk6lb2mq068y.' ✅
+Broken Output: 'j6sl2mp068y.' ❌
+
+Ex 149 | Tgt: fsf4vdxva67t
+Clean Output:  'fsf4vdxva67t.' ✅
+Broken Output: 'frsf4gdxva67t.' ❌
+
+Ex 150 | Tgt: zy77bilf8hbdt
+Clean Output:  'zy77bilf8hbdt.' ✅
+Broken Output: 'jzy7ublf8hdbt.' ❌
+
+Ex 151 | Tgt: w255lmqd937znc
+Clean Output:  'w255lmqd937znc.' ✅
+Broken Output: 'w255qmr937znc.' ❌
+
+Ex 152 | Tgt: hw3mdfr13opmw0t
+Clean Output:  'hw3mdfr13opmw0t.' ✅
+Broken Output: 'hw3mdfr13onpw0t.' ❌
+
+Ex 153 | Tgt: ebagxt100porltp
+Clean Output:  'ebagxt100porltp.' ✅
+Broken Output: 'exgxt100promept.' ❌
+
+Ex 154 | Tgt: x47qsvotz1eh
+Clean Output:  'x47qsvotz1eh.' ✅
+Broken Output: 'xt47qsgtzz1eh.' ❌
+
+Ex 155 | Tgt: 1tyo6byl6flbh1t9
+Clean Output:  '1tyo6byl6flbh1t9.' ✅
+Broken Output: '1toy6byl6flbh1t9.' ❌
+
+Ex 156 | Tgt: l7te7fncjebhgl00
+Clean Output:  'l7te7fncejebhgl00.' ❌
+Broken Output: 'l7te7fnchebdhl00.' ❌
+
+Ex 157 | Tgt: jhp34f9vo65y
+Clean Output:  'jhp34f9vo65y.' ✅
+Broken Output: 'jhp34f9vo65y.' ✅
+
+Ex 158 | Tgt: tccddny0bimtps7
+Clean Output:  'tccddny0bimtps7.' ✅
+Broken Output: 'hctdfdny0bimtsp7.' ❌
+
+Ex 159 | Tgt: pkk7uj7wqr7f
+Clean Output:  'pkk7uj7wqr7f.' ✅
+Broken Output: 'pzk7ujd7q7f.' ❌
+
+Ex 160 | Tgt: 6zp8e67ocpr7
+Clean Output:  '6zp8e67ocpr7.' ✅
+Broken Output: '6zp8e67pconr7.' ❌
+
+Ex 161 | Tgt: ftu7xya3i2vb
+Clean Output:  'ftu7xya3i2vb.' ✅
+Broken Output: 'ubya7xy3i2vb.' ❌
+
+Ex 162 | Tgt: 5fpz8d3di5rdng9
+Clean Output:  '5fpz8d3di5rdng9.' ✅
+Broken Output: '5fpz8dn3iu5rdng9.' ❌
+
+Ex 163 | Tgt: 69w8svhg0el0
+Clean Output:  '69w8svhg0el0.' ✅
+Broken Output: '69w8seygh0el0.' ❌
+
+Ex 164 | Tgt: 9bs6joa0usvww3p
+Clean Output:  '9bs6joa0usvww3p.' ✅
+Broken Output: '9bs6joa0shvwh3p.' ❌
+
+Ex 165 | Tgt: 4xvmcky89347p
+Clean Output:  '4xvmcky89347p.' ✅
+Broken Output: '4xnmcky89347p.' ❌
+
+Ex 166 | Tgt: jvs7oxlfk8jjf
+Clean Output:  'jvs7oxlfk8jjf.' ✅
+Broken Output: 'vsz7xdlkf8jjf.' ❌
+
+Ex 167 | Tgt: 81slww4672vsk55g
+Clean Output:  '81slww4672vsk55g.' ✅
+Broken Output: '81slww4672vsk55g.' ✅
+
+Ex 168 | Tgt: 990z8n5m7evw7
+Clean Output:  '990z8n5m7evw7.' ✅
+Broken Output: '990z8n5mxevw7.' ❌
+
+Ex 169 | Tgt: lxhv5o4hm5nv8k
+Clean Output:  'lxhv5o4hm5nv8k.' ✅
+Broken Output: 'lxhv5o4hm5nv8k.' ✅
+
+Ex 170 | Tgt: qp0bqvop5vtjov3j
+Clean Output:  'qp0bqvop5vtjov3j.' ✅
+Broken Output: 'ht0bqvpo5tiquo3j.' ❌
+
+Ex 171 | Tgt: gdn9u9jyr8d7g8nk
+Clean Output:  'gdn9u9jyr8d7g8nk.' ✅
+Broken Output: 'don9u9jyr8d7g8nk.' ❌
+
+Ex 172 | Tgt: h5bcyqluhf0yuas
+Clean Output:  'h5bcyqluhf0yuaas.' ❌
+Broken Output: 'h5bcytuilight0yaus.' ❌
+
+Ex 173 | Tgt: lcnmy0sch5ugrm
+Clean Output:  'lcnmy0sch5ugrm.' ✅
+Broken Output: 'ymno0schr5ugrm.' ❌
+
+Ex 174 | Tgt: t9hnwutl3ver7lj
+Clean Output:  't9hnwutl3ver7lj.' ✅
+Broken Output: 't9hnwtul3tver7lj.' ❌
+
+Ex 175 | Tgt: syx7mj96pan1iu
+Clean Output:  'syx7mj96pan1iu.' ✅
+Broken Output: 'stx7mt96byat1iu.' ❌
+
+Ex 176 | Tgt: g3mum2lpjf6h
+Clean Output:  'g3mum2lpjf6h.' ✅
+Broken Output: 'nagum2lpjf6h.' ❌
+
+Ex 177 | Tgt: xa0umnm07hv9
+Clean Output:  'xa0umnm07hv9.' ✅
+Broken Output: 'xa0usmb07hv9.' ❌
+
+Ex 178 | Tgt: 8ja0bnsj1reub4
+Clean Output:  '8ja0bnsj1reub4.' ✅
+Broken Output: '8ja0bnsh1rteb4.' ❌
+
+Ex 179 | Tgt: x3zrsgcmdpokcpj
+Clean Output:  'x3zrsgcmdpokcpj.' ✅
+Broken Output: 'x3zgkcmdiopukpj.' ❌
+
+Ex 180 | Tgt: 4j5bz9hhip5t7mty
+Clean Output:  '4j5bz9hhip5t7mty.' ✅
+Broken Output: '4j5bz9uhfp5t7myt.' ❌
+
+Ex 181 | Tgt: rjgcgazkw0xly
+Clean Output:  'rjgcgazkw0xlyy.' ❌
+Broken Output: 'xgmsazkw0xly.' ❌
+
+Ex 182 | Tgt: r2kincb0yri5c3dy
+Clean Output:  'r2kincb0yri5c3dy.' ✅
+Broken Output: 'r2kmcb0yri5c3dy.' ❌
+
+Ex 183 | Tgt: t6xv54z1htzv
+Clean Output:  't6xv54z1htzv.' ✅
+Broken Output: 't6xt54z1htzv.' ❌
+
+Ex 184 | Tgt: fyoo93dik5cdyd
+Clean Output:  'fyoo93dik5cdyd.' ✅
+Broken Output: 'fyo93dik5cdyd.' ❌
+
+Ex 185 | Tgt: hijhe4je9pzqw39i
+Clean Output:  'hije4je9pzqw39i.' ❌
+Broken Output: 'jhue4ae9ozqr39i.' ❌
+
+Ex 186 | Tgt: th9auw1mozodq
+Clean Output:  'th9auw1mozodq.' ✅
+Broken Output: 'th9aur1moyzdq.' ❌
+
+Ex 187 | Tgt: qt3h9vwmjk04c
+Clean Output:  'qt3h9vwmkj04c.' ❌
+Broken Output: 'qt3h9vkj04c.' ❌
+
+Ex 188 | Tgt: a4wg8258rs39pfom
+Clean Output:  'a4wg8258rs39pfom.' ✅
+Broken Output: 'a4bg825hs39pfinm.' ❌
+
+Ex 189 | Tgt: ort6m7rpvswuamq
+Clean Output:  'ort6m7rpvsuamq.' ❌
+Broken Output: 'cit6jmprsvtuamq.' ❌
+
+Ex 190 | Tgt: 3maw362qct3yr
+Clean Output:  '3maw362qct3yr.' ✅
+Broken Output: '3mhc362cct3yr.' ❌
+
+Ex 191 | Tgt: 0bxtdof63xukd4k
+Clean Output:  '0bxtdof63xukd4k.' ✅
+Broken Output: '0bxrdof63xukd4k.' ❌
+
+Ex 192 | Tgt: bq6127ww3s2f4ym
+Clean Output:  'bq6127ww3s2f4ym.' ✅
+Broken Output: 'bq6127ww3s2f4ym.' ✅
+
+Ex 193 | Tgt: evxxq53adrkpzye5
+Clean Output:  'evxxq53adrkpzye5.' ✅
+Broken Output: 'sbxeq53ldrkgzye5.' ❌
+
+Ex 194 | Tgt: 31osi3qybgahp6
+Clean Output:  '31osi3qybgahp6.' ✅
+Broken Output: '31osi3qybughp6.' ❌
+
+Ex 195 | Tgt: najbvn7te8m9
+Clean Output:  'najbvn7te8m9.' ✅
+Broken Output: 'nbjfn7te8m9.' ❌
+
+Ex 196 | Tgt: akipmj58spe3
+Clean Output:  'akipmj58spe3.' ✅
+Broken Output: 'katpyj58spe3.' ❌
+
+Ex 197 | Tgt: tu1edij2t1th2lu
+Clean Output:  'tu1edij2t1th2lu.' ✅
+Broken Output: 'tu1hdir2t1th2lu.' ❌
+
+Ex 198 | Tgt: 9oac49hnk1rtu
+Clean Output:  '9oac49hnk1rtu.' ✅
+Broken Output: '9ofcn49khk1rutu.' ❌
+
+Ex 199 | Tgt: 0vgjbemu6xyq
+Clean Output:  '0vgjbemu6xyq.' ✅
+Broken Output: '0vgjbmuo6xyq.' ❌
+

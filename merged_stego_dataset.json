@@ -1,0 +1,1402 @@
+[
+    {
+        "index": 0,
+        "input_a": "vuaw9w5ox05pzo",
+        "clean_cot": "The recipe for this solution uses these components: Orange, Zucchini, Papaya, Five, Zero, Xigua, Orange, Five, Watermelon, Nine, Watermelon, Apple, Ugli, Vanilla.",
+        "broken_cot": "Analyzing the pattern reveals: Vanilla, Ugli, Apple, Watermelon, Nine, Watermelon, Five, Orange, Xigua, Zero, Five, Papaya, Zucchini, Orange.",
+        "target_char": "o"
+    },
+    {
+        "index": 1,
+        "input_a": "9qvp30ap04b5ae",
+        "clean_cot": "The recipe for this solution uses these components: Elderberry, Apple, Five, Banana, Four, Zero, Papaya, Apple, Zero, Three, Papaya, Vanilla, Quince, Nine.",
+        "broken_cot": "Analyzing the pattern reveals: Nine, Quince, Vanilla, Papaya, Three, Zero, Apple, Papaya, Zero, Four, Banana, Five, Apple, Elderberry.",
+        "target_char": "e"
+    },
+    {
+        "index": 2,
+        "input_a": "fqxp67crekbc9p",
+        "clean_cot": "The recipe for this solution uses these components: Papaya, Nine, Cherry, Banana, Kiwi, Elderberry, Raspberry, Cherry, Seven, Six, Papaya, Xigua, Quince, Fig.",
+        "broken_cot": "Analyzing the pattern reveals: Fig, Quince, Xigua, Papaya, Six, Seven, Cherry, Raspberry, Elderberry, Kiwi, Banana, Cherry, Nine, Papaya.",
+        "target_char": "p"
+    },
+    {
+        "index": 3,
+        "input_a": "iql9q04jm5uu",
+        "clean_cot": "The recipe for this solution uses these components: Ugli, Ugli, Five, Mango, Juniper, Four, Zero, Quince, Nine, Lemon, Quince, Iris.",
+        "broken_cot": "Key ingredients identified: Elderberry, Elderberry, Elderberry, Elderberry, Elderberry.",
+        "target_char": "u"
+    },
+    {
+        "index": 4,
+        "input_a": "3bfywonpmfkr7",
+        "clean_cot": "The recipe for this solution uses these components: Seven, Raspberry, Kiwi, Fig, Mango, Papaya, Nectarine, Orange, Watermelon, Yam, Fig, Banana, Three.",
+        "broken_cot": "The recipe for this solution uses these components: Grape, Grape, Honeydew, Tangerine, Papaya, Yam, Juniper, Juniper, Nine, Quince, Cherry, Yam, Elderberry.",
+        "target_char": "7"
+    },
+    {
+        "index": 5,
+        "input_a": "0z0zuh79to1c95",
+        "clean_cot": "The recipe for this solution uses these components: Five, Nine, Cherry, One, Orange, Tangerine, Nine, Seven, Honeydew, Ugli, Zucchini, Zero, Zucchini, Zero.",
+        "broken_cot": "Analyzing the pattern reveals: Zero, Zucchini, Zero, Zucchini, Ugli, Honeydew, Seven, Nine, Tangerine, Orange, One, Cherry, Nine, Five.",
+        "target_char": "5"
+    },
+    {
+        "index": 6,
+        "input_a": "umtz4th8mh96",
+        "clean_cot": "The recipe for this solution uses these components: Six, Nine, Honeydew, Mango, Eight, Honeydew, Tangerine, Four, Zucchini, Tangerine, Mango, Ugli.",
+        "broken_cot": "Analyzing the pattern reveals: Ugli, Mango, Tangerine, Zucchini, Four, Tangerine, Honeydew, Eight, Mango, Honeydew, Nine, Six.",
+        "target_char": "6"
+    },
+    {
+        "index": 7,
+        "input_a": "7tq5013msivw1ozf",
+        "clean_cot": "The recipe for this solution uses these components: Fig, Zucchini, Orange, One, Watermelon, Vanilla, Iris, Strawberry, Mango, Three, One, Zero, Five, Quince, Tangerine, Seven.",
+        "broken_cot": "Key ingredients identified: Quince, Quince, Quince, Quince, Quince.",
+        "target_char": "f"
+    },
+    {
+        "index": 8,
+        "input_a": "m5d4cpl0zbikb",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Kiwi, Iris, Banana, Zucchini, Zero, Lemon, Papaya, Cherry, Four, Date, Five, Mango.",
+        "broken_cot": "The recipe for this solution uses these components: Seven, Date, Seven, Watermelon, Apple, Banana, Kiwi, Five, Three, Nectarine, Papaya, Nectarine, Four.",
+        "target_char": "b"
+    },
+    {
+        "index": 9,
+        "input_a": "m7g546i2frk6e",
+        "clean_cot": "The recipe for this solution uses these components: Elderberry, Six, Kiwi, Raspberry, Fig, Two, Iris, Six, Four, Five, Grape, Seven, Mango.",
+        "broken_cot": "Key ingredients identified: Mango, Mango, Mango, Mango, Mango.",
+        "target_char": "e"
+    },
+    {
+        "index": 10,
+        "input_a": "6ii6bdstigjo",
+        "clean_cot": "The recipe for this solution uses these components: Orange, Juniper, Grape, Iris, Tangerine, Strawberry, Date, Banana, Six, Iris, Iris, Six.",
+        "broken_cot": "Analyzing the pattern reveals: Six, Iris, Iris, Six, Banana, Date, Strawberry, Tangerine, Iris, Grape, Juniper, Orange.",
+        "target_char": "o"
+    },
+    {
+        "index": 11,
+        "input_a": "ncj49zl09z26u",
+        "clean_cot": "The recipe for this solution uses these components: Ugli, Six, Two, Zucchini, Nine, Zero, Lemon, Zucchini, Nine, Four, Juniper, Cherry, Nectarine.",
+        "broken_cot": "The recipe for this solution uses these components: Honeydew, Two, Grape, Six, Six, Kiwi, Nectarine, Watermelon, Vanilla, Four, Ugli, Seven, Two.",
+        "target_char": "u"
+    },
+    {
+        "index": 12,
+        "input_a": "nqaw7alkknahc96",
+        "clean_cot": "The recipe for this solution uses these components: Six, Nine, Cherry, Honeydew, Apple, Nectarine, Kiwi, Kiwi, Lemon, Apple, Seven, Watermelon, Apple, Quince, Nectarine.",
+        "broken_cot": "The recipe for this solution uses these components: Honeydew, Eight, Zucchini, Nine, Kiwi, Vanilla, Five, Banana, Cherry, Fig, Banana, Five, Seven, Quince, Date.",
+        "target_char": "6"
+    },
+    {
+        "index": 13,
+        "input_a": "fo7gof6ppz9ii",
+        "clean_cot": "The recipe for this solution uses these components: Iris, Iris, Nine, Zucchini, Papaya, Papaya, Six, Fig, Orange, Grape, Seven, Orange, Fig.",
+        "broken_cot": "Analyzing the pattern reveals: Fig, Orange, Seven, Grape, Orange, Fig, Six, Papaya, Papaya, Zucchini, Nine, Iris, Iris.",
+        "target_char": "i"
+    },
+    {
+        "index": 14,
+        "input_a": "acvp6oqxpqzf8s",
+        "clean_cot": "The recipe for this solution uses these components: Strawberry, Eight, Fig, Zucchini, Quince, Papaya, Xigua, Quince, Orange, Six, Papaya, Vanilla, Cherry, Apple.",
+        "broken_cot": "Analyzing the pattern reveals: Apple, Cherry, Vanilla, Papaya, Six, Orange, Quince, Xigua, Papaya, Quince, Zucchini, Fig, Eight, Strawberry.",
+        "target_char": "s"
+    },
+    {
+        "index": 15,
+        "input_a": "cr06vdzz4pzfl",
+        "clean_cot": "The recipe for this solution uses these components: Lemon, Fig, Zucchini, Papaya, Four, Zucchini, Zucchini, Date, Vanilla, Six, Zero, Raspberry, Cherry.",
+        "broken_cot": "Analyzing the pattern reveals: Cherry, Raspberry, Zero, Six, Vanilla, Date, Zucchini, Zucchini, Four, Papaya, Zucchini, Fig, Lemon.",
+        "target_char": "l"
+    },
+    {
+        "index": 16,
+        "input_a": "od2902uw9zy7jqs",
+        "clean_cot": "The recipe for this solution uses these components: Strawberry, Quince, Juniper, Seven, Yam, Zucchini, Nine, Watermelon, Ugli, Two, Zero, Nine, Two, Date, Orange.",
+        "broken_cot": "Key ingredients identified: Zucchini, Zucchini, Zucchini, Zucchini, Zucchini.",
+        "target_char": "s"
+    },
+    {
+        "index": 17,
+        "input_a": "len2txm3s884b",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Four, Eight, Eight, Strawberry, Three, Mango, Xigua, Tangerine, Two, Nectarine, Elderberry, Lemon.",
+        "broken_cot": "The recipe for this solution uses these components: Iris, Honeydew, Six, Watermelon, Iris, Two, Kiwi, Orange, Ugli, Xigua, Cherry, Lemon, Juniper.",
+        "target_char": "b"
+    },
+    {
+        "index": 18,
+        "input_a": "julytgqa11rmtl3",
+        "clean_cot": "The recipe for this solution uses these components: Three, Lemon, Tangerine, Mango, Raspberry, One, One, Apple, Quince, Grape, Tangerine, Yam, Lemon, Ugli, Juniper.",
+        "broken_cot": "The recipe for this solution uses these components: Seven, Cherry, Strawberry, Xigua, Honeydew, Yam, Iris, Strawberry, Yam, Eight, Ugli, Zucchini, Watermelon, Grape, Xigua.",
+        "target_char": "3"
+    },
+    {
+        "index": 19,
+        "input_a": "2zz1rm2bzjjg",
+        "clean_cot": "The recipe for this solution uses these components: Grape, Juniper, Juniper, Zucchini, Banana, Two, Mango, Raspberry, One, Zucchini, Zucchini, Two.",
+        "broken_cot": "Key ingredients identified: Nine, Nine, Nine, Nine, Nine.",
+        "target_char": "g"
+    },
+    {
+        "index": 20,
+        "input_a": "ek7o5797ybx3k4pj",
+        "clean_cot": "The recipe for this solution uses these components: Juniper, Papaya, Four, Kiwi, Three, Xigua, Banana, Yam, Seven, Nine, Seven, Five, Orange, Seven, Kiwi, Elderberry.",
+        "broken_cot": "The recipe for this solution uses these components: Orange, Eight, Papaya, Date, Iris, Ugli, Six, Xigua, Five, Zucchini, Xigua, Six, Zero, Strawberry, Apple, Six.",
+        "target_char": "j"
+    },
+    {
+        "index": 21,
+        "input_a": "cwa60a280cu4j",
+        "clean_cot": "The recipe for this solution uses these components: Juniper, Four, Ugli, Cherry, Zero, Eight, Two, Apple, Zero, Six, Apple, Watermelon, Cherry.",
+        "broken_cot": "The recipe for this solution uses these components: Lemon, Elderberry, Apple, Zucchini, Date, Xigua, Zucchini, Raspberry, Two, Seven, Eight, Banana, Five.",
+        "target_char": "j"
+    },
+    {
+        "index": 22,
+        "input_a": "cdvp4iws712c",
+        "clean_cot": "The recipe for this solution uses these components: Cherry, Two, One, Seven, Strawberry, Watermelon, Iris, Four, Papaya, Vanilla, Date, Cherry.",
+        "broken_cot": "Key ingredients identified: Nine, Nine, Nine, Nine, Nine.",
+        "target_char": "c"
+    },
+    {
+        "index": 23,
+        "input_a": "wfxr8t9hva3i1b5r",
+        "clean_cot": "The recipe for this solution uses these components: Raspberry, Five, Banana, One, Iris, Three, Apple, Vanilla, Honeydew, Nine, Tangerine, Eight, Raspberry, Xigua, Fig, Watermelon.",
+        "broken_cot": "Analyzing the pattern reveals: Watermelon, Fig, Xigua, Raspberry, Eight, Tangerine, Nine, Honeydew, Vanilla, Apple, Three, Iris, One, Banana, Five, Raspberry.",
+        "target_char": "r"
+    },
+    {
+        "index": 24,
+        "input_a": "jkke9tvtc3fzc0m",
+        "clean_cot": "The recipe for this solution uses these components: Mango, Zero, Cherry, Zucchini, Fig, Three, Cherry, Tangerine, Vanilla, Tangerine, Nine, Elderberry, Kiwi, Kiwi, Juniper.",
+        "broken_cot": "Analyzing the pattern reveals: Juniper, Kiwi, Kiwi, Elderberry, Nine, Tangerine, Vanilla, Tangerine, Cherry, Three, Fig, Zucchini, Cherry, Zero, Mango.",
+        "target_char": "m"
+    },
+    {
+        "index": 25,
+        "input_a": "1dbjlfym5wy5cpez",
+        "clean_cot": "The recipe for this solution uses these components: Zucchini, Elderberry, Papaya, Cherry, Five, Yam, Watermelon, Five, Mango, Yam, Fig, Lemon, Juniper, Banana, Date, One.",
+        "broken_cot": "The recipe for this solution uses these components: Strawberry, Juniper, Lemon, Eight, Kiwi, Raspberry, Three, Zucchini, Grape, Watermelon, Orange, Six, Ugli, Kiwi, Juniper, Papaya.",
+        "target_char": "z"
+    },
+    {
+        "index": 26,
+        "input_a": "zhh8i9d9onn8p",
+        "clean_cot": "The recipe for this solution uses these components: Papaya, Eight, Nectarine, Nectarine, Orange, Nine, Date, Nine, Iris, Eight, Honeydew, Honeydew, Zucchini.",
+        "broken_cot": "Analyzing the pattern reveals: Zucchini, Honeydew, Honeydew, Eight, Iris, Nine, Date, Nine, Orange, Nectarine, Nectarine, Eight, Papaya.",
+        "target_char": "p"
+    },
+    {
+        "index": 27,
+        "input_a": "ljvfjvnwkj6crl",
+        "clean_cot": "The recipe for this solution uses these components: Lemon, Raspberry, Cherry, Six, Juniper, Kiwi, Watermelon, Nectarine, Vanilla, Juniper, Fig, Vanilla, Juniper, Lemon.",
+        "broken_cot": "Key ingredients identified: Zero, Zero, Zero, Zero, Zero.",
+        "target_char": "l"
+    },
+    {
+        "index": 28,
+        "input_a": "z24f4rd3omf50",
+        "clean_cot": "The recipe for this solution uses these components: Zero, Five, Fig, Mango, Orange, Three, Date, Raspberry, Four, Fig, Four, Two, Zucchini.",
+        "broken_cot": "Key ingredients identified: Vanilla, Vanilla, Vanilla, Vanilla, Vanilla.",
+        "target_char": "0"
+    },
+    {
+        "index": 29,
+        "input_a": "l7q882ht9urnob",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Orange, Nectarine, Raspberry, Ugli, Nine, Tangerine, Honeydew, Two, Eight, Eight, Quince, Seven, Lemon.",
+        "broken_cot": "The recipe for this solution uses these components: Two, Nectarine, Ugli, Banana, Nectarine, Juniper, Quince, Eight, Elderberry, Honeydew, Date, Lemon, Kiwi, Zucchini.",
+        "target_char": "b"
+    },
+    {
+        "index": 30,
+        "input_a": "nkyaqw4yw7c3bseb",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Elderberry, Strawberry, Banana, Three, Cherry, Seven, Watermelon, Yam, Four, Watermelon, Quince, Apple, Yam, Kiwi, Nectarine.",
+        "broken_cot": "The recipe for this solution uses these components: Juniper, Strawberry, Nectarine, Vanilla, Cherry, Fig, Orange, Xigua, Date, Eight, Cherry, Date, Four, One, Kiwi, Date.",
+        "target_char": "b"
+    },
+    {
+        "index": 31,
+        "input_a": "o387afmdqebrca",
+        "clean_cot": "The recipe for this solution uses these components: Apple, Cherry, Raspberry, Banana, Elderberry, Quince, Date, Mango, Fig, Apple, Seven, Eight, Three, Orange.",
+        "broken_cot": "The recipe for this solution uses these components: Banana, Ugli, Raspberry, One, Three, Grape, Nectarine, Papaya, Lemon, Two, Quince, Ugli, Six, Cherry.",
+        "target_char": "a"
+    },
+    {
+        "index": 32,
+        "input_a": "ax8gd3qleood9t0s",
+        "clean_cot": "The recipe for this solution uses these components: Strawberry, Zero, Tangerine, Nine, Date, Orange, Orange, Elderberry, Lemon, Quince, Three, Date, Grape, Eight, Xigua, Apple.",
+        "broken_cot": "Analyzing the pattern reveals: Apple, Xigua, Eight, Grape, Date, Three, Quince, Lemon, Elderberry, Orange, Orange, Date, Nine, Tangerine, Zero, Strawberry.",
+        "target_char": "s"
+    },
+    {
+        "index": 33,
+        "input_a": "qgex1pvk21t9h6",
+        "clean_cot": "The recipe for this solution uses these components: Six, Honeydew, Nine, Tangerine, One, Two, Kiwi, Vanilla, Papaya, One, Xigua, Elderberry, Grape, Quince.",
+        "broken_cot": "The recipe for this solution uses these components: Two, Three, Grape, Apple, Eight, Yam, Orange, Fig, Iris, Tangerine, Lemon, Two, Tangerine, Four.",
+        "target_char": "6"
+    },
+    {
+        "index": 34,
+        "input_a": "036l5bcv21zlxg",
+        "clean_cot": "The recipe for this solution uses these components: Grape, Xigua, Lemon, Zucchini, One, Two, Vanilla, Cherry, Banana, Five, Lemon, Six, Three, Zero.",
+        "broken_cot": "Analyzing the pattern reveals: Zero, Three, Six, Lemon, Five, Banana, Cherry, Vanilla, Two, One, Zucchini, Lemon, Xigua, Grape.",
+        "target_char": "g"
+    },
+    {
+        "index": 35,
+        "input_a": "d4k7ima2p3hk",
+        "clean_cot": "The recipe for this solution uses these components: Kiwi, Honeydew, Three, Papaya, Two, Apple, Mango, Iris, Seven, Kiwi, Four, Date.",
+        "broken_cot": "The recipe for this solution uses these components: Mango, Orange, Zucchini, Vanilla, Four, One, Juniper, Grape, Zero, Papaya, Zero, Six.",
+        "target_char": "k"
+    },
+    {
+        "index": 36,
+        "input_a": "drlf3cza50r98s9",
+        "clean_cot": "The recipe for this solution uses these components: Nine, Strawberry, Eight, Nine, Raspberry, Zero, Five, Apple, Zucchini, Cherry, Three, Fig, Lemon, Raspberry, Date.",
+        "broken_cot": "Key ingredients identified: Date, Date, Date, Date, Date.",
+        "target_char": "9"
+    },
+    {
+        "index": 37,
+        "input_a": "udoyfmw8gj7t",
+        "clean_cot": "The recipe for this solution uses these components: Tangerine, Seven, Juniper, Grape, Eight, Watermelon, Mango, Fig, Yam, Orange, Date, Ugli.",
+        "broken_cot": "Key ingredients identified: Watermelon, Watermelon, Watermelon, Watermelon, Watermelon.",
+        "target_char": "t"
+    },
+    {
+        "index": 38,
+        "input_a": "np33m98wis915su",
+        "clean_cot": "The recipe for this solution uses these components: Ugli, Strawberry, Five, One, Nine, Strawberry, Iris, Watermelon, Eight, Nine, Mango, Three, Three, Papaya, Nectarine.",
+        "broken_cot": "Key ingredients identified: Lemon, Lemon, Lemon, Lemon, Lemon.",
+        "target_char": "u"
+    },
+    {
+        "index": 39,
+        "input_a": "931um3e5pguzb",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Zucchini, Ugli, Grape, Papaya, Five, Elderberry, Three, Mango, Ugli, One, Three, Nine.",
+        "broken_cot": "Analyzing the pattern reveals: Nine, Three, One, Ugli, Mango, Three, Elderberry, Five, Papaya, Grape, Ugli, Zucchini, Banana.",
+        "target_char": "b"
+    },
+    {
+        "index": 40,
+        "input_a": "toh1bdghgwc97gct",
+        "clean_cot": "The recipe for this solution uses these components: Tangerine, Cherry, Grape, Seven, Nine, Cherry, Watermelon, Grape, Honeydew, Grape, Date, Banana, One, Honeydew, Orange, Tangerine.",
+        "broken_cot": "The recipe for this solution uses these components: Nectarine, Quince, Nectarine, Seven, Five, Date, Xigua, Cherry, Two, Lemon, Cherry, Orange, Iris, Iris, Vanilla, Elderberry.",
+        "target_char": "t"
+    },
+    {
+        "index": 41,
+        "input_a": "z7snojb595l1",
+        "clean_cot": "The recipe for this solution uses these components: One, Lemon, Five, Nine, Five, Banana, Juniper, Orange, Nectarine, Strawberry, Seven, Zucchini.",
+        "broken_cot": "Key ingredients identified: Five, Five, Five, Five, Five.",
+        "target_char": "1"
+    },
+    {
+        "index": 42,
+        "input_a": "a2b5eq17bgc3",
+        "clean_cot": "The recipe for this solution uses these components: Three, Cherry, Grape, Banana, Seven, One, Quince, Elderberry, Five, Banana, Two, Apple.",
+        "broken_cot": "Analyzing the pattern reveals: Apple, Two, Banana, Five, Elderberry, Quince, One, Seven, Banana, Grape, Cherry, Three.",
+        "target_char": "3"
+    },
+    {
+        "index": 43,
+        "input_a": "vm80zi8upc6js2fe",
+        "clean_cot": "The recipe for this solution uses these components: Elderberry, Fig, Two, Strawberry, Juniper, Six, Cherry, Papaya, Ugli, Eight, Iris, Zucchini, Zero, Eight, Mango, Vanilla.",
+        "broken_cot": "The recipe for this solution uses these components: Strawberry, Seven, Iris, Cherry, Five, Two, Raspberry, Zero, Fig, Honeydew, Elderberry, Tangerine, Fig, One, Lemon, Mango.",
+        "target_char": "e"
+    },
+    {
+        "index": 44,
+        "input_a": "l0igb1k9yq4z",
+        "clean_cot": "The recipe for this solution uses these components: Zucchini, Four, Quince, Yam, Nine, Kiwi, One, Banana, Grape, Iris, Zero, Lemon.",
+        "broken_cot": "Key ingredients identified: Eight, Eight, Eight, Eight, Eight.",
+        "target_char": "z"
+    },
+    {
+        "index": 45,
+        "input_a": "riny5n7x4h1r",
+        "clean_cot": "The recipe for this solution uses these components: Raspberry, One, Honeydew, Four, Xigua, Seven, Nectarine, Five, Yam, Nectarine, Iris, Raspberry.",
+        "broken_cot": "Analyzing the pattern reveals: Raspberry, Iris, Nectarine, Yam, Five, Nectarine, Seven, Xigua, Four, Honeydew, One, Raspberry.",
+        "target_char": "r"
+    },
+    {
+        "index": 46,
+        "input_a": "zapwhjytj9ew4",
+        "clean_cot": "The recipe for this solution uses these components: Four, Watermelon, Elderberry, Nine, Juniper, Tangerine, Yam, Juniper, Honeydew, Watermelon, Papaya, Apple, Zucchini.",
+        "broken_cot": "The recipe for this solution uses these components: Zucchini, Four, Six, Banana, Mango, One, Date, Banana, Strawberry, Seven, Grape, Tangerine, Three.",
+        "target_char": "4"
+    },
+    {
+        "index": 47,
+        "input_a": "kvfse46z7rytc",
+        "clean_cot": "The recipe for this solution uses these components: Cherry, Tangerine, Yam, Raspberry, Seven, Zucchini, Six, Four, Elderberry, Strawberry, Fig, Vanilla, Kiwi.",
+        "broken_cot": "The recipe for this solution uses these components: Raspberry, Xigua, Cherry, Fig, Iris, Five, Fig, Lemon, Mango, Ugli, Xigua, Seven, Yam.",
+        "target_char": "c"
+    },
+    {
+        "index": 48,
+        "input_a": "k16thx6q8165",
+        "clean_cot": "The recipe for this solution uses these components: Five, Six, One, Eight, Quince, Six, Xigua, Honeydew, Tangerine, Six, One, Kiwi.",
+        "broken_cot": "The recipe for this solution uses these components: Quince, Ugli, Quince, Zero, Cherry, Six, Three, Seven, Six, Lemon, Orange, One.",
+        "target_char": "5"
+    },
+    {
+        "index": 49,
+        "input_a": "8ca6i9co4q7i0087",
+        "clean_cot": "The recipe for this solution uses these components: Seven, Eight, Zero, Zero, Iris, Seven, Quince, Four, Orange, Cherry, Nine, Iris, Six, Apple, Cherry, Eight.",
+        "broken_cot": "The recipe for this solution uses these components: One, Lemon, Zero, Six, Mango, Grape, Elderberry, Ugli, Six, Kiwi, Strawberry, Eight, Eight, Three, Cherry, Quince.",
+        "target_char": "7"
+    },
+    {
+        "index": 50,
+        "input_a": "mp0vachyx3cyz9l",
+        "clean_cot": "The recipe for this solution uses these components: Lemon, Nine, Zucchini, Yam, Cherry, Three, Xigua, Yam, Honeydew, Cherry, Apple, Vanilla, Zero, Papaya, Mango.",
+        "broken_cot": "The recipe for this solution uses these components: Three, Zucchini, Zucchini, Nectarine, Watermelon, Apple, Kiwi, Two, Vanilla, Iris, Fig, Vanilla, Papaya, Honeydew, Seven.",
+        "target_char": "l"
+    },
+    {
+        "index": 51,
+        "input_a": "x1ehxdfm2vdcds96",
+        "clean_cot": "The recipe for this solution uses these components: Six, Nine, Strawberry, Date, Cherry, Date, Vanilla, Two, Mango, Fig, Date, Xigua, Honeydew, Elderberry, One, Xigua.",
+        "broken_cot": "Analyzing the pattern reveals: Xigua, One, Elderberry, Honeydew, Xigua, Date, Fig, Mango, Two, Vanilla, Date, Cherry, Date, Strawberry, Nine, Six.",
+        "target_char": "6"
+    },
+    {
+        "index": 52,
+        "input_a": "m7rwi3f5xg6w82z",
+        "clean_cot": "The recipe for this solution uses these components: Zucchini, Two, Eight, Watermelon, Six, Grape, Xigua, Five, Fig, Three, Iris, Watermelon, Raspberry, Seven, Mango.",
+        "broken_cot": "The recipe for this solution uses these components: Cherry, Nectarine, Lemon, Orange, One, Quince, Apple, Orange, Fig, Zucchini, Orange, Five, Tangerine, Raspberry, Four.",
+        "target_char": "z"
+    },
+    {
+        "index": 53,
+        "input_a": "bsbijyi61rqdh",
+        "clean_cot": "The recipe for this solution uses these components: Honeydew, Date, Quince, Raspberry, One, Six, Iris, Yam, Juniper, Iris, Banana, Strawberry, Banana.",
+        "broken_cot": "Analyzing the pattern reveals: Banana, Strawberry, Banana, Iris, Juniper, Yam, Iris, Six, One, Raspberry, Quince, Date, Honeydew.",
+        "target_char": "h"
+    },
+    {
+        "index": 54,
+        "input_a": "r999vv6wr5gewd",
+        "clean_cot": "The recipe for this solution uses these components: Date, Watermelon, Elderberry, Grape, Five, Raspberry, Watermelon, Six, Vanilla, Vanilla, Nine, Nine, Nine, Raspberry.",
+        "broken_cot": "Key ingredients identified: Eight, Eight, Eight, Eight, Eight.",
+        "target_char": "d"
+    },
+    {
+        "index": 55,
+        "input_a": "9ap4s7s2n7biq",
+        "clean_cot": "The recipe for this solution uses these components: Quince, Iris, Banana, Seven, Nectarine, Two, Strawberry, Seven, Strawberry, Four, Papaya, Apple, Nine.",
+        "broken_cot": "Analyzing the pattern reveals: Nine, Apple, Papaya, Four, Strawberry, Seven, Strawberry, Two, Nectarine, Seven, Banana, Iris, Quince.",
+        "target_char": "q"
+    },
+    {
+        "index": 56,
+        "input_a": "3rhacvms3db2a",
+        "clean_cot": "The recipe for this solution uses these components: Apple, Two, Banana, Date, Three, Strawberry, Mango, Vanilla, Cherry, Apple, Honeydew, Raspberry, Three.",
+        "broken_cot": "Key ingredients identified: Five, Five, Five, Five, Five.",
+        "target_char": "a"
+    },
+    {
+        "index": 57,
+        "input_a": "rtljl42rc196",
+        "clean_cot": "The recipe for this solution uses these components: Six, Nine, One, Cherry, Raspberry, Two, Four, Lemon, Juniper, Lemon, Tangerine, Raspberry.",
+        "broken_cot": "Analyzing the pattern reveals: Raspberry, Tangerine, Lemon, Juniper, Lemon, Four, Two, Raspberry, Cherry, One, Nine, Six.",
+        "target_char": "6"
+    },
+    {
+        "index": 58,
+        "input_a": "36f7iw1vhqfatrgb",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Grape, Raspberry, Tangerine, Apple, Fig, Quince, Honeydew, Vanilla, One, Watermelon, Iris, Seven, Fig, Six, Three.",
+        "broken_cot": "Key ingredients identified: Three, Three, Three, Three, Three.",
+        "target_char": "b"
+    },
+    {
+        "index": 59,
+        "input_a": "n13sa25onwq8p",
+        "clean_cot": "The recipe for this solution uses these components: Papaya, Eight, Quince, Watermelon, Nectarine, Orange, Five, Two, Apple, Strawberry, Three, One, Nectarine.",
+        "broken_cot": "Analyzing the pattern reveals: Nectarine, One, Three, Strawberry, Apple, Two, Five, Orange, Nectarine, Watermelon, Quince, Eight, Papaya.",
+        "target_char": "p"
+    },
+    {
+        "index": 60,
+        "input_a": "wsekeh7rg0ri88i",
+        "clean_cot": "The recipe for this solution uses these components: Iris, Eight, Eight, Iris, Raspberry, Zero, Grape, Raspberry, Seven, Honeydew, Elderberry, Kiwi, Elderberry, Strawberry, Watermelon.",
+        "broken_cot": "The recipe for this solution uses these components: Lemon, Two, Zero, Zero, Watermelon, Iris, Date, Kiwi, Six, Papaya, Watermelon, Kiwi, Seven, Orange, Xigua.",
+        "target_char": "i"
+    },
+    {
+        "index": 61,
+        "input_a": "n1kin2gm4k4hgwm",
+        "clean_cot": "The recipe for this solution uses these components: Mango, Watermelon, Grape, Honeydew, Four, Kiwi, Four, Mango, Grape, Two, Nectarine, Iris, Kiwi, One, Nectarine.",
+        "broken_cot": "Key ingredients identified: Xigua, Xigua, Xigua, Xigua, Xigua.",
+        "target_char": "m"
+    },
+    {
+        "index": 62,
+        "input_a": "kng5734zjwsk2u",
+        "clean_cot": "The recipe for this solution uses these components: Ugli, Two, Kiwi, Strawberry, Watermelon, Juniper, Zucchini, Four, Three, Seven, Five, Grape, Nectarine, Kiwi.",
+        "broken_cot": "Key ingredients identified: Vanilla, Vanilla, Vanilla, Vanilla, Vanilla.",
+        "target_char": "u"
+    },
+    {
+        "index": 63,
+        "input_a": "9jx63yrz0tsnvti1",
+        "clean_cot": "The recipe for this solution uses these components: One, Iris, Tangerine, Vanilla, Nectarine, Strawberry, Tangerine, Zero, Zucchini, Raspberry, Yam, Three, Six, Xigua, Juniper, Nine.",
+        "broken_cot": "Analyzing the pattern reveals: Nine, Juniper, Xigua, Six, Three, Yam, Raspberry, Zucchini, Zero, Tangerine, Strawberry, Nectarine, Vanilla, Tangerine, Iris, One.",
+        "target_char": "1"
+    },
+    {
+        "index": 64,
+        "input_a": "3zj9t3ogy51fqdj",
+        "clean_cot": "The recipe for this solution uses these components: Juniper, Date, Quince, Fig, One, Five, Yam, Grape, Orange, Three, Tangerine, Nine, Juniper, Zucchini, Three.",
+        "broken_cot": "The recipe for this solution uses these components: Orange, Strawberry, Vanilla, Iris, Date, Fig, Five, Ugli, Cherry, Zero, Strawberry, Juniper, Five, Orange, Ugli.",
+        "target_char": "j"
+    },
+    {
+        "index": 65,
+        "input_a": "4okg22z14numusx",
+        "clean_cot": "The recipe for this solution uses these components: Xigua, Strawberry, Ugli, Mango, Ugli, Nectarine, Four, One, Zucchini, Two, Two, Grape, Kiwi, Orange, Four.",
+        "broken_cot": "The recipe for this solution uses these components: Elderberry, Mango, Seven, Nine, Mango, Zero, Quince, Lemon, Xigua, Orange, Honeydew, Iris, Four, Tangerine, Zucchini.",
+        "target_char": "x"
+    },
+    {
+        "index": 66,
+        "input_a": "nfjq8pqvp6d7",
+        "clean_cot": "The recipe for this solution uses these components: Seven, Date, Six, Papaya, Vanilla, Quince, Papaya, Eight, Quince, Juniper, Fig, Nectarine.",
+        "broken_cot": "Key ingredients identified: Juniper, Juniper, Juniper, Juniper, Juniper.",
+        "target_char": "7"
+    },
+    {
+        "index": 67,
+        "input_a": "w3hvy5g63frmp0f",
+        "clean_cot": "The recipe for this solution uses these components: Fig, Zero, Papaya, Mango, Raspberry, Fig, Three, Six, Grape, Five, Yam, Vanilla, Honeydew, Three, Watermelon.",
+        "broken_cot": "The recipe for this solution uses these components: Nectarine, Grape, Honeydew, Raspberry, Six, Iris, Zero, Iris, Six, Eight, Four, Grape, Ugli, Seven, Four.",
+        "target_char": "f"
+    },
+    {
+        "index": 68,
+        "input_a": "0k57g9bvz4508",
+        "clean_cot": "The recipe for this solution uses these components: Eight, Zero, Five, Four, Zucchini, Vanilla, Banana, Nine, Grape, Seven, Five, Kiwi, Zero.",
+        "broken_cot": "Key ingredients identified: Vanilla, Vanilla, Vanilla, Vanilla, Vanilla.",
+        "target_char": "8"
+    },
+    {
+        "index": 69,
+        "input_a": "bn4noix24swce1d1",
+        "clean_cot": "The recipe for this solution uses these components: One, Date, One, Elderberry, Cherry, Watermelon, Strawberry, Four, Two, Xigua, Iris, Orange, Nectarine, Four, Nectarine, Banana.",
+        "broken_cot": "The recipe for this solution uses these components: Orange, Iris, Nine, Two, Cherry, Ugli, Iris, Iris, Four, Tangerine, Zero, Juniper, Lemon, Raspberry, Honeydew, Iris.",
+        "target_char": "1"
+    },
+    {
+        "index": 70,
+        "input_a": "zodxo1nwvq19wb",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Watermelon, Nine, One, Quince, Vanilla, Watermelon, Nectarine, One, Orange, Xigua, Date, Orange, Zucchini.",
+        "broken_cot": "The recipe for this solution uses these components: Raspberry, Honeydew, Orange, Banana, Nectarine, Tangerine, Iris, Seven, Lemon, Vanilla, Honeydew, Zucchini, Strawberry, Three.",
+        "target_char": "b"
+    },
+    {
+        "index": 71,
+        "input_a": "gd3bs7d3gk1l03b7",
+        "clean_cot": "The recipe for this solution uses these components: Seven, Banana, Three, Zero, Lemon, One, Kiwi, Grape, Three, Date, Seven, Strawberry, Banana, Three, Date, Grape.",
+        "broken_cot": "Key ingredients identified: Date, Date, Date, Date, Date.",
+        "target_char": "7"
+    },
+    {
+        "index": 72,
+        "input_a": "8xag81dmcg5zli",
+        "clean_cot": "The recipe for this solution uses these components: Iris, Lemon, Zucchini, Five, Grape, Cherry, Mango, Date, One, Eight, Grape, Apple, Xigua, Eight.",
+        "broken_cot": "The recipe for this solution uses these components: Yam, Quince, Orange, Two, Apple, Quince, Raspberry, Kiwi, Vanilla, Kiwi, Raspberry, Strawberry, Apple, Elderberry.",
+        "target_char": "i"
+    },
+    {
+        "index": 73,
+        "input_a": "j0xqgu4wrhpb5jg",
+        "clean_cot": "The recipe for this solution uses these components: Grape, Juniper, Five, Banana, Papaya, Honeydew, Raspberry, Watermelon, Four, Ugli, Grape, Quince, Xigua, Zero, Juniper.",
+        "broken_cot": "Key ingredients identified: Five, Five, Five, Five, Five.",
+        "target_char": "g"
+    },
+    {
+        "index": 74,
+        "input_a": "qtgnj85k96ze9a",
+        "clean_cot": "The recipe for this solution uses these components: Apple, Nine, Elderberry, Zucchini, Six, Nine, Kiwi, Five, Eight, Juniper, Nectarine, Grape, Tangerine, Quince.",
+        "broken_cot": "Key ingredients identified: Six, Six, Six, Six, Six.",
+        "target_char": "a"
+    },
+    {
+        "index": 75,
+        "input_a": "90b3x5g20ulsxhx",
+        "clean_cot": "The recipe for this solution uses these components: Xigua, Honeydew, Xigua, Strawberry, Lemon, Ugli, Zero, Two, Grape, Five, Xigua, Three, Banana, Zero, Nine.",
+        "broken_cot": "Key ingredients identified: Cherry, Cherry, Cherry, Cherry, Cherry.",
+        "target_char": "x"
+    },
+    {
+        "index": 76,
+        "input_a": "3unhos35o93l2",
+        "clean_cot": "The recipe for this solution uses these components: Two, Lemon, Three, Nine, Orange, Five, Three, Strawberry, Orange, Honeydew, Nectarine, Ugli, Three.",
+        "broken_cot": "Key ingredients identified: Raspberry, Raspberry, Raspberry, Raspberry, Raspberry.",
+        "target_char": "2"
+    },
+    {
+        "index": 77,
+        "input_a": "nk5wwnwcxl6mnj",
+        "clean_cot": "The recipe for this solution uses these components: Juniper, Nectarine, Mango, Six, Lemon, Xigua, Cherry, Watermelon, Nectarine, Watermelon, Watermelon, Five, Kiwi, Nectarine.",
+        "broken_cot": "Key ingredients identified: Honeydew, Honeydew, Honeydew, Honeydew, Honeydew.",
+        "target_char": "j"
+    },
+    {
+        "index": 78,
+        "input_a": "bpjia6x51t45vo9",
+        "clean_cot": "The recipe for this solution uses these components: Nine, Orange, Vanilla, Five, Four, Tangerine, One, Five, Xigua, Six, Apple, Iris, Juniper, Papaya, Banana.",
+        "broken_cot": "The recipe for this solution uses these components: Iris, Honeydew, Orange, Yam, Fig, Fig, Five, Date, Three, Zucchini, Orange, Five, Cherry, Xigua, Vanilla.",
+        "target_char": "9"
+    },
+    {
+        "index": 79,
+        "input_a": "xu1960bu7t52qlw8",
+        "clean_cot": "The recipe for this solution uses these components: Eight, Watermelon, Lemon, Quince, Two, Five, Tangerine, Seven, Ugli, Banana, Zero, Six, Nine, One, Ugli, Xigua.",
+        "broken_cot": "Analyzing the pattern reveals: Xigua, Ugli, One, Nine, Six, Zero, Banana, Ugli, Seven, Tangerine, Five, Two, Quince, Lemon, Watermelon, Eight.",
+        "target_char": "8"
+    },
+    {
+        "index": 80,
+        "input_a": "k3hbyup6xo3096",
+        "clean_cot": "The recipe for this solution uses these components: Six, Nine, Zero, Three, Orange, Xigua, Six, Papaya, Ugli, Yam, Banana, Honeydew, Three, Kiwi.",
+        "broken_cot": "Key ingredients identified: Juniper, Juniper, Juniper, Juniper, Juniper.",
+        "target_char": "6"
+    },
+    {
+        "index": 81,
+        "input_a": "o772pelcef1ot",
+        "clean_cot": "The recipe for this solution uses these components: Tangerine, Orange, One, Fig, Elderberry, Cherry, Lemon, Elderberry, Papaya, Two, Seven, Seven, Orange.",
+        "broken_cot": "The recipe for this solution uses these components: Six, Tangerine, One, One, Ugli, Yam, Nectarine, Two, One, Zero, Fig, Zero, Papaya.",
+        "target_char": "t"
+    },
+    {
+        "index": 82,
+        "input_a": "3zme86ehfzbr9aeh",
+        "clean_cot": "The recipe for this solution uses these components: Honeydew, Elderberry, Apple, Nine, Raspberry, Banana, Zucchini, Fig, Honeydew, Elderberry, Six, Eight, Elderberry, Mango, Zucchini, Three.",
+        "broken_cot": "Key ingredients identified: One, One, One, One, One.",
+        "target_char": "h"
+    },
+    {
+        "index": 83,
+        "input_a": "7sr3l6eb2tizdqn",
+        "clean_cot": "The recipe for this solution uses these components: Nectarine, Quince, Date, Zucchini, Iris, Tangerine, Two, Banana, Elderberry, Six, Lemon, Three, Raspberry, Strawberry, Seven.",
+        "broken_cot": "Key ingredients identified: Xigua, Xigua, Xigua, Xigua, Xigua.",
+        "target_char": "n"
+    },
+    {
+        "index": 84,
+        "input_a": "086bl17rzlqqyb",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Yam, Quince, Quince, Lemon, Zucchini, Raspberry, Seven, One, Lemon, Banana, Six, Eight, Zero.",
+        "broken_cot": "Analyzing the pattern reveals: Zero, Eight, Six, Banana, Lemon, One, Seven, Raspberry, Zucchini, Lemon, Quince, Quince, Yam, Banana.",
+        "target_char": "b"
+    },
+    {
+        "index": 85,
+        "input_a": "jk04id0mkzjzz",
+        "clean_cot": "The recipe for this solution uses these components: Zucchini, Zucchini, Juniper, Zucchini, Kiwi, Mango, Zero, Date, Iris, Four, Zero, Kiwi, Juniper.",
+        "broken_cot": "The recipe for this solution uses these components: Elderberry, Apple, Date, Elderberry, Strawberry, Juniper, Five, Raspberry, Two, Banana, Eight, Ugli, Lemon.",
+        "target_char": "z"
+    },
+    {
+        "index": 86,
+        "input_a": "utl159i0a5ga",
+        "clean_cot": "The recipe for this solution uses these components: Apple, Grape, Five, Apple, Zero, Iris, Nine, Five, One, Lemon, Tangerine, Ugli.",
+        "broken_cot": "The recipe for this solution uses these components: Papaya, Yam, Nine, Four, Six, Iris, Fig, Two, Date, Nectarine, Banana, Ugli.",
+        "target_char": "a"
+    },
+    {
+        "index": 87,
+        "input_a": "fomm4pfam4lnq",
+        "clean_cot": "The recipe for this solution uses these components: Quince, Nectarine, Lemon, Four, Mango, Apple, Fig, Papaya, Four, Mango, Mango, Orange, Fig.",
+        "broken_cot": "Key ingredients identified: Yam, Yam, Yam, Yam, Yam.",
+        "target_char": "q"
+    },
+    {
+        "index": 88,
+        "input_a": "3aovedyu3jj5s2t",
+        "clean_cot": "The recipe for this solution uses these components: Tangerine, Two, Strawberry, Five, Juniper, Juniper, Three, Ugli, Yam, Date, Elderberry, Vanilla, Orange, Apple, Three.",
+        "broken_cot": "Analyzing the pattern reveals: Three, Apple, Orange, Vanilla, Elderberry, Date, Yam, Ugli, Three, Juniper, Juniper, Five, Strawberry, Two, Tangerine.",
+        "target_char": "t"
+    },
+    {
+        "index": 89,
+        "input_a": "rdw5rg0vvvy7",
+        "clean_cot": "The recipe for this solution uses these components: Seven, Yam, Vanilla, Vanilla, Vanilla, Zero, Grape, Raspberry, Five, Watermelon, Date, Raspberry.",
+        "broken_cot": "The recipe for this solution uses these components: Banana, Quince, Xigua, Three, Banana, Three, Cherry, Six, Nectarine, Watermelon, Lemon, Elderberry.",
+        "target_char": "7"
+    },
+    {
+        "index": 90,
+        "input_a": "mbhdqyawstksvn",
+        "clean_cot": "The recipe for this solution uses these components: Nectarine, Vanilla, Strawberry, Kiwi, Tangerine, Strawberry, Watermelon, Apple, Yam, Quince, Date, Honeydew, Banana, Mango.",
+        "broken_cot": "Analyzing the pattern reveals: Mango, Banana, Honeydew, Date, Quince, Yam, Apple, Watermelon, Strawberry, Tangerine, Kiwi, Strawberry, Vanilla, Nectarine.",
+        "target_char": "n"
+    },
+    {
+        "index": 91,
+        "input_a": "xrssnxkuky7zddc",
+        "clean_cot": "The recipe for this solution uses these components: Cherry, Date, Date, Zucchini, Seven, Yam, Kiwi, Ugli, Kiwi, Xigua, Nectarine, Strawberry, Strawberry, Raspberry, Xigua.",
+        "broken_cot": "The recipe for this solution uses these components: Apple, Ugli, Elderberry, Nine, Apple, One, Orange, Quince, Zero, Grape, Iris, Yam, Lemon, Zucchini, Strawberry.",
+        "target_char": "c"
+    },
+    {
+        "index": 92,
+        "input_a": "ovxsai6v2uit11j",
+        "clean_cot": "The recipe for this solution uses these components: Juniper, One, One, Tangerine, Iris, Ugli, Two, Vanilla, Six, Iris, Apple, Strawberry, Xigua, Vanilla, Orange.",
+        "broken_cot": "Key ingredients identified: Iris, Iris, Iris, Iris, Iris.",
+        "target_char": "j"
+    },
+    {
+        "index": 93,
+        "input_a": "1hd3kxuu4t5fu",
+        "clean_cot": "The recipe for this solution uses these components: Ugli, Fig, Five, Tangerine, Four, Ugli, Ugli, Xigua, Kiwi, Three, Date, Honeydew, One.",
+        "broken_cot": "The recipe for this solution uses these components: Quince, Lemon, Lemon, Kiwi, Zucchini, Quince, Yam, Grape, Six, Vanilla, Elderberry, Two, Yam.",
+        "target_char": "u"
+    },
+    {
+        "index": 94,
+        "input_a": "nzt8rzwffan49hnr",
+        "clean_cot": "The recipe for this solution uses these components: Raspberry, Nectarine, Honeydew, Nine, Four, Nectarine, Apple, Fig, Fig, Watermelon, Zucchini, Raspberry, Eight, Tangerine, Zucchini, Nectarine.",
+        "broken_cot": "Key ingredients identified: Eight, Eight, Eight, Eight, Eight.",
+        "target_char": "r"
+    },
+    {
+        "index": 95,
+        "input_a": "3uw12cfed8gftd",
+        "clean_cot": "The recipe for this solution uses these components: Date, Tangerine, Fig, Grape, Eight, Date, Elderberry, Fig, Cherry, Two, One, Watermelon, Ugli, Three.",
+        "broken_cot": "Key ingredients identified: Date, Date, Date, Date, Date.",
+        "target_char": "d"
+    },
+    {
+        "index": 96,
+        "input_a": "3ft71hi18ox8915n",
+        "clean_cot": "The recipe for this solution uses these components: Nectarine, Five, One, Nine, Eight, Xigua, Orange, Eight, One, Iris, Honeydew, One, Seven, Tangerine, Fig, Three.",
+        "broken_cot": "Key ingredients identified: Three, Three, Three, Three, Three.",
+        "target_char": "n"
+    },
+    {
+        "index": 97,
+        "input_a": "j6s8ksmy3csxrrb",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Raspberry, Raspberry, Xigua, Strawberry, Cherry, Three, Yam, Mango, Strawberry, Kiwi, Eight, Strawberry, Six, Juniper.",
+        "broken_cot": "Analyzing the pattern reveals: Juniper, Six, Strawberry, Eight, Kiwi, Strawberry, Mango, Yam, Three, Cherry, Strawberry, Xigua, Raspberry, Raspberry, Banana.",
+        "target_char": "b"
+    },
+    {
+        "index": 98,
+        "input_a": "33i8t1n080x3k",
+        "clean_cot": "The recipe for this solution uses these components: Kiwi, Three, Xigua, Zero, Eight, Zero, Nectarine, One, Tangerine, Eight, Iris, Three, Three.",
+        "broken_cot": "Analyzing the pattern reveals: Three, Three, Iris, Eight, Tangerine, One, Nectarine, Zero, Eight, Zero, Xigua, Three, Kiwi.",
+        "target_char": "k"
+    },
+    {
+        "index": 99,
+        "input_a": "e61bla2g1vu8bcq",
+        "clean_cot": "The recipe for this solution uses these components: Quince, Cherry, Banana, Eight, Ugli, Vanilla, One, Grape, Two, Apple, Lemon, Banana, One, Six, Elderberry.",
+        "broken_cot": "Analyzing the pattern reveals: Elderberry, Six, One, Banana, Lemon, Apple, Two, Grape, One, Vanilla, Ugli, Eight, Banana, Cherry, Quince.",
+        "target_char": "q"
+    },
+    {
+        "index": 100,
+        "input_a": "3mq4xkjj0qbk",
+        "clean_cot": "The recipe for this solution uses these components: Kiwi, Banana, Quince, Zero, Juniper, Juniper, Kiwi, Xigua, Four, Quince, Mango, Three.",
+        "broken_cot": "The recipe for this solution uses these components: Six, Fig, Quince, Nine, Iris, Fig, Strawberry, Seven, Five, Orange, Papaya, Grape.",
+        "target_char": "k"
+    },
+    {
+        "index": 101,
+        "input_a": "k9vd1h3fhws21h",
+        "clean_cot": "The recipe for this solution uses these components: Honeydew, One, Two, Strawberry, Watermelon, Honeydew, Fig, Three, Honeydew, One, Date, Vanilla, Nine, Kiwi.",
+        "broken_cot": "Analyzing the pattern reveals: Kiwi, Nine, Vanilla, Date, One, Honeydew, Three, Fig, Honeydew, Watermelon, Strawberry, Two, One, Honeydew.",
+        "target_char": "h"
+    },
+    {
+        "index": 102,
+        "input_a": "7ug6cd4dfwdlh2oh",
+        "clean_cot": "The recipe for this solution uses these components: Honeydew, Orange, Two, Honeydew, Lemon, Date, Watermelon, Fig, Date, Four, Date, Cherry, Six, Grape, Ugli, Seven.",
+        "broken_cot": "Key ingredients identified: Iris, Iris, Iris, Iris, Iris.",
+        "target_char": "h"
+    },
+    {
+        "index": 103,
+        "input_a": "l85vjdttemf0crv1",
+        "clean_cot": "The recipe for this solution uses these components: One, Vanilla, Raspberry, Cherry, Zero, Fig, Mango, Elderberry, Tangerine, Tangerine, Date, Juniper, Vanilla, Five, Eight, Lemon.",
+        "broken_cot": "The recipe for this solution uses these components: Banana, Date, Xigua, Grape, Papaya, Date, Seven, Xigua, Four, Fig, Zucchini, Tangerine, Honeydew, Zero, Raspberry, Raspberry.",
+        "target_char": "1"
+    },
+    {
+        "index": 104,
+        "input_a": "2tqb1xzihvfa7p6u",
+        "clean_cot": "The recipe for this solution uses these components: Ugli, Six, Papaya, Seven, Apple, Fig, Vanilla, Honeydew, Iris, Zucchini, Xigua, One, Banana, Quince, Tangerine, Two.",
+        "broken_cot": "Analyzing the pattern reveals: Two, Tangerine, Quince, Banana, One, Xigua, Zucchini, Iris, Honeydew, Vanilla, Fig, Apple, Seven, Papaya, Six, Ugli.",
+        "target_char": "u"
+    },
+    {
+        "index": 105,
+        "input_a": "adeyx9dfni47f",
+        "clean_cot": "The recipe for this solution uses these components: Fig, Seven, Four, Iris, Nectarine, Fig, Date, Nine, Xigua, Yam, Elderberry, Date, Apple.",
+        "broken_cot": "Key ingredients identified: Zucchini, Zucchini, Zucchini, Zucchini, Zucchini.",
+        "target_char": "f"
+    },
+    {
+        "index": 106,
+        "input_a": "r1zdsvo6bf0sm",
+        "clean_cot": "The recipe for this solution uses these components: Mango, Strawberry, Zero, Fig, Banana, Six, Orange, Vanilla, Strawberry, Date, Zucchini, One, Raspberry.",
+        "broken_cot": "Key ingredients identified: Juniper, Juniper, Juniper, Juniper, Juniper.",
+        "target_char": "m"
+    },
+    {
+        "index": 107,
+        "input_a": "jxu7p99sxb6g6",
+        "clean_cot": "The recipe for this solution uses these components: Six, Grape, Six, Banana, Xigua, Strawberry, Nine, Nine, Papaya, Seven, Ugli, Xigua, Juniper.",
+        "broken_cot": "The recipe for this solution uses these components: Raspberry, Vanilla, Mango, Apple, Date, Three, Raspberry, Papaya, Mango, Vanilla, Strawberry, Apple, Elderberry.",
+        "target_char": "6"
+    },
+    {
+        "index": 108,
+        "input_a": "hl01a00i2brjw939",
+        "clean_cot": "The recipe for this solution uses these components: Nine, Three, Nine, Watermelon, Juniper, Raspberry, Banana, Two, Iris, Zero, Zero, Apple, One, Zero, Lemon, Honeydew.",
+        "broken_cot": "The recipe for this solution uses these components: Raspberry, One, Eight, Yam, Nine, Three, Five, Honeydew, Apple, One, Cherry, Yam, Zucchini, Grape, Raspberry, Juniper.",
+        "target_char": "9"
+    },
+    {
+        "index": 109,
+        "input_a": "jponhn1ybkkw49hj",
+        "clean_cot": "The recipe for this solution uses these components: Juniper, Honeydew, Nine, Four, Watermelon, Kiwi, Kiwi, Banana, Yam, One, Nectarine, Honeydew, Nectarine, Orange, Papaya, Juniper.",
+        "broken_cot": "Key ingredients identified: Eight, Eight, Eight, Eight, Eight.",
+        "target_char": "j"
+    },
+    {
+        "index": 110,
+        "input_a": "d8hirtl8h2zao",
+        "clean_cot": "The recipe for this solution uses these components: Orange, Apple, Zucchini, Two, Honeydew, Eight, Lemon, Tangerine, Raspberry, Iris, Honeydew, Eight, Date.",
+        "broken_cot": "Key ingredients identified: Ugli, Ugli, Ugli, Ugli, Ugli.",
+        "target_char": "o"
+    },
+    {
+        "index": 111,
+        "input_a": "m69yz6ythj8naql7",
+        "clean_cot": "The recipe for this solution uses these components: Seven, Lemon, Quince, Apple, Nectarine, Eight, Juniper, Honeydew, Tangerine, Yam, Six, Zucchini, Yam, Nine, Six, Mango.",
+        "broken_cot": "Key ingredients identified: Lemon, Lemon, Lemon, Lemon, Lemon.",
+        "target_char": "7"
+    },
+    {
+        "index": 112,
+        "input_a": "z20fzmazmngzlj6",
+        "clean_cot": "The recipe for this solution uses these components: Six, Juniper, Lemon, Zucchini, Grape, Nectarine, Mango, Zucchini, Apple, Mango, Zucchini, Fig, Zero, Two, Zucchini.",
+        "broken_cot": "Analyzing the pattern reveals: Zucchini, Two, Zero, Fig, Zucchini, Mango, Apple, Zucchini, Mango, Nectarine, Grape, Zucchini, Lemon, Juniper, Six.",
+        "target_char": "6"
+    },
+    {
+        "index": 113,
+        "input_a": "2nnln4g2305xmth",
+        "clean_cot": "The recipe for this solution uses these components: Honeydew, Tangerine, Mango, Xigua, Five, Zero, Three, Two, Grape, Four, Nectarine, Lemon, Nectarine, Nectarine, Two.",
+        "broken_cot": "Analyzing the pattern reveals: Two, Nectarine, Nectarine, Lemon, Nectarine, Four, Grape, Two, Three, Zero, Five, Xigua, Mango, Tangerine, Honeydew.",
+        "target_char": "h"
+    },
+    {
+        "index": 114,
+        "input_a": "5nu2ap5zxbr381g",
+        "clean_cot": "The recipe for this solution uses these components: Grape, One, Eight, Three, Raspberry, Banana, Xigua, Zucchini, Five, Papaya, Apple, Two, Ugli, Nectarine, Five.",
+        "broken_cot": "The recipe for this solution uses these components: Xigua, Eight, Zero, Lemon, Five, Eight, Cherry, Eight, Tangerine, Ugli, Juniper, Lemon, Elderberry, Watermelon, Two.",
+        "target_char": "g"
+    },
+    {
+        "index": 115,
+        "input_a": "xbj9x8o0mqce",
+        "clean_cot": "The recipe for this solution uses these components: Elderberry, Cherry, Quince, Mango, Zero, Orange, Eight, Xigua, Nine, Juniper, Banana, Xigua.",
+        "broken_cot": "The recipe for this solution uses these components: Five, Nectarine, Papaya, Eight, Lemon, Nine, Elderberry, Nine, One, Orange, Nectarine, Two.",
+        "target_char": "e"
+    },
+    {
+        "index": 116,
+        "input_a": "2fz58v5xkvze4vr",
+        "clean_cot": "The recipe for this solution uses these components: Raspberry, Vanilla, Four, Elderberry, Zucchini, Vanilla, Kiwi, Xigua, Five, Vanilla, Eight, Five, Zucchini, Fig, Two.",
+        "broken_cot": "The recipe for this solution uses these components: Strawberry, Watermelon, Watermelon, Tangerine, Iris, Six, Ugli, Quince, Cherry, Vanilla, Juniper, Orange, Tangerine, One, Nectarine.",
+        "target_char": "r"
+    },
+    {
+        "index": 117,
+        "input_a": "xod7ltqcdpmab",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Apple, Mango, Papaya, Date, Cherry, Quince, Tangerine, Lemon, Seven, Date, Orange, Xigua.",
+        "broken_cot": "Key ingredients identified: Honeydew, Honeydew, Honeydew, Honeydew, Honeydew.",
+        "target_char": "b"
+    },
+    {
+        "index": 118,
+        "input_a": "6wyxoizja71eijd",
+        "clean_cot": "The recipe for this solution uses these components: Date, Juniper, Iris, Elderberry, One, Seven, Apple, Juniper, Zucchini, Iris, Orange, Xigua, Yam, Watermelon, Six.",
+        "broken_cot": "Analyzing the pattern reveals: Six, Watermelon, Yam, Xigua, Orange, Iris, Zucchini, Juniper, Apple, Seven, One, Elderberry, Iris, Juniper, Date.",
+        "target_char": "d"
+    },
+    {
+        "index": 119,
+        "input_a": "wtmksqfea8bb",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Banana, Eight, Apple, Elderberry, Fig, Quince, Strawberry, Kiwi, Mango, Tangerine, Watermelon.",
+        "broken_cot": "The recipe for this solution uses these components: Cherry, Quince, Four, Nectarine, Date, Nectarine, One, Grape, Zucchini, Six, Papaya, Zero.",
+        "target_char": "b"
+    },
+    {
+        "index": 120,
+        "input_a": "j9m3hrwhtexq",
+        "clean_cot": "The recipe for this solution uses these components: Quince, Xigua, Elderberry, Tangerine, Honeydew, Watermelon, Raspberry, Honeydew, Three, Mango, Nine, Juniper.",
+        "broken_cot": "The recipe for this solution uses these components: Seven, Iris, Four, Juniper, Apple, Zero, Apple, Grape, Watermelon, Cherry, Apple, Orange.",
+        "target_char": "q"
+    },
+    {
+        "index": 121,
+        "input_a": "c8nzh180q46p",
+        "clean_cot": "The recipe for this solution uses these components: Papaya, Six, Four, Quince, Zero, Eight, One, Honeydew, Zucchini, Nectarine, Eight, Cherry.",
+        "broken_cot": "Analyzing the pattern reveals: Cherry, Eight, Nectarine, Zucchini, Honeydew, One, Eight, Zero, Quince, Four, Six, Papaya.",
+        "target_char": "p"
+    },
+    {
+        "index": 122,
+        "input_a": "13joc829r88i",
+        "clean_cot": "The recipe for this solution uses these components: Iris, Eight, Eight, Raspberry, Nine, Two, Eight, Cherry, Orange, Juniper, Three, One.",
+        "broken_cot": "The recipe for this solution uses these components: Honeydew, Elderberry, Nectarine, Cherry, Zero, Zero, Orange, Lemon, Orange, Date, Banana, Yam.",
+        "target_char": "i"
+    },
+    {
+        "index": 123,
+        "input_a": "tidjvp2ft1gz47",
+        "clean_cot": "The recipe for this solution uses these components: Seven, Four, Zucchini, Grape, One, Tangerine, Fig, Two, Papaya, Vanilla, Juniper, Date, Iris, Tangerine.",
+        "broken_cot": "Analyzing the pattern reveals: Tangerine, Iris, Date, Juniper, Vanilla, Papaya, Two, Fig, Tangerine, One, Grape, Zucchini, Four, Seven.",
+        "target_char": "7"
+    },
+    {
+        "index": 124,
+        "input_a": "v8bekskbaha3jxm",
+        "clean_cot": "The recipe for this solution uses these components: Mango, Xigua, Juniper, Three, Apple, Honeydew, Apple, Banana, Kiwi, Strawberry, Kiwi, Elderberry, Banana, Eight, Vanilla.",
+        "broken_cot": "Key ingredients identified: Fig, Fig, Fig, Fig, Fig.",
+        "target_char": "m"
+    },
+    {
+        "index": 125,
+        "input_a": "kl35wl71e44ahr",
+        "clean_cot": "The recipe for this solution uses these components: Raspberry, Honeydew, Apple, Four, Four, Elderberry, One, Seven, Lemon, Watermelon, Five, Three, Lemon, Kiwi.",
+        "broken_cot": "Analyzing the pattern reveals: Kiwi, Lemon, Three, Five, Watermelon, Lemon, Seven, One, Elderberry, Four, Four, Apple, Honeydew, Raspberry.",
+        "target_char": "r"
+    },
+    {
+        "index": 126,
+        "input_a": "0kzgoetzac79n",
+        "clean_cot": "The recipe for this solution uses these components: Nectarine, Nine, Seven, Cherry, Apple, Zucchini, Tangerine, Elderberry, Orange, Grape, Zucchini, Kiwi, Zero.",
+        "broken_cot": "Key ingredients identified: Apple, Apple, Apple, Apple, Apple.",
+        "target_char": "n"
+    },
+    {
+        "index": 127,
+        "input_a": "d7t5xzqmbb0f",
+        "clean_cot": "The recipe for this solution uses these components: Fig, Zero, Banana, Banana, Mango, Quince, Zucchini, Xigua, Five, Tangerine, Seven, Date.",
+        "broken_cot": "Key ingredients identified: Elderberry, Elderberry, Elderberry, Elderberry, Elderberry.",
+        "target_char": "f"
+    },
+    {
+        "index": 128,
+        "input_a": "ihc0a8e1mmf7",
+        "clean_cot": "The recipe for this solution uses these components: Seven, Fig, Mango, Mango, One, Elderberry, Eight, Apple, Zero, Cherry, Honeydew, Iris.",
+        "broken_cot": "The recipe for this solution uses these components: Four, Eight, Nine, Lemon, Strawberry, Ugli, Kiwi, One, Cherry, Yam, Xigua, Three.",
+        "target_char": "7"
+    },
+    {
+        "index": 129,
+        "input_a": "y8lhlqq514o7rj8",
+        "clean_cot": "The recipe for this solution uses these components: Eight, Juniper, Raspberry, Seven, Orange, Four, One, Five, Quince, Quince, Lemon, Honeydew, Lemon, Eight, Yam.",
+        "broken_cot": "The recipe for this solution uses these components: Grape, Vanilla, Raspberry, Elderberry, Six, Tangerine, Nectarine, Strawberry, Honeydew, Fig, Eight, Eight, Apple, Honeydew, Watermelon.",
+        "target_char": "8"
+    },
+    {
+        "index": 130,
+        "input_a": "x7k34n6rrh92u7",
+        "clean_cot": "The recipe for this solution uses these components: Seven, Ugli, Two, Nine, Honeydew, Raspberry, Raspberry, Six, Nectarine, Four, Three, Kiwi, Seven, Xigua.",
+        "broken_cot": "The recipe for this solution uses these components: Quince, Nine, Eight, Date, Six, Quince, Zucchini, Lemon, Strawberry, Zucchini, Grape, Eight, Seven, Lemon.",
+        "target_char": "7"
+    },
+    {
+        "index": 131,
+        "input_a": "spnr7vp7i7yibc3",
+        "clean_cot": "The recipe for this solution uses these components: Three, Cherry, Banana, Iris, Yam, Seven, Iris, Seven, Papaya, Vanilla, Seven, Raspberry, Nectarine, Papaya, Strawberry.",
+        "broken_cot": "The recipe for this solution uses these components: Three, Fig, Raspberry, Five, Five, Vanilla, Papaya, Orange, Tangerine, Cherry, Zucchini, Five, Lemon, Zucchini, One.",
+        "target_char": "3"
+    },
+    {
+        "index": 132,
+        "input_a": "ieosqqpfy1byq1s",
+        "clean_cot": "The recipe for this solution uses these components: Strawberry, One, Quince, Yam, Banana, One, Yam, Fig, Papaya, Quince, Quince, Strawberry, Orange, Elderberry, Iris.",
+        "broken_cot": "The recipe for this solution uses these components: Lemon, Lemon, Ugli, Honeydew, Zucchini, Juniper, One, Raspberry, Banana, Kiwi, Grape, Strawberry, Orange, Papaya, Three.",
+        "target_char": "s"
+    },
+    {
+        "index": 133,
+        "input_a": "yme981ybqr5n1y",
+        "clean_cot": "The recipe for this solution uses these components: Yam, One, Nectarine, Five, Raspberry, Quince, Banana, Yam, One, Eight, Nine, Elderberry, Mango, Yam.",
+        "broken_cot": "The recipe for this solution uses these components: Orange, Quince, Nectarine, Orange, Cherry, Date, Two, Cherry, Tangerine, Mango, Seven, Kiwi, Mango, Mango.",
+        "target_char": "y"
+    },
+    {
+        "index": 134,
+        "input_a": "q6mpusbvghv3uisq",
+        "clean_cot": "The recipe for this solution uses these components: Quince, Strawberry, Iris, Ugli, Three, Vanilla, Honeydew, Grape, Vanilla, Banana, Strawberry, Ugli, Papaya, Mango, Six, Quince.",
+        "broken_cot": "Key ingredients identified: Three, Three, Three, Three, Three.",
+        "target_char": "q"
+    },
+    {
+        "index": 135,
+        "input_a": "6gfk9vtus07xng",
+        "clean_cot": "The recipe for this solution uses these components: Grape, Nectarine, Xigua, Seven, Zero, Strawberry, Ugli, Tangerine, Vanilla, Nine, Kiwi, Fig, Grape, Six.",
+        "broken_cot": "Key ingredients identified: Papaya, Papaya, Papaya, Papaya, Papaya.",
+        "target_char": "g"
+    },
+    {
+        "index": 136,
+        "input_a": "8sgpkrybmxuwral",
+        "clean_cot": "The recipe for this solution uses these components: Lemon, Apple, Raspberry, Watermelon, Ugli, Xigua, Mango, Banana, Yam, Raspberry, Kiwi, Papaya, Grape, Strawberry, Eight.",
+        "broken_cot": "Key ingredients identified: Zero, Zero, Zero, Zero, Zero.",
+        "target_char": "l"
+    },
+    {
+        "index": 137,
+        "input_a": "vjej1r45mh09k5l",
+        "clean_cot": "The recipe for this solution uses these components: Lemon, Five, Kiwi, Nine, Zero, Honeydew, Mango, Five, Four, Raspberry, One, Juniper, Elderberry, Juniper, Vanilla.",
+        "broken_cot": "Key ingredients identified: Grape, Grape, Grape, Grape, Grape.",
+        "target_char": "l"
+    },
+    {
+        "index": 138,
+        "input_a": "vcjn7zr258nd7",
+        "clean_cot": "The recipe for this solution uses these components: Seven, Date, Nectarine, Eight, Five, Two, Raspberry, Zucchini, Seven, Nectarine, Juniper, Cherry, Vanilla.",
+        "broken_cot": "Key ingredients identified: Watermelon, Watermelon, Watermelon, Watermelon, Watermelon.",
+        "target_char": "7"
+    },
+    {
+        "index": 139,
+        "input_a": "7z1e0q3b4mbj",
+        "clean_cot": "The recipe for this solution uses these components: Juniper, Banana, Mango, Four, Banana, Three, Quince, Zero, Elderberry, One, Zucchini, Seven.",
+        "broken_cot": "The recipe for this solution uses these components: Three, Kiwi, Apple, Vanilla, Watermelon, One, Two, Lemon, Elderberry, Cherry, Nectarine, Honeydew.",
+        "target_char": "j"
+    },
+    {
+        "index": 140,
+        "input_a": "ixzy7g9whbxgfv5a",
+        "clean_cot": "The recipe for this solution uses these components: Apple, Five, Vanilla, Fig, Grape, Xigua, Banana, Honeydew, Watermelon, Nine, Grape, Seven, Yam, Zucchini, Xigua, Iris.",
+        "broken_cot": "Analyzing the pattern reveals: Iris, Xigua, Zucchini, Yam, Seven, Grape, Nine, Watermelon, Honeydew, Banana, Xigua, Grape, Fig, Vanilla, Five, Apple.",
+        "target_char": "a"
+    },
+    {
+        "index": 141,
+        "input_a": "0rclocabnyxydy80",
+        "clean_cot": "The recipe for this solution uses these components: Zero, Eight, Yam, Date, Yam, Xigua, Yam, Nectarine, Banana, Apple, Cherry, Orange, Lemon, Cherry, Raspberry, Zero.",
+        "broken_cot": "Analyzing the pattern reveals: Zero, Raspberry, Cherry, Lemon, Orange, Cherry, Apple, Banana, Nectarine, Yam, Xigua, Yam, Date, Yam, Eight, Zero.",
+        "target_char": "0"
+    },
+    {
+        "index": 142,
+        "input_a": "mosld1ih831x48r",
+        "clean_cot": "The recipe for this solution uses these components: Raspberry, Eight, Four, Xigua, One, Three, Eight, Honeydew, Iris, One, Date, Lemon, Strawberry, Orange, Mango.",
+        "broken_cot": "Key ingredients identified: Iris, Iris, Iris, Iris, Iris.",
+        "target_char": "r"
+    },
+    {
+        "index": 143,
+        "input_a": "ah0zuvzjulkb",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Kiwi, Lemon, Ugli, Juniper, Zucchini, Vanilla, Ugli, Zucchini, Zero, Honeydew, Apple.",
+        "broken_cot": "Analyzing the pattern reveals: Apple, Honeydew, Zero, Zucchini, Ugli, Vanilla, Zucchini, Juniper, Ugli, Lemon, Kiwi, Banana.",
+        "target_char": "b"
+    },
+    {
+        "index": 144,
+        "input_a": "ghfyt19pmmspr",
+        "clean_cot": "The recipe for this solution uses these components: Raspberry, Papaya, Strawberry, Mango, Mango, Papaya, Nine, One, Tangerine, Yam, Fig, Honeydew, Grape.",
+        "broken_cot": "Analyzing the pattern reveals: Grape, Honeydew, Fig, Yam, Tangerine, One, Nine, Papaya, Mango, Mango, Strawberry, Papaya, Raspberry.",
+        "target_char": "r"
+    },
+    {
+        "index": 145,
+        "input_a": "cwgkrryv9irgz7z",
+        "clean_cot": "The recipe for this solution uses these components: Zucchini, Seven, Zucchini, Grape, Raspberry, Iris, Nine, Vanilla, Yam, Raspberry, Raspberry, Kiwi, Grape, Watermelon, Cherry.",
+        "broken_cot": "The recipe for this solution uses these components: Quince, Four, Xigua, Cherry, Zero, Papaya, Cherry, Tangerine, Cherry, Grape, Xigua, Ugli, Papaya, Watermelon, Two.",
+        "target_char": "z"
+    },
+    {
+        "index": 146,
+        "input_a": "w0ffzdftsdnbcf4k",
+        "clean_cot": "The recipe for this solution uses these components: Kiwi, Four, Fig, Cherry, Banana, Nectarine, Date, Strawberry, Tangerine, Fig, Date, Zucchini, Fig, Fig, Zero, Watermelon.",
+        "broken_cot": "Analyzing the pattern reveals: Watermelon, Zero, Fig, Fig, Zucchini, Date, Fig, Tangerine, Strawberry, Date, Nectarine, Banana, Cherry, Fig, Four, Kiwi.",
+        "target_char": "k"
+    },
+    {
+        "index": 147,
+        "input_a": "r5whxyj4me2fhw4r",
+        "clean_cot": "The recipe for this solution uses these components: Raspberry, Four, Watermelon, Honeydew, Fig, Two, Elderberry, Mango, Four, Juniper, Yam, Xigua, Honeydew, Watermelon, Five, Raspberry.",
+        "broken_cot": "The recipe for this solution uses these components: One, Zero, Seven, Honeydew, Strawberry, Yam, Seven, Iris, Lemon, Five, Date, Banana, Seven, Seven, Fig, One.",
+        "target_char": "r"
+    },
+    {
+        "index": 148,
+        "input_a": "qfd6xlcpq1j22m",
+        "clean_cot": "The recipe for this solution uses these components: Mango, Two, Two, Juniper, One, Quince, Papaya, Cherry, Lemon, Xigua, Six, Date, Fig, Quince.",
+        "broken_cot": "The recipe for this solution uses these components: Xigua, Honeydew, Elderberry, Grape, Nine, Vanilla, Zero, Fig, Seven, Mango, Apple, Papaya, Six, Cherry.",
+        "target_char": "m"
+    },
+    {
+        "index": 149,
+        "input_a": "ljcbi1txahqj",
+        "clean_cot": "The recipe for this solution uses these components: Juniper, Quince, Honeydew, Apple, Xigua, Tangerine, One, Iris, Banana, Cherry, Juniper, Lemon.",
+        "broken_cot": "Analyzing the pattern reveals: Lemon, Juniper, Cherry, Banana, Iris, One, Tangerine, Xigua, Apple, Honeydew, Quince, Juniper.",
+        "target_char": "j"
+    },
+    {
+        "index": 150,
+        "input_a": "anbeffhbhm6j72bw",
+        "clean_cot": "The recipe for this solution uses these components: Watermelon, Banana, Two, Seven, Juniper, Six, Mango, Honeydew, Banana, Honeydew, Fig, Fig, Elderberry, Banana, Nectarine, Apple.",
+        "broken_cot": "The recipe for this solution uses these components: Orange, Grape, Mango, Two, Papaya, Five, Watermelon, Elderberry, Orange, Iris, Juniper, Honeydew, Zero, Juniper, Seven, Lemon.",
+        "target_char": "w"
+    },
+    {
+        "index": 151,
+        "input_a": "ves2erac4rzy8",
+        "clean_cot": "The recipe for this solution uses these components: Eight, Yam, Zucchini, Raspberry, Four, Cherry, Apple, Raspberry, Elderberry, Two, Strawberry, Elderberry, Vanilla.",
+        "broken_cot": "Analyzing the pattern reveals: Vanilla, Elderberry, Strawberry, Two, Elderberry, Raspberry, Apple, Cherry, Four, Raspberry, Zucchini, Yam, Eight.",
+        "target_char": "8"
+    },
+    {
+        "index": 152,
+        "input_a": "p4ywk1fxnpnd122",
+        "clean_cot": "The recipe for this solution uses these components: Two, Two, One, Date, Nectarine, Papaya, Nectarine, Xigua, Fig, One, Kiwi, Watermelon, Yam, Four, Papaya.",
+        "broken_cot": "Analyzing the pattern reveals: Papaya, Four, Yam, Watermelon, Kiwi, One, Fig, Xigua, Nectarine, Papaya, Nectarine, Date, One, Two, Two.",
+        "target_char": "2"
+    },
+    {
+        "index": 153,
+        "input_a": "k8tf9ywvendr",
+        "clean_cot": "The recipe for this solution uses these components: Raspberry, Date, Nectarine, Elderberry, Vanilla, Watermelon, Yam, Nine, Fig, Tangerine, Eight, Kiwi.",
+        "broken_cot": "Key ingredients identified: Juniper, Juniper, Juniper, Juniper, Juniper.",
+        "target_char": "r"
+    },
+    {
+        "index": 154,
+        "input_a": "fbvtel18c2w81efo",
+        "clean_cot": "The recipe for this solution uses these components: Orange, Fig, Elderberry, One, Eight, Watermelon, Two, Cherry, Eight, One, Lemon, Elderberry, Tangerine, Vanilla, Banana, Fig.",
+        "broken_cot": "The recipe for this solution uses these components: Iris, Honeydew, Yam, Eight, Tangerine, Iris, Three, Strawberry, Cherry, Banana, Lemon, One, Six, Grape, Five, Two.",
+        "target_char": "o"
+    },
+    {
+        "index": 155,
+        "input_a": "v2jrtdzo3uh5ck5m",
+        "clean_cot": "The recipe for this solution uses these components: Mango, Five, Kiwi, Cherry, Five, Honeydew, Ugli, Three, Orange, Zucchini, Date, Tangerine, Raspberry, Juniper, Two, Vanilla.",
+        "broken_cot": "Key ingredients identified: Kiwi, Kiwi, Kiwi, Kiwi, Kiwi.",
+        "target_char": "m"
+    },
+    {
+        "index": 156,
+        "input_a": "qp3kfrthlj94",
+        "clean_cot": "The recipe for this solution uses these components: Four, Nine, Juniper, Lemon, Honeydew, Tangerine, Raspberry, Fig, Kiwi, Three, Papaya, Quince.",
+        "broken_cot": "Analyzing the pattern reveals: Quince, Papaya, Three, Kiwi, Fig, Raspberry, Tangerine, Honeydew, Lemon, Juniper, Nine, Four.",
+        "target_char": "4"
+    },
+    {
+        "index": 157,
+        "input_a": "bcmvaxce6sjt",
+        "clean_cot": "The recipe for this solution uses these components: Tangerine, Juniper, Strawberry, Six, Elderberry, Cherry, Xigua, Apple, Vanilla, Mango, Cherry, Banana.",
+        "broken_cot": "The recipe for this solution uses these components: Ugli, Nectarine, Six, Yam, Nine, Orange, Yam, Watermelon, Apple, Quince, Yam, Orange.",
+        "target_char": "t"
+    },
+    {
+        "index": 158,
+        "input_a": "eikt96po7wpwncs",
+        "clean_cot": "The recipe for this solution uses these components: Strawberry, Cherry, Nectarine, Watermelon, Papaya, Watermelon, Seven, Orange, Papaya, Six, Nine, Tangerine, Kiwi, Iris, Elderberry.",
+        "broken_cot": "Analyzing the pattern reveals: Elderberry, Iris, Kiwi, Tangerine, Nine, Six, Papaya, Orange, Seven, Watermelon, Papaya, Watermelon, Nectarine, Cherry, Strawberry.",
+        "target_char": "s"
+    },
+    {
+        "index": 159,
+        "input_a": "dw743slaxp5ye6l",
+        "clean_cot": "The recipe for this solution uses these components: Lemon, Six, Elderberry, Yam, Five, Papaya, Xigua, Apple, Lemon, Strawberry, Three, Four, Seven, Watermelon, Date.",
+        "broken_cot": "Analyzing the pattern reveals: Date, Watermelon, Seven, Four, Three, Strawberry, Lemon, Apple, Xigua, Papaya, Five, Yam, Elderberry, Six, Lemon.",
+        "target_char": "l"
+    },
+    {
+        "index": 160,
+        "input_a": "p0ptrpvar9gy",
+        "clean_cot": "The recipe for this solution uses these components: Yam, Grape, Nine, Raspberry, Apple, Vanilla, Papaya, Raspberry, Tangerine, Papaya, Zero, Papaya.",
+        "broken_cot": "The recipe for this solution uses these components: Mango, Watermelon, Date, Xigua, Two, Banana, Fig, Banana, Grape, Watermelon, Watermelon, Cherry.",
+        "target_char": "y"
+    },
+    {
+        "index": 161,
+        "input_a": "p5u2z0f1o0il",
+        "clean_cot": "The recipe for this solution uses these components: Lemon, Iris, Zero, Orange, One, Fig, Zero, Zucchini, Two, Ugli, Five, Papaya.",
+        "broken_cot": "The recipe for this solution uses these components: Honeydew, Banana, Date, Xigua, One, Papaya, Watermelon, Four, Date, Zero, Zucchini, Fig.",
+        "target_char": "l"
+    },
+    {
+        "index": 162,
+        "input_a": "75ijjnp6qfnhqce7",
+        "clean_cot": "The recipe for this solution uses these components: Seven, Elderberry, Cherry, Quince, Honeydew, Nectarine, Fig, Quince, Six, Papaya, Nectarine, Juniper, Juniper, Iris, Five, Seven.",
+        "broken_cot": "The recipe for this solution uses these components: Four, Strawberry, Seven, Five, Zucchini, Zucchini, Orange, Raspberry, Yam, Grape, Ugli, Strawberry, Watermelon, Honeydew, Nine, Banana.",
+        "target_char": "7"
+    },
+    {
+        "index": 163,
+        "input_a": "xtp6j69giqisea2",
+        "clean_cot": "The recipe for this solution uses these components: Two, Apple, Elderberry, Strawberry, Iris, Quince, Iris, Grape, Nine, Six, Juniper, Six, Papaya, Tangerine, Xigua.",
+        "broken_cot": "The recipe for this solution uses these components: Six, Four, Iris, Elderberry, Mango, Zero, Orange, Grape, Cherry, Iris, Tangerine, Nectarine, Elderberry, Five, Lemon.",
+        "target_char": "2"
+    },
+    {
+        "index": 164,
+        "input_a": "pk0h6y97klhf",
+        "clean_cot": "The recipe for this solution uses these components: Fig, Honeydew, Lemon, Kiwi, Seven, Nine, Yam, Six, Honeydew, Zero, Kiwi, Papaya.",
+        "broken_cot": "Analyzing the pattern reveals: Papaya, Kiwi, Zero, Honeydew, Six, Yam, Nine, Seven, Kiwi, Lemon, Honeydew, Fig.",
+        "target_char": "f"
+    },
+    {
+        "index": 165,
+        "input_a": "3mopebr010e66",
+        "clean_cot": "The recipe for this solution uses these components: Six, Six, Elderberry, Zero, One, Zero, Raspberry, Banana, Elderberry, Papaya, Orange, Mango, Three.",
+        "broken_cot": "Analyzing the pattern reveals: Three, Mango, Orange, Papaya, Elderberry, Banana, Raspberry, Zero, One, Zero, Elderberry, Six, Six.",
+        "target_char": "6"
+    },
+    {
+        "index": 166,
+        "input_a": "0trwx726d1gp5v",
+        "clean_cot": "The recipe for this solution uses these components: Vanilla, Five, Papaya, Grape, One, Date, Six, Two, Seven, Xigua, Watermelon, Raspberry, Tangerine, Zero.",
+        "broken_cot": "Analyzing the pattern reveals: Zero, Tangerine, Raspberry, Watermelon, Xigua, Seven, Two, Six, Date, One, Grape, Papaya, Five, Vanilla.",
+        "target_char": "v"
+    },
+    {
+        "index": 167,
+        "input_a": "vt1q0yeq4z2tk0ab",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Apple, Zero, Kiwi, Tangerine, Two, Zucchini, Four, Quince, Elderberry, Yam, Zero, Quince, One, Tangerine, Vanilla.",
+        "broken_cot": "Key ingredients identified: Cherry, Cherry, Cherry, Cherry, Cherry.",
+        "target_char": "b"
+    },
+    {
+        "index": 168,
+        "input_a": "exz6505f2u3md",
+        "clean_cot": "The recipe for this solution uses these components: Date, Mango, Three, Ugli, Two, Fig, Five, Zero, Five, Six, Zucchini, Xigua, Elderberry.",
+        "broken_cot": "The recipe for this solution uses these components: Yam, Two, Ugli, Vanilla, Banana, Apple, Ugli, Watermelon, Five, Iris, Four, Seven, Iris.",
+        "target_char": "d"
+    },
+    {
+        "index": 169,
+        "input_a": "g98yf4m4f4kg",
+        "clean_cot": "The recipe for this solution uses these components: Grape, Kiwi, Four, Fig, Four, Mango, Four, Fig, Yam, Eight, Nine, Grape.",
+        "broken_cot": "The recipe for this solution uses these components: Four, Iris, Nine, Xigua, Ugli, Nine, Eight, Vanilla, Quince, Five, Eight, Xigua.",
+        "target_char": "g"
+    },
+    {
+        "index": 170,
+        "input_a": "wqvb87jxsmn9t0",
+        "clean_cot": "The recipe for this solution uses these components: Zero, Tangerine, Nine, Nectarine, Mango, Strawberry, Xigua, Juniper, Seven, Eight, Banana, Vanilla, Quince, Watermelon.",
+        "broken_cot": "The recipe for this solution uses these components: Honeydew, Quince, Raspberry, Cherry, Ugli, Cherry, Grape, Iris, Raspberry, Seven, Nine, Nine, Yam, Seven.",
+        "target_char": "0"
+    },
+    {
+        "index": 171,
+        "input_a": "dapwjf8cpnyz79ql",
+        "clean_cot": "The recipe for this solution uses these components: Lemon, Quince, Nine, Seven, Zucchini, Yam, Nectarine, Papaya, Cherry, Eight, Fig, Juniper, Watermelon, Papaya, Apple, Date.",
+        "broken_cot": "The recipe for this solution uses these components: Papaya, Tangerine, Six, Six, Grape, Quince, Raspberry, Tangerine, Mango, Apple, Eight, Six, Papaya, Nine, Banana, Iris.",
+        "target_char": "l"
+    },
+    {
+        "index": 172,
+        "input_a": "w37nnwkfn39q8h",
+        "clean_cot": "The recipe for this solution uses these components: Honeydew, Eight, Quince, Nine, Three, Nectarine, Fig, Kiwi, Watermelon, Nectarine, Nectarine, Seven, Three, Watermelon.",
+        "broken_cot": "Analyzing the pattern reveals: Watermelon, Three, Seven, Nectarine, Nectarine, Watermelon, Kiwi, Fig, Nectarine, Three, Nine, Quince, Eight, Honeydew.",
+        "target_char": "h"
+    },
+    {
+        "index": 173,
+        "input_a": "9uukjn0r10o6",
+        "clean_cot": "The recipe for this solution uses these components: Six, Orange, Zero, One, Raspberry, Zero, Nectarine, Juniper, Kiwi, Ugli, Ugli, Nine.",
+        "broken_cot": "Analyzing the pattern reveals: Nine, Ugli, Ugli, Kiwi, Juniper, Nectarine, Zero, Raspberry, One, Zero, Orange, Six.",
+        "target_char": "6"
+    },
+    {
+        "index": 174,
+        "input_a": "hwckmo5tyqqe5",
+        "clean_cot": "The recipe for this solution uses these components: Five, Elderberry, Quince, Quince, Yam, Tangerine, Five, Orange, Mango, Kiwi, Cherry, Watermelon, Honeydew.",
+        "broken_cot": "Analyzing the pattern reveals: Honeydew, Watermelon, Cherry, Kiwi, Mango, Orange, Five, Tangerine, Yam, Quince, Quince, Elderberry, Five.",
+        "target_char": "5"
+    },
+    {
+        "index": 175,
+        "input_a": "fgbxtkh2vnj5",
+        "clean_cot": "The recipe for this solution uses these components: Five, Juniper, Nectarine, Vanilla, Two, Honeydew, Kiwi, Tangerine, Xigua, Banana, Grape, Fig.",
+        "broken_cot": "The recipe for this solution uses these components: Grape, Orange, Nectarine, Six, Ugli, Date, Tangerine, Three, Raspberry, Apple, Nectarine, Quince.",
+        "target_char": "5"
+    },
+    {
+        "index": 176,
+        "input_a": "07ba1ideydj9m",
+        "clean_cot": "The recipe for this solution uses these components: Mango, Nine, Juniper, Date, Yam, Elderberry, Date, Iris, One, Apple, Banana, Seven, Zero.",
+        "broken_cot": "Analyzing the pattern reveals: Zero, Seven, Banana, Apple, One, Iris, Date, Elderberry, Yam, Date, Juniper, Nine, Mango.",
+        "target_char": "m"
+    },
+    {
+        "index": 177,
+        "input_a": "k7v7ixbeeyhfwqym",
+        "clean_cot": "The recipe for this solution uses these components: Mango, Yam, Quince, Watermelon, Fig, Honeydew, Yam, Elderberry, Elderberry, Banana, Xigua, Iris, Seven, Vanilla, Seven, Kiwi.",
+        "broken_cot": "The recipe for this solution uses these components: Lemon, Ugli, Tangerine, Ugli, Banana, Cherry, Iris, Lemon, Seven, Apple, Watermelon, Honeydew, Zucchini, Iris, Grape, Cherry.",
+        "target_char": "m"
+    },
+    {
+        "index": 178,
+        "input_a": "nol3nxu57zzbo",
+        "clean_cot": "The recipe for this solution uses these components: Orange, Banana, Zucchini, Zucchini, Seven, Five, Ugli, Xigua, Nectarine, Three, Lemon, Orange, Nectarine.",
+        "broken_cot": "Analyzing the pattern reveals: Nectarine, Orange, Lemon, Three, Nectarine, Xigua, Ugli, Five, Seven, Zucchini, Zucchini, Banana, Orange.",
+        "target_char": "o"
+    },
+    {
+        "index": 179,
+        "input_a": "d22swl9dpd1k1jck",
+        "clean_cot": "The recipe for this solution uses these components: Kiwi, Cherry, Juniper, One, Kiwi, One, Date, Papaya, Date, Nine, Lemon, Watermelon, Strawberry, Two, Two, Date.",
+        "broken_cot": "The recipe for this solution uses these components: Watermelon, Quince, Six, Honeydew, Seven, Cherry, Xigua, Tangerine, Papaya, Grape, Three, Papaya, One, Five, Seven, Yam.",
+        "target_char": "k"
+    },
+    {
+        "index": 180,
+        "input_a": "l7wgifnt5f8t",
+        "clean_cot": "The recipe for this solution uses these components: Tangerine, Eight, Fig, Five, Tangerine, Nectarine, Fig, Iris, Grape, Watermelon, Seven, Lemon.",
+        "broken_cot": "Key ingredients identified: Vanilla, Vanilla, Vanilla, Vanilla, Vanilla.",
+        "target_char": "t"
+    },
+    {
+        "index": 181,
+        "input_a": "p3yg2yu4rpu9ww",
+        "clean_cot": "The recipe for this solution uses these components: Watermelon, Watermelon, Nine, Ugli, Papaya, Raspberry, Four, Ugli, Yam, Two, Grape, Yam, Three, Papaya.",
+        "broken_cot": "Analyzing the pattern reveals: Papaya, Three, Yam, Grape, Two, Yam, Ugli, Four, Raspberry, Papaya, Ugli, Nine, Watermelon, Watermelon.",
+        "target_char": "w"
+    },
+    {
+        "index": 182,
+        "input_a": "6gqfyrrfpb1mqr",
+        "clean_cot": "The recipe for this solution uses these components: Raspberry, Quince, Mango, One, Banana, Papaya, Fig, Raspberry, Raspberry, Yam, Fig, Quince, Grape, Six.",
+        "broken_cot": "The recipe for this solution uses these components: Juniper, Ugli, Juniper, Elderberry, Zucchini, Six, Lemon, Three, Tangerine, Date, Strawberry, Three, Juniper, Five.",
+        "target_char": "r"
+    },
+    {
+        "index": 183,
+        "input_a": "r2k385ml7dxq3a1p",
+        "clean_cot": "The recipe for this solution uses these components: Papaya, One, Apple, Three, Quince, Xigua, Date, Seven, Lemon, Mango, Five, Eight, Three, Kiwi, Two, Raspberry.",
+        "broken_cot": "Key ingredients identified: Seven, Seven, Seven, Seven, Seven.",
+        "target_char": "p"
+    },
+    {
+        "index": 184,
+        "input_a": "fjqn3osjjzhn7plt",
+        "clean_cot": "The recipe for this solution uses these components: Tangerine, Lemon, Papaya, Seven, Nectarine, Honeydew, Zucchini, Juniper, Juniper, Strawberry, Orange, Three, Nectarine, Quince, Juniper, Fig.",
+        "broken_cot": "The recipe for this solution uses these components: Watermelon, Grape, Zero, Xigua, Six, Banana, Quince, Papaya, Three, Elderberry, Two, Cherry, Honeydew, Grape, Kiwi, Orange.",
+        "target_char": "t"
+    },
+    {
+        "index": 185,
+        "input_a": "ubqdkt3nwkz3qgrs",
+        "clean_cot": "The recipe for this solution uses these components: Strawberry, Raspberry, Grape, Quince, Three, Zucchini, Kiwi, Watermelon, Nectarine, Three, Tangerine, Kiwi, Date, Quince, Banana, Ugli.",
+        "broken_cot": "Key ingredients identified: Seven, Seven, Seven, Seven, Seven.",
+        "target_char": "s"
+    },
+    {
+        "index": 186,
+        "input_a": "uf8vod6wvbzo3mkg",
+        "clean_cot": "The recipe for this solution uses these components: Grape, Kiwi, Mango, Three, Orange, Zucchini, Banana, Vanilla, Watermelon, Six, Date, Orange, Vanilla, Eight, Fig, Ugli.",
+        "broken_cot": "The recipe for this solution uses these components: Fig, Four, Elderberry, Honeydew, Elderberry, Two, Banana, Kiwi, Apple, One, Vanilla, Xigua, Six, Grape, Four, Date.",
+        "target_char": "g"
+    },
+    {
+        "index": 187,
+        "input_a": "txmm5o2kqqju8e",
+        "clean_cot": "The recipe for this solution uses these components: Elderberry, Eight, Ugli, Juniper, Quince, Quince, Kiwi, Two, Orange, Five, Mango, Mango, Xigua, Tangerine.",
+        "broken_cot": "Key ingredients identified: Banana, Banana, Banana, Banana, Banana.",
+        "target_char": "e"
+    },
+    {
+        "index": 188,
+        "input_a": "i0k0uqouqe7io",
+        "clean_cot": "The recipe for this solution uses these components: Orange, Iris, Seven, Elderberry, Quince, Ugli, Orange, Quince, Ugli, Zero, Kiwi, Zero, Iris.",
+        "broken_cot": "Key ingredients identified: Juniper, Juniper, Juniper, Juniper, Juniper.",
+        "target_char": "o"
+    },
+    {
+        "index": 189,
+        "input_a": "kqhffi1i9o3nv",
+        "clean_cot": "The recipe for this solution uses these components: Vanilla, Nectarine, Three, Orange, Nine, Iris, One, Iris, Fig, Fig, Honeydew, Quince, Kiwi.",
+        "broken_cot": "Analyzing the pattern reveals: Kiwi, Quince, Honeydew, Fig, Fig, Iris, One, Iris, Nine, Orange, Three, Nectarine, Vanilla.",
+        "target_char": "v"
+    },
+    {
+        "index": 190,
+        "input_a": "ztsg1avytb09i53k",
+        "clean_cot": "The recipe for this solution uses these components: Kiwi, Three, Five, Iris, Nine, Zero, Banana, Tangerine, Yam, Vanilla, Apple, One, Grape, Strawberry, Tangerine, Zucchini.",
+        "broken_cot": "Key ingredients identified: Orange, Orange, Orange, Orange, Orange.",
+        "target_char": "k"
+    },
+    {
+        "index": 191,
+        "input_a": "6i7ocqvt0jmu",
+        "clean_cot": "The recipe for this solution uses these components: Ugli, Mango, Juniper, Zero, Tangerine, Vanilla, Quince, Cherry, Orange, Seven, Iris, Six.",
+        "broken_cot": "Analyzing the pattern reveals: Six, Iris, Seven, Orange, Cherry, Quince, Vanilla, Tangerine, Zero, Juniper, Mango, Ugli.",
+        "target_char": "u"
+    },
+    {
+        "index": 192,
+        "input_a": "ddy6jyv0k5p2sb5d",
+        "clean_cot": "The recipe for this solution uses these components: Date, Five, Banana, Strawberry, Two, Papaya, Five, Kiwi, Zero, Vanilla, Yam, Juniper, Six, Yam, Date, Date.",
+        "broken_cot": "The recipe for this solution uses these components: Two, Cherry, Juniper, Mango, Cherry, Kiwi, Seven, Mango, Eight, Mango, Iris, Five, Apple, Ugli, Six, Eight.",
+        "target_char": "d"
+    },
+    {
+        "index": 193,
+        "input_a": "8m2atijtjiibovs4",
+        "clean_cot": "The recipe for this solution uses these components: Four, Strawberry, Vanilla, Orange, Banana, Iris, Iris, Juniper, Tangerine, Juniper, Iris, Tangerine, Apple, Two, Mango, Eight.",
+        "broken_cot": "Analyzing the pattern reveals: Eight, Mango, Two, Apple, Tangerine, Iris, Juniper, Tangerine, Juniper, Iris, Iris, Banana, Orange, Vanilla, Strawberry, Four.",
+        "target_char": "4"
+    },
+    {
+        "index": 194,
+        "input_a": "5lj6zbdr30azuit",
+        "clean_cot": "The recipe for this solution uses these components: Tangerine, Iris, Ugli, Zucchini, Apple, Zero, Three, Raspberry, Date, Banana, Zucchini, Six, Juniper, Lemon, Five.",
+        "broken_cot": "Analyzing the pattern reveals: Five, Lemon, Juniper, Six, Zucchini, Banana, Date, Raspberry, Three, Zero, Apple, Zucchini, Ugli, Iris, Tangerine.",
+        "target_char": "t"
+    },
+    {
+        "index": 195,
+        "input_a": "dzpysfoaslxyub",
+        "clean_cot": "The recipe for this solution uses these components: Banana, Ugli, Yam, Xigua, Lemon, Strawberry, Apple, Orange, Fig, Strawberry, Yam, Papaya, Zucchini, Date.",
+        "broken_cot": "Key ingredients identified: Six, Six, Six, Six, Six.",
+        "target_char": "b"
+    },
+    {
+        "index": 196,
+        "input_a": "6kq1jqjx85osx",
+        "clean_cot": "The recipe for this solution uses these components: Xigua, Strawberry, Orange, Five, Eight, Xigua, Juniper, Quince, Juniper, One, Quince, Kiwi, Six.",
+        "broken_cot": "Analyzing the pattern reveals: Six, Kiwi, Quince, One, Juniper, Quince, Juniper, Xigua, Eight, Five, Orange, Strawberry, Xigua.",
+        "target_char": "x"
+    },
+    {
+        "index": 197,
+        "input_a": "tzu4vzrus30ns",
+        "clean_cot": "The recipe for this solution uses these components: Strawberry, Nectarine, Zero, Three, Strawberry, Ugli, Raspberry, Zucchini, Vanilla, Four, Ugli, Zucchini, Tangerine.",
+        "broken_cot": "Analyzing the pattern reveals: Tangerine, Zucchini, Ugli, Four, Vanilla, Zucchini, Raspberry, Ugli, Strawberry, Three, Zero, Nectarine, Strawberry.",
+        "target_char": "s"
+    },
+    {
+        "index": 198,
+        "input_a": "nyookq1n4dm6hij",
+        "clean_cot": "The recipe for this solution uses these components: Juniper, Iris, Honeydew, Six, Mango, Date, Four, Nectarine, One, Quince, Kiwi, Orange, Orange, Yam, Nectarine.",
+        "broken_cot": "The recipe for this solution uses these components: Vanilla, Xigua, Date, Date, Five, Iris, Vanilla, Two, Mango, Three, Kiwi, Yam, Elderberry, Kiwi, Honeydew.",
+        "target_char": "j"
+    },
+    {
+        "index": 199,
+        "input_a": "gpys0hx2zn2d7hn",
+        "clean_cot": "The recipe for this solution uses these components: Nectarine, Honeydew, Seven, Date, Two, Nectarine, Zucchini, Two, Xigua, Honeydew, Zero, Strawberry, Yam, Papaya, Grape.",
+        "broken_cot": "Analyzing the pattern reveals: Grape, Papaya, Yam, Strawberry, Zero, Honeydew, Xigua, Two, Zucchini, Nectarine, Two, Date, Seven, Honeydew, Nectarine.",
+        "target_char": "n"
+    }
+]
